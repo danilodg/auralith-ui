@@ -376,3 +376,12 @@
     transform: skewX(-18deg) translateX(420%);
   }
 }
+
+@media print {
+  .motion-ready [data-reveal],
+  .motion-ready [data-reveal] .reveal-item {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+}
