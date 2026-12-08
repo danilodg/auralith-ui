@@ -3,6 +3,7 @@ import { ArrowRight, BookText } from 'lucide-react'
 
 import { useLocale } from '../../locale-context'
 import { Button, Card, GlassPanel, Tag } from '../../lib'
+import { AuralithMark } from '../shared/auralith-mark'
 
 const staggerStyle = (index: number) => ({ '--i': index }) as CSSProperties
 
@@ -26,19 +27,16 @@ export function HeroSection({ metrics, onOpenComponents, onOpenDocs }: HeroSecti
         </Tag>
         <div className="w-full max-w-5xl">
           <div className="flex flex-col items-center gap-4 md:flex-row md:items-center md:justify-center md:gap-8">
-            <div className="hero-stagger relative w-full max-w-[350px]" style={staggerStyle(1)}>
-              <img
-                src={`${import.meta.env.BASE_URL}auralith-neon-a-720.webp`}
-                alt="Auralith UI logo"
-                className="float-soft h-auto w-full object-cover"
-                loading="eager"
-                width={720}
-                height={720}
-                fetchPriority="high"
-                decoding="async"
-              />
-              <p className="absolute bottom-[5px] left-1/2 w-max max-w-[360px] -translate-x-1/2 whitespace-nowrap text-center font-[Space_Grotesk,Trebuchet_MS,sans-serif] text-[3.2rem] font-bold tracking-[-0.03em] text-[color:var(--text-main)]">
-                Auralith <span className="bg-[linear-gradient(90deg,#22d6ff_0%,#4a86ff_45%,#d45cff_100%)] bg-clip-text text-transparent">UI</span>
+            <div className="hero-stagger flex w-full max-w-[300px] flex-col items-center" style={staggerStyle(1)}>
+              <div className="float-soft relative">
+                <div aria-hidden="true" className="glow-breathe pointer-events-none absolute -inset-6 rounded-full bg-[radial-gradient(closest-side,var(--accent-shadow),transparent)] blur-xl" />
+                <div className="spotlight-card relative flex aspect-square w-[180px] items-center justify-center overflow-hidden rounded-[28px] border border-[color:var(--panel-border)] bg-[var(--card-bg)] shadow-[var(--card-shadow-elevated),inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur-[18px] sm:w-[220px]">
+                  <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_30%_80%,color-mix(in_srgb,var(--mark-start)_16%,transparent),transparent_55%),radial-gradient(circle_at_75%_20%,color-mix(in_srgb,var(--mark-end)_18%,transparent),transparent_55%)]" />
+                  <AuralithMark className="relative drop-shadow-[0_0_18px_var(--accent-shadow)]" size="64%" title="Auralith UI" />
+                </div>
+              </div>
+              <p className="mt-5 whitespace-nowrap text-center font-[Space_Grotesk,Trebuchet_MS,sans-serif] text-[2.6rem] font-bold leading-none tracking-[-0.03em] text-[color:var(--text-main)] sm:text-[3rem]">
+                Auralith <span className="bg-[linear-gradient(90deg,var(--mark-start),var(--mark-mid)_50%,var(--mark-end))] bg-clip-text text-transparent">UI</span>
               </p>
             </div>
 

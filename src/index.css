@@ -44,6 +44,9 @@
     --site-glow-top-right: rgba(104, 126, 255, 0.18);
     --site-glow-bottom: rgba(139, 102, 255, 0.18);
     --site-grid-line: rgba(126, 231, 255, 0.08);
+    --mark-start: #6fe0ff;
+    --mark-mid: #687eff;
+    --mark-end: #8b66ff;
     color-scheme: dark;
     font-family: Outfit, 'Trebuchet MS', sans-serif;
     font-synthesis: none;
@@ -94,6 +97,9 @@
     --site-glow-top-right: rgba(46, 117, 216, 0.14);
     --site-glow-bottom: rgba(40, 100, 184, 0.14);
     --site-grid-line: rgba(15, 122, 168, 0.11);
+    --mark-start: #0ba7dc;
+    --mark-mid: #5a6ff5;
+    --mark-end: #7f58f2;
     color-scheme: light;
   }
 
@@ -337,15 +343,14 @@
   }
 }
 
+/* Scale only: opacity stays whatever the element's own utility sets. */
 @keyframes glow-breathe {
   0%,
   100% {
-    opacity: 0.75;
     transform: scale(1);
   }
 
   50% {
-    opacity: 1;
     transform: scale(1.08);
   }
 }
@@ -394,12 +399,6 @@
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-}
-
-/* Scrollable code / long tokens never push the page sideways. */
-.docs-content pre,
-.docs-content code {
-  max-width: 100%;
 }
 
 @media (prefers-reduced-motion: no-preference) {

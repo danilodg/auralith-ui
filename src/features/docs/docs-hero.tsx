@@ -2,6 +2,7 @@ import type { CSSProperties } from 'react'
 
 import { Button, GlassPanel, Tag } from '../../lib'
 import { useLocale } from '../../locale-context'
+import { AuralithMark } from '../shared/auralith-mark'
 import { RiseWords } from '../shared/rise-words'
 
 interface DocsHeroProps {
@@ -16,9 +17,12 @@ export function DocsHero({ categories, onBackHome, totalComponents }: DocsHeroPr
   return (
     <GlassPanel className="aura-border relative overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 text-center shadow-[0_8px_40px_rgba(0,0,0,0.12)] sm:p-8 lg:p-14">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(111,224,255,0.06)_0%,transparent_60%)] pointer-events-none" />
-      <div className="glow-breathe absolute inset-0 max-w-4xl mx-auto rounded-[100%] bg-[color:var(--accent-line)] opacity-[0.05] blur-[80px] pointer-events-none" />
+      <div className="glow-breathe absolute inset-0 max-w-4xl mx-auto rounded-[100%] bg-[color:var(--accent-line)] opacity-[0.04] blur-[80px] pointer-events-none" />
 
       <div className="relative z-10 max-w-4xl mx-auto flex flex-col items-center w-full">
+        <span className="hero-stagger mb-4 inline-flex h-14 w-14 items-center justify-center rounded-[14px] border border-[color:var(--panel-border)] bg-[var(--card-bg)] shadow-[0_0_28px_var(--accent-shadow)] sm:h-16 sm:w-16">
+          <AuralithMark size="66%" />
+        </span>
         <Tag className="hero-stagger mb-5 whitespace-nowrap border-[rgba(111,224,255,0.2)] bg-[rgba(111,224,255,0.05)] text-[color:var(--accent-line)] sm:mb-6">
           {strings.docs.heroEyebrow}
         </Tag>

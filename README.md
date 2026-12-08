@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/danilodg/auralith-ui/main/public/auralith-mark.svg" alt="Auralith UI" width="96" height="96" />
+</p>
+
 # Auralith UI
 
 [![npm version](https://img.shields.io/npm/v/auralith-ui?color=0f172a&labelColor=1e293b)](https://www.npmjs.com/package/auralith-ui)

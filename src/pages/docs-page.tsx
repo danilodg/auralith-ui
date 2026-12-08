@@ -7,6 +7,7 @@ import { DocDetailView } from '../features/docs/doc-detail-view'
 import { DocsHero } from '../features/docs/docs-hero'
 import { DocsOverview } from '../features/docs/docs-overview'
 import { GlassPanel, Tag } from '../lib'
+import { AuralithMark } from '../features/shared/auralith-mark'
 import { RiseWords } from '../features/shared/rise-words'
 import { useLocale } from '../locale-context'
 import type { ComponentDoc, DocPage } from '../types/docs'
@@ -51,9 +52,12 @@ export function DocsPage({ docs, docPage, docPages, onBackHome, page, selectedCo
       <div className="mx-auto flex min-h-full w-full max-w-[1000px] flex-1 flex-col gap-4 overflow-x-hidden sm:gap-6">
         <GlassPanel className="aura-border relative overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 text-center shadow-[0_8px_40px_rgba(0,0,0,0.12)] sm:p-10 lg:p-16">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(111,224,255,0.06)_0%,transparent_60%)] pointer-events-none" />
-          <div className="glow-breathe absolute inset-0 max-w-4xl mx-auto rounded-[100%] bg-[color:var(--accent-line)] opacity-[0.05] blur-[80px] pointer-events-none" />
+          <div className="glow-breathe absolute inset-0 max-w-4xl mx-auto rounded-[100%] bg-[color:var(--accent-line)] opacity-[0.04] blur-[80px] pointer-events-none" />
 
           <div className="relative z-10 max-w-4xl mx-auto flex flex-col items-center w-full">
+            <span className="hero-stagger mb-4 inline-flex h-14 w-14 items-center justify-center rounded-[14px] border border-[color:var(--panel-border)] bg-[var(--card-bg)] shadow-[0_0_28px_var(--accent-shadow)] sm:h-16 sm:w-16">
+              <AuralithMark size="66%" />
+            </span>
             <Tag className="hero-stagger mb-5 whitespace-nowrap border-[rgba(111,224,255,0.2)] bg-[rgba(111,224,255,0.05)] text-[color:var(--accent-line)] sm:mb-6">
               {strings.docs.heroEyebrow}
             </Tag>

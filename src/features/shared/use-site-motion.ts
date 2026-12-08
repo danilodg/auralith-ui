@@ -28,15 +28,47 @@ export function useSiteMotion() {
           if (!entry.isIntersecting) continue
           entry.target.classList.add('is-visible')
           intersection.unobserve(entry.target)
+          pending.delete(entry.target)
         }
       },
       { rootMargin: '0px 0px -6% 0px', threshold: 0.04 },
     )
 
+    const pending = new Set<Element>()
+
     const observeWithin = (scope: ParentNode) => {
-      if (scope instanceof Element && scope.matches(REVEAL_SELECTOR)) intersection.observe(scope)
-      scope.querySelectorAll<HTMLElement>(REVEAL_SELECTOR).forEach((target) => intersection.observe(target))
+      const targets = Array.from(scope.querySelectorAll<HTMLElement>(REVEAL_SELECTOR))
+      if (scope instanceof Element && scope.matches(REVEAL_SELECTOR)) targets.unshift(scope as HTMLElement)
+      targets.forEach((target) => {
+        pending.add(target)
+        intersection.observe(target)
+      })
     }
+
+    // Safety net for fast jumps (End key, scrollbar drag, anchors): IntersectionObserver never
+    // reports elements that were skipped over, so anything already above the fold is revealed here.
+    let frame = 0
+    const revealPassed = () => {
+      frame = 0
+      const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4
+      const limit = window.innerHeight * (atBottom ? 1 : 0.94)
+      pending.forEach((target) => {
+        if (!target.isConnected) {
+          pending.delete(target)
+          return
+        }
+        if (target.getBoundingClientRect().top < limit) {
+          target.classList.add('is-visible')
+          intersection.unobserve(target)
+          pending.delete(target)
+        }
+      })
+    }
+    const handleScroll = () => {
+      if (!frame) frame = window.requestAnimationFrame(revealPassed)
+    }
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    window.addEventListener('resize', handleScroll, { passive: true })
 
     observeWithin(document)
 
@@ -51,6 +83,9 @@ export function useSiteMotion() {
     root.classList.add('motion-ready')
 
     return () => {
+      window.removeEventListener('scroll', handleScroll)
+      window.removeEventListener('resize', handleScroll)
+      if (frame) window.cancelAnimationFrame(frame)
       mutation.disconnect()
       intersection.disconnect()
       root.classList.remove('motion-ready')

@@ -52,8 +52,14 @@
 - Showcase changes: `VITE_BASE_PATH=/auralith-ui/ npm run build` (to mirror Pages behavior). On Windows Git Bash prefix `MSYS_NO_PATHCONV=1`, otherwise the base becomes `C:/Program Files/Git/auralith-ui/`.
 - Library CSS gotcha: `src/lib/styles.css` uses `@import 'tailwindcss'` with automatic source detection, so `dist/auralith-ui.css` also picks up utility classes used by the showcase (and by `dist-showcase/`). Docs-only changes can therefore change the published CSS slightly; JS and types are unaffected.
 
+## Brand mark (showcase only)
+- Logo = `src/features/shared/auralith-mark.tsx` (inline SVG, theme colors via `--mark-start/mid/end` in `src/index.css`) + `auralith-mark-data.ts` (paths, colors, data URL for `SideRail brandIconSrc`).
+- Static files: `public/auralith-mark.svg` (64x64 grid, used by README), `public/favicon.svg` (tight viewBox, heavier stroke for 16px), `favicon-32.png`, `icon-512.png`, `apple-touch-icon.png`, `og-image.png`. Bump `?v=` in `index.html` when they change.
+- Not part of the library: never move it into `src/lib`.
+
 ## Showcase motion
-- Landing motion lives in `src/index.css` (showcase only) + `src/features/shared/use-landing-motion.ts`.
+- Motion lives in `src/index.css` (showcase only) + `src/features/shared/use-site-motion.ts` (called once in `App.tsx`; IntersectionObserver + MutationObserver so content mounted by route changes is re-observed, plus a scroll fallback for fast jumps) + `rise-words.tsx` for headings.
+- Route changes remount the content area (`key={routeKey}`, `.route-enter`); per-route `document.title`/description are set in `App.tsx`.
 - Hidden "before reveal" states only apply under `html.motion-ready` (set by JS) and `prefers-reduced-motion: no-preference`; reduced motion or JS failure keeps everything visible.
 
 ## Documentation sync rule

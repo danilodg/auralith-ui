@@ -6,6 +6,7 @@ import { createDocsPages } from './data/docs-pages'
 import { createSideRailItems } from './data/side-rail-navigation'
 import { DOC_CATEGORY_ORDER, getDocCategoryTitle } from './features/docs/docs-categories'
 import { useSiteMotion } from './features/shared/use-site-motion'
+import { getAuralithMarkDataUrl } from './features/shared/auralith-mark-data'
 import { SiteBackground, type SiteBackgroundSettings } from './features/shared/site-background'
 import { buildLanguageUrl, getInitialLanguage, localeStrings } from './i18n'
 import { SideRail } from './lib'
@@ -236,7 +237,7 @@ function App() {
         <div className="docs-rail contents">
         <SideRail
           brandHref="#landing"
-          brandIconSrc={`${import.meta.env.BASE_URL}auralith-icon-128.png`}
+          brandIconSrc={getAuralithMarkDataUrl(theme)}
           brandSubtitle="premium component library"
           brandTitle="Auralith UI"
           items={sideRailItems}
