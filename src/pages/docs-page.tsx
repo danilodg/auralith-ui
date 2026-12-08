@@ -49,7 +49,7 @@ export function DocsPage({ docs, docPage, docPages, onBackHome, page, selectedCo
     }
 
     return (
-      <div className="mx-auto flex min-h-full w-full max-w-[1000px] flex-1 flex-col gap-4 overflow-x-hidden sm:gap-6">
+      <div className="mx-auto flex min-h-full w-full max-w-[1000px] flex-1 flex-col gap-4 overflow-x-clip sm:gap-6">
         <GlassPanel className="aura-border relative overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 text-center shadow-[0_8px_40px_rgba(0,0,0,0.12)] sm:p-10 lg:p-16">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(111,224,255,0.06)_0%,transparent_60%)] pointer-events-none" />
           <div className="glow-breathe absolute inset-0 max-w-4xl mx-auto rounded-[100%] bg-[color:var(--accent-line)] opacity-[0.04] blur-[80px] pointer-events-none" />
@@ -92,7 +92,7 @@ export function DocsPage({ docs, docPage, docPages, onBackHome, page, selectedCo
   }
 
   return (
-    <div className="mx-auto flex min-h-full w-full max-w-[1000px] flex-1 flex-col gap-4 overflow-x-hidden sm:gap-6">
+    <div className="mx-auto flex min-h-full w-full max-w-[1000px] flex-1 flex-col gap-4 overflow-x-clip sm:gap-6">
       <section className="flex w-full flex-col gap-4 sm:gap-8">
         <DocsHero categories={categories} onBackHome={onBackHome} totalComponents={filteredDocs.length} />
         <DocsOverview />
