@@ -1,11 +1,17 @@
 # Auralith UI
 
+[![npm version](https://img.shields.io/npm/v/auralith-ui?color=0f172a&labelColor=1e293b)](https://www.npmjs.com/package/auralith-ui)
+[![license: MIT](https://img.shields.io/badge/license-MIT-0f172a?labelColor=1e293b)](./LICENSE)
+[![docs](https://img.shields.io/badge/docs-live-0ea5e9?labelColor=1e293b)](https://danilodg.github.io/auralith-ui/?lang=pt)
+
 Auralith UI is a React component library focused on premium, glass-inspired product interfaces. It provides reusable primitives, composed patterns, and a shared visual language so different apps keep the same look and behavior.
 
 ## Official links
 
-- GitHub repository: [https://github.com/danilodg/auralith-ui](https://github.com/danilodg/auralith-ui)
 - Live docs/showcase: [https://danilodg.github.io/auralith-ui/?lang=pt](https://danilodg.github.io/auralith-ui/?lang=pt)
+- npm package: [https://www.npmjs.com/package/auralith-ui](https://www.npmjs.com/package/auralith-ui)
+- GitHub repository: [https://github.com/danilodg/auralith-ui](https://github.com/danilodg/auralith-ui)
+- Project starter (CLI + templates): [https://github.com/danilodg/auralith-stack](https://github.com/danilodg/auralith-stack)
 
 ## What this project is
 
@@ -98,31 +104,41 @@ Available values: `subtle` (default), `glow`, `lift`, and `none`.
 
 ## Components included
 
+All public exports live in `src/lib/index.ts`.
+
 ### Primitives
-- `Button`
-- `Tag`
-- `SectionHeader`
-- `SectionLabel`
-- `Separator`
+- `Button`, `Badge`, `Tag`, `Avatar`, `AvatarGroup`
+- `SectionHeader`, `SectionLabel`, `Separator`
+- `Skeleton`, `Progress`
 
 ### Forms
-- `Input`
-- `Textarea`
-- `Checkbox`
-- `Select`
-- `DateInput`, `TimeInput`, `NumberInput`
+- `Input`, `Textarea`, `SearchInput`
+- `Select`, `Combobox`
+- `Checkbox`, `CheckboxGroup`, `RadioGroup`, `Switch`, `ToggleGroup`, `Slider`
+- `DateInput`, `TimeInput`, `NumberInput`, `FileUpload`
+- `FormField`, `FormHint`, `FormMessage`
 
 ### Surfaces and overlays
-- `Card`
-- `GlassPanel`
-- `AlertDialog`
-- `Modal`
-- `Tooltip`
-- `DropdownMenu`
+- `Card`, `GlassPanel`
+- `Modal`, `AlertDialog`, `Sheet`, `Popover`, `Tooltip`
+- `DropdownMenu`, `ContextMenu`, `CommandPalette`
 
-### App patterns
-- `SideRail`
+### Feedback
+- `Alert`, `EmptyState`
+- `Toast`, `ToastProvider`, `useToast`
+
+### Navigation and layout
+- `Navbar`, `SideRail`, `Breadcrumb`, `Pagination`, `Stepper`
+- `Tabs`, `TabsList`, `TabsTrigger`, `TabsContent`
+- `Accordion`, `AccordionItem`
+- `SiteBackground`
+
+### Data and content
+- `DataTable`, `TableToolbar`
 - `CodeBlock`
+
+### Theme
+- `auralithTheme` (design tokens)
 
 ## Development commands
 
