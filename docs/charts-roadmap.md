@@ -8,6 +8,8 @@ Expand Auralith UI with a dashboard-ready chart system while preserving the exis
 
 ## Current state (implemented)
 
+> Note (2026-12-08): these components live in `src/lib/components/*` but are **not exported** from `src/lib/index.ts` yet, so they are not part of the published npm package (`auralith-ui@1.9.0`) nor of the showcase docs. Export them (and add docs entries) before announcing them.
+
 - `ChartContainer`
 - `ChartLegend`
 - `ChartTooltip`

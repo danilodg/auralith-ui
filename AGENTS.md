@@ -12,7 +12,7 @@
 - `dist/` and `dist-showcase/` are generated artifacts; do not hand-edit.
 
 ## Current npm release
-- Latest published package: `auralith-ui@0.1.8`.
+- Latest published package: `auralith-ui@1.9.0` (checked 2026-12-08; `package.json` is also `1.9.0`).
 - Quick check: `npm view auralith-ui version`.
 
 ## SideRail breakpoint rule

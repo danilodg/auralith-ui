@@ -155,7 +155,7 @@ export function ComponentDetailView({ doc }: ComponentDetailViewProps) {
             <GlassPanel className="p-0 border overflow-hidden">
               <div className="flex items-center gap-2 border-b border-[color:var(--card-border)] bg-[rgba(255,255,255,0.015)] p-4 sm:p-5">
                 <Library size={16} className="text-[color:var(--text-muted)] opacity-80" />
-                <p className={sectionLabelClass}>{isPt ? 'Referencia de API' : 'API Reference'}</p>
+                <p className={sectionLabelClass}>{isPt ? 'Referência de API' : 'API Reference'}</p>
               </div>
               <div className="flex flex-col gap-4 p-4 sm:p-5">
                 {doc.api.map((item) => (

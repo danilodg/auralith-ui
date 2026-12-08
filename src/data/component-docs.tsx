@@ -43,17 +43,17 @@ function getStructuredMeta(id: string, isPt: boolean) {
     button: {
       anatomy: isPt ? ['Button'] : ['Button'],
       parts: [
-        { name: isPt ? 'variant' : 'variant', description: isPt ? 'Define o estilo visual entre primario e secundario.' : 'Defines the visual style between primary and secondary.' },
-        { name: isPt ? 'children' : 'children', description: isPt ? 'Conteudo visivel do botao.' : 'Visible button content.' },
+        { name: isPt ? 'variant' : 'variant', description: isPt ? 'Define o estilo visual entre primário e secundário.' : 'Defines the visual style between primary and secondary.' },
+        { name: isPt ? 'children' : 'children', description: isPt ? 'Conteúdo visível do botão.' : 'Visible button content.' },
       ],
-      notes: isPt ? ['Use para acoes principais e secundarias.', 'A API simples continua sendo a forma recomendada aqui.'] : ['Use for primary and secondary actions.', 'The simple API remains the recommended approach here.'],
+      notes: isPt ? ['Use para ações principais e secundárias.', 'A API simples continua sendo a forma recomendada aqui.'] : ['Use for primary and secondary actions.', 'The simple API remains the recommended approach here.'],
     },
     'glass-panel': {
       anatomy: ['GlassPanel.Root', 'GlassPanel.Header', 'GlassPanel.Title', 'GlassPanel.Description'],
       parts: [
         { name: 'GlassPanel.Root', description: isPt ? 'Container principal do painel.' : 'Main panel container.' },
-        { name: 'GlassPanel.Header', description: isPt ? 'Agrupa titulo e descricao.' : 'Groups title and description.' },
-        { name: 'GlassPanel.Title', description: isPt ? 'Titulo principal do painel.' : 'Primary panel title.' },
+        { name: 'GlassPanel.Header', description: isPt ? 'Agrupa título e descrição.' : 'Groups title and description.' },
+        { name: 'GlassPanel.Title', description: isPt ? 'Título principal do painel.' : 'Primary panel title.' },
         { name: 'GlassPanel.Description', description: isPt ? 'Texto de apoio do painel.' : 'Supporting panel copy.' },
       ],
       notes: isPt ? ['Prefira a API composta para blocos editoriais e hero surfaces.'] : ['Prefer the compositional API for editorial blocks and hero surfaces.'],
@@ -67,27 +67,27 @@ function getStructuredMeta(id: string, isPt: boolean) {
         { name: 'gridStyle', description: isPt ? 'Alterna a grade entre `orthogonal` e `diagonal`.' : 'Switches grid style between `orthogonal` and `diagonal`.' },
       ],
       notes: isPt
-        ? ['Este componente e de showcase do site e afeta o fundo global em tempo real.', 'As cores base continuam vindo do CSS global (tokens do tema).']
+        ? ['Este componente é de showcase do site e afeta o fundo global em tempo real.', 'As cores base continuam vindo do CSS global (tokens do tema).']
         : ['This is a showcase-site component that affects the global background in real time.', 'Base colors still come from global CSS theme tokens.'],
     },
     'section-header': {
       anatomy: ['SectionHeader'],
       parts: [
-        { name: 'eyebrow', description: isPt ? 'Texto superior opcional para contexto da secao.' : 'Optional upper text for section context.' },
-        { name: 'title', description: isPt ? 'Titulo principal da secao.' : 'Primary section title.' },
-        { name: 'description', description: isPt ? 'Texto de apoio logo abaixo do titulo.' : 'Supporting copy below the title.' },
+        { name: 'eyebrow', description: isPt ? 'Texto superior opcional para contexto da seção.' : 'Optional upper text for section context.' },
+        { name: 'title', description: isPt ? 'Título principal da seção.' : 'Primary section title.' },
+        { name: 'description', description: isPt ? 'Texto de apoio logo abaixo do título.' : 'Supporting copy below the title.' },
       ],
-      notes: isPt ? ['Ideal para abertura de blocos de conteudo e docs.'] : ['Great for section openings in docs and content blocks.'],
+      notes: isPt ? ['Ideal para abertura de blocos de conteúdo e docs.'] : ['Great for section openings in docs and content blocks.'],
     },
     'section-label': {
       anatomy: ['SectionLabel'],
-      parts: [{ name: 'SectionLabel', description: isPt ? 'Eyebrow tecnico simples.' : 'Simple technical eyebrow.' }],
+      parts: [{ name: 'SectionLabel', description: isPt ? 'Eyebrow técnico simples.' : 'Simple technical eyebrow.' }],
       notes: isPt ? ['Componente de uso direto, sem necessidade de subpartes.'] : ['Direct-use component, no subparts needed.'],
     },
     separator: {
       anatomy: ['Separator'],
       parts: [
-        { name: 'orientation', description: isPt ? 'Define se a linha e horizontal ou vertical.' : 'Defines whether the line is horizontal or vertical.' },
+        { name: 'orientation', description: isPt ? 'Define se a linha é horizontal ou vertical.' : 'Defines whether the line is horizontal or vertical.' },
         { name: 'tone', description: isPt ? 'Controla o gradiente entre `accent` e `muted`.' : 'Controls gradient tone between `accent` and `muted`.' },
       ],
       notes: isPt ? ['Use para dividir grupos em cards e listas sem criar borda dura.'] : ['Use to split card/list groups without introducing a hard border.'],
@@ -95,22 +95,22 @@ function getStructuredMeta(id: string, isPt: boolean) {
     'alert-dialog': {
       anatomy: ['AlertDialog.Root', 'AlertDialog.Trigger', 'AlertDialog.Content', 'AlertDialog.Footer'],
       parts: [
-        { name: 'AlertDialog.Root', description: isPt ? 'Gerencia estado controlado ou nao controlado do dialog.' : 'Manages controlled or uncontrolled dialog state.' },
-        { name: 'AlertDialog.Cancel', description: isPt ? 'Acao secundaria para cancelar/fechar.' : 'Secondary action to cancel/close.' },
-        { name: 'AlertDialog.Action', description: isPt ? 'Acao principal de confirmacao, com suporte a `tone="danger"`.' : 'Primary confirmation action, with `tone="danger"` support.' },
+        { name: 'AlertDialog.Root', description: isPt ? 'Gerencia estado controlado ou não controlado do dialog.' : 'Manages controlled or uncontrolled dialog state.' },
+        { name: 'AlertDialog.Cancel', description: isPt ? 'Ação secundária para cancelar/fechar.' : 'Secondary action to cancel/close.' },
+        { name: 'AlertDialog.Action', description: isPt ? 'Ação principal de confirmação, com suporte a `tone="danger"`.' : 'Primary confirmation action, with `tone="danger"` support.' },
       ],
-      notes: isPt ? ['Use para confirmacao destrutiva; para dialog generico continue com `Modal`.'] : ['Use for destructive confirmation; keep using `Modal` for generic dialogs.'],
+      notes: isPt ? ['Use para confirmação destrutiva; para dialog genérico continue com `Modal`.'] : ['Use for destructive confirmation; keep using `Modal` for generic dialogs.'],
     },
     tag: {
       anatomy: ['Tag'],
-      parts: [{ name: 'Tag', description: isPt ? 'Chip de rotulo curto.' : 'Short label chip.' }],
+      parts: [{ name: 'Tag', description: isPt ? 'Chip de rótulo curto.' : 'Short label chip.' }],
       notes: isPt ? ['Ideal para stacks, categorias e estados leves.'] : ['Ideal for stacks, categories and lightweight states.'],
     },
     'code-block': {
       anatomy: ['CodeBlock', 'CodeBlock.Root'],
       parts: [
-        { name: 'snippets', description: isPt ? 'Lista de linguagens e codigos disponiveis no mesmo bloco.' : 'List of languages and code snippets available in the same block.' },
-        { name: 'showToneToggle', description: isPt ? 'Mostra o toggle entre modo colorido e cor unica.' : 'Shows the toggle between colorful and single-color mode.' },
+        { name: 'snippets', description: isPt ? 'Lista de linguagens e códigos disponíveis no mesmo bloco.' : 'List of languages and code snippets available in the same block.' },
+        { name: 'showToneToggle', description: isPt ? 'Mostra o toggle entre modo colorido e cor única.' : 'Shows the toggle between colorful and single-color mode.' },
         { name: 'showLanguageTabs', description: isPt ? 'Exibe abas para alternar linguagem.' : 'Shows tabs to switch language.' },
       ],
       notes: isPt ? ['Use `showLanguageTabs={false}` quando houver apenas uma linguagem.'] : ['Use `showLanguageTabs={false}` when only one language is available.'],
@@ -123,7 +123,7 @@ function getStructuredMeta(id: string, isPt: boolean) {
         { name: 'Input.Field', description: isPt ? 'Input com suporte a icon, adornment e `fieldMotion`.' : 'Input element with icon, adornment, and `fieldMotion` support.' },
         { name: 'Input.Hint', description: isPt ? 'Texto de apoio abaixo do campo.' : 'Supporting copy below the field.' },
       ],
-      notes: isPt ? ['Use a composicao quando precisar de mais controle de estrutura.', 'Configure `fieldMotion` com `subtle`, `glow`, `lift` ou `none`.'] : ['Use composition when you need more structure control.', 'Configure `fieldMotion` with `subtle`, `glow`, `lift`, or `none`.'],
+      notes: isPt ? ['Use a composição quando precisar de mais controle de estrutura.', 'Configure `fieldMotion` com `subtle`, `glow`, `lift` ou `none`.'] : ['Use composition when you need more structure control.', 'Configure `fieldMotion` with `subtle`, `glow`, `lift`, or `none`.'],
     },
     'form-field': {
       anatomy: ['FormField', 'FormField.Label', 'FormHint', 'FormMessage'],
@@ -140,21 +140,21 @@ function getStructuredMeta(id: string, isPt: boolean) {
     'radio-group': {
       anatomy: ['RadioGroup', 'RadioGroup.Item'],
       parts: [
-        { name: 'RadioGroup', description: isPt ? 'Container do grupo com suporte controlado e nao controlado.' : 'Group container with controlled and uncontrolled support.' },
+        { name: 'RadioGroup', description: isPt ? 'Container do grupo com suporte controlado e não controlado.' : 'Group container with controlled and uncontrolled support.' },
         { name: 'RadioGroup.Item', description: isPt ? 'Item declarativo com `value`, `label` e `description`.' : 'Declarative item with `value`, `label`, and `description`.' },
       ],
       notes: isPt
-        ? ['Use para escolhas exclusivas (apenas uma opcao ativa por vez).', 'Nao substitui `CheckboxGroup`: aqui o usuario escolhe apenas uma alternativa.', 'Defina `name` para integrar com submit nativo de formulários.']
+        ? ['Use para escolhas exclusivas (apenas uma opção ativa por vez).', 'Não substitui `CheckboxGroup`: aqui o usuário escolhe apenas uma alternativa.', 'Defina `name` para integrar com submit nativo de formulários.']
         : ['Use for exclusive choices (only one active option at a time).', 'This does not replace `CheckboxGroup`: users can select only one alternative here.', 'Set `name` to integrate with native form submit behavior.'],
     },
     'checkbox-group': {
       anatomy: ['CheckboxGroup', 'CheckboxGroup.Item'],
       parts: [
-        { name: 'CheckboxGroup', description: isPt ? 'Container de selecao multipla com estado em array.' : 'Multiple-selection container with array state.' },
+        { name: 'CheckboxGroup', description: isPt ? 'Container de seleção múltipla com estado em array.' : 'Multiple-selection container with array state.' },
         { name: 'CheckboxGroup.Item', description: isPt ? 'Item declarativo com `value`, `label` e opcionalmente `description`.' : 'Declarative item with `value`, `label`, and optional `description`.' },
       ],
       notes: isPt
-        ? ['Use para filtros e preferências multi-select (varias opcoes ao mesmo tempo).', 'Nao substitui `RadioGroup`: aqui nao ha exclusividade entre itens.', 'Evite listas longas sem agrupamento visual.']
+        ? ['Use para filtros e preferências multi-select (várias opções ao mesmo tempo).', 'Não substitui `RadioGroup`: aqui não há exclusividade entre itens.', 'Evite listas longas sem agrupamento visual.']
         : ['Use for multi-select filters and preferences (multiple options at the same time).', 'This does not replace `RadioGroup`: selection is not exclusive.', 'Avoid long lists without visual grouping.'],
     },
     combobox: {
@@ -164,39 +164,39 @@ function getStructuredMeta(id: string, isPt: boolean) {
         { name: 'Combobox.Item', description: isPt ? 'Item declarativo com `value`, `label` e `description`.' : 'Declarative item with `value`, `label`, and `description`.' },
       ],
       notes: isPt
-        ? ['Prefira para listas medias/grandes onde Select comum fica limitado.', 'Use `emptyLabel` para mensagem amigavel quando nao houver resultados.']
+        ? ['Prefira para listas médias/grandes onde Select comum fica limitado.', 'Use `emptyLabel` para mensagem amigável quando não houver resultados.']
         : ['Prefer it for medium/large lists where basic Select is limited.', 'Use `emptyLabel` for a friendly empty-result message.'],
     },
     'input-date': {
       anatomy: ['DateInput'],
       parts: [
-        { name: 'DateInput', description: isPt ? 'Campo customizado para data em formato `YYYY-MM-DD`, com digitacao manual, calendario e `fieldMotion`.' : 'Custom date field using `YYYY-MM-DD` format, with manual typing, calendar and `fieldMotion`.' },
+        { name: 'DateInput', description: isPt ? 'Campo customizado para data em formato `YYYY-MM-DD`, com digitação manual, calendário e `fieldMotion`.' : 'Custom date field using `YYYY-MM-DD` format, with manual typing, calendar and `fieldMotion`.' },
       ],
-      notes: isPt ? ['Use para datas unicas ou periodos; o usuario pode digitar ou escolher no calendario.', 'A digitacao aceita apenas numeros e formata automaticamente como `YYYY-MM-DD` ou `YYYY-MM-DD - YYYY-MM-DD`.', 'O calendario permite navegar direto por mes e ano, alem das setas.', 'O modo periodo inclui atalhos para ultimos 7/30 dias, mes atual e mes anterior.', '`fieldMotion="none"` remove a animacao do campo.'] : ['Use for single dates or ranges; users can type or choose from the calendar.', 'Typing accepts numbers only and formats automatically as `YYYY-MM-DD` or `YYYY-MM-DD - YYYY-MM-DD`.', 'The calendar can jump directly by month and year, plus arrow navigation.', 'Range mode includes shortcuts for last 7/30 days, this month and previous month.', '`fieldMotion="none"` removes field animation.'],
+      notes: isPt ? ['Use para datas únicas ou períodos; o usuário pode digitar ou escolher no calendário.', 'A digitação aceita apenas números e formata automaticamente como `YYYY-MM-DD` ou `YYYY-MM-DD - YYYY-MM-DD`.', 'O calendário permite navegar direto por mês e ano, além das setas.', 'O modo período inclui atalhos para últimos 7/30 dias, mês atual e mês anterior.', '`fieldMotion="none"` remove a animação do campo.'] : ['Use for single dates or ranges; users can type or choose from the calendar.', 'Typing accepts numbers only and formats automatically as `YYYY-MM-DD` or `YYYY-MM-DD - YYYY-MM-DD`.', 'The calendar can jump directly by month and year, plus arrow navigation.', 'Range mode includes shortcuts for last 7/30 days, this month and previous month.', '`fieldMotion="none"` removes field animation.'],
     },
     'input-time': {
       anatomy: ['TimeInput'],
       parts: [
-        { name: 'TimeInput', description: isPt ? 'Campo customizado para hora em formato `HH:MM`, com motion configuravel.' : 'Custom time field using `HH:MM` format, with configurable motion.' },
+        { name: 'TimeInput', description: isPt ? 'Campo customizado para hora em formato `HH:MM`, com motion configurável.' : 'Custom time field using `HH:MM` format, with configurable motion.' },
       ],
-      notes: isPt ? ['Bom para agendas, horarios de atendimento e janelas de disponibilidade.', 'Use `fieldMotion="glow"` para destacar campos importantes sem exagero.'] : ['Good for schedules, support windows and availability slots.', 'Use `fieldMotion="glow"` to highlight important fields without excess.'],
+      notes: isPt ? ['Bom para agendas, horários de atendimento e janelas de disponibilidade.', 'Use `fieldMotion="glow"` para destacar campos importantes sem exagero.'] : ['Good for schedules, support windows and availability slots.', 'Use `fieldMotion="glow"` to highlight important fields without excess.'],
     },
     'input-number': {
       anatomy: ['NumberInput'],
       parts: [
-        { name: 'NumberInput', description: isPt ? 'Campo numerico customizado com controles de incremento, decremento e `fieldMotion`.' : 'Custom numeric field with increment, decrement, and `fieldMotion` controls.' },
+        { name: 'NumberInput', description: isPt ? 'Campo numérico customizado com controles de incremento, decremento e `fieldMotion`.' : 'Custom numeric field with increment, decrement, and `fieldMotion` controls.' },
       ],
-      notes: isPt ? ['Defina `min`, `max` e `step` para reduzir erros de digitacao.', 'O valor fica alinhado a esquerda e os controles +/- ficam no canto direito.', 'A animacao e aplicada no wrapper para incluir input e controles.'] : ['Set `min`, `max` and `step` to reduce typing errors.', 'The value is left-aligned and +/- controls stay on the right corner.', 'Motion is applied to the wrapper to include the input and controls.'],
+      notes: isPt ? ['Defina `min`, `max` e `step` para reduzir erros de digitação.', 'O valor fica alinhado a esquerda e os controles +/- ficam no canto direito.', 'A animação é aplicada no wrapper para incluir input e controles.'] : ['Set `min`, `max` and `step` to reduce typing errors.', 'The value is left-aligned and +/- controls stay on the right corner.', 'Motion is applied to the wrapper to include the input and controls.'],
     },
     checkbox: {
       anatomy: ['Checkbox', 'Checkbox.Item', 'Checkbox.Root', 'Checkbox.Field', 'Checkbox.Label', 'Checkbox.Hint'],
       parts: [
         { name: 'Checkbox', description: isPt ? 'Forma mais simples para adicionar checkbox com label e hint.' : 'Simplest way to add a checkbox with label and hint.' },
-        { name: 'Checkbox.Item', description: isPt ? 'Alias composicional para listas e grupos de selecao.' : 'Compositional alias for lists and selection groups.' },
+        { name: 'Checkbox.Item', description: isPt ? 'Alias composicional para listas e grupos de seleção.' : 'Compositional alias for lists and selection groups.' },
         { name: 'framed', description: isPt ? 'Controla se o item renderiza com borda/fundo (`true`) ou visual limpo (`false`).' : 'Controls whether the item renders with bordered surface (`true`) or clean style (`false`).' },
         { name: 'Checkbox.Field', description: isPt ? 'Controle visual customizado com checkmark e estados de foco/checked.' : 'Custom visual control with checkmark and focus/checked states.' },
       ],
-      notes: isPt ? ['Use para estado booleano unico (ligado/desligado) de uma opcao isolada.', 'Para varias opcoes use `CheckboxGroup`; para escolha exclusiva use `RadioGroup`.', 'Agrupe opcoes relacionadas em coluna para facilitar leitura no mobile.', 'Use `framed={false}` quando nao quiser bloco com borda.'] : ['Use for a single boolean state (on/off) of one isolated option.', 'For multiple options use `CheckboxGroup`; for exclusive choice use `RadioGroup`.', 'Group related options in a column for better mobile readability.', 'Use `framed={false}` when you do not want a bordered container.'],
+      notes: isPt ? ['Use para estado booleano único (ligado/desligado) de uma opção isolada.', 'Para várias opções use `CheckboxGroup`; para escolha exclusiva use `RadioGroup`.', 'Agrupe opções relacionadas em coluna para facilitar leitura no mobile.', 'Use `framed={false}` quando não quiser bloco com borda.'] : ['Use for a single boolean state (on/off) of one isolated option.', 'For multiple options use `CheckboxGroup`; for exclusive choice use `RadioGroup`.', 'Group related options in a column for better mobile readability.', 'Use `framed={false}` when you do not want a bordered container.'],
     },
     select: {
       anatomy: ['Select', 'Select.Option'],
@@ -204,28 +204,28 @@ function getStructuredMeta(id: string, isPt: boolean) {
         { name: 'Select', description: isPt ? 'Componente principal com props de `label`, `hint` e estado selecionado.' : 'Main component with `label`, `hint`, and selected-state props.' },
         { name: 'Select.Option', description: isPt ? 'Cada item do menu como subcomponente simples.' : 'Each menu item as a simple subcomponent.' },
       ],
-      notes: isPt ? ['Prefira opcoes curtas e objetivas para evitar quebra visual.'] : ['Prefer short objective options to avoid visual wrapping.'],
+      notes: isPt ? ['Prefira opções curtas e objetivas para evitar quebra visual.'] : ['Prefer short objective options to avoid visual wrapping.'],
     },
     textarea: {
       anatomy: ['Textarea.Root', 'Textarea.Label', 'Textarea.Field', 'Textarea.Hint', 'Textarea.Footer'],
       parts: [
         { name: 'Textarea.Root', description: isPt ? 'Wrapper do campo multilinha.' : 'Multiline field wrapper.' },
         { name: 'Textarea.Label', description: isPt ? 'Legenda do textarea.' : 'Textarea label.' },
-        { name: 'Textarea.Field', description: isPt ? 'Area de texto principal com `fieldMotion`.' : 'Primary textarea element with `fieldMotion`.' },
+        { name: 'Textarea.Field', description: isPt ? 'Área de texto principal com `fieldMotion`.' : 'Primary textarea element with `fieldMotion`.' },
         { name: 'Textarea.Hint', description: isPt ? 'Texto de ajuda.' : 'Help copy.' },
-        { name: 'Textarea.Footer', description: isPt ? 'Area para contadores ou acoes.' : 'Area for counters or actions.' },
+        { name: 'Textarea.Footer', description: isPt ? 'Área para contadores ou ações.' : 'Area for counters or actions.' },
       ],
-      notes: isPt ? ['Footer e opcional e ajuda em formularios mais ricos.', 'Use `fieldMotion="lift"` quando quiser feedback de foco um pouco mais fisico.'] : ['Footer is optional and helps with richer forms.', 'Use `fieldMotion="lift"` when you want slightly more physical focus feedback.'],
+      notes: isPt ? ['Footer é opcional e ajuda em formulários mais ricos.', 'Use `fieldMotion="lift"` quando quiser feedback de foco um pouco mais físico.'] : ['Footer is optional and helps with richer forms.', 'Use `fieldMotion="lift"` when you want slightly more physical focus feedback.'],
     },
     card: {
       anatomy: ['Card.Root', 'Card.Header', 'Card.Title', 'Card.Description', 'Card.Content', 'Card.Footer'],
       parts: [
         { name: 'Card.Root', description: isPt ? 'Container do card.' : 'Card container.' },
-        { name: 'Card.Header', description: isPt ? 'Topo para titulo e descricao.' : 'Top area for title and description.' },
+        { name: 'Card.Header', description: isPt ? 'Topo para título e descrição.' : 'Top area for title and description.' },
         { name: 'Card.Content', description: isPt ? 'Corpo principal do card.' : 'Main card body.' },
-        { name: 'Card.Footer', description: isPt ? 'Rodape para acoes e metadados.' : 'Footer for actions and metadata.' },
+        { name: 'Card.Footer', description: isPt ? 'Rodapé para ações e metadados.' : 'Footer for actions and metadata.' },
       ],
-      notes: isPt ? ['Use a API composta em blocos mais editoriais.', 'A API simples continua disponivel para casos rapidos.'] : ['Use the compositional API for more editorial layouts.', 'The simple API remains available for quick cases.'],
+      notes: isPt ? ['Use a API composta em blocos mais editoriais.', 'A API simples continua disponível para casos rápidos.'] : ['Use the compositional API for more editorial layouts.', 'The simple API remains available for quick cases.'],
     },
     modal: {
       anatomy: ['Modal.Root', 'Modal.Trigger', 'Modal.Content', 'Modal.Header', 'Modal.Title', 'Modal.Description', 'Modal.Body', 'Modal.Footer', 'Modal.Close'],
@@ -233,19 +233,19 @@ function getStructuredMeta(id: string, isPt: boolean) {
         { name: 'Modal.Root', description: isPt ? 'Controla estado e contexto do dialog.' : 'Controls dialog state and context.' },
         { name: 'Modal.Trigger', description: isPt ? 'Elemento que abre o modal.' : 'Element that opens the modal.' },
         { name: 'Modal.Content', description: isPt ? 'Janela renderizada em portal.' : 'Portal-rendered dialog window.' },
-        { name: 'Modal.Close', description: isPt ? 'Fecha o modal dentro da composicao.' : 'Closes the modal inside the composition.' },
+        { name: 'Modal.Close', description: isPt ? 'Fecha o modal dentro da composição.' : 'Closes the modal inside the composition.' },
       ],
-      notes: isPt ? ['Use esse padrao para confirmacao, detalhes e fluxos focados.'] : ['Use this pattern for confirmation, details and focused flows.'],
+      notes: isPt ? ['Use esse padrão para confirmação, detalhes e fluxos focados.'] : ['Use this pattern for confirmation, details and focused flows.'],
     },
     popover: {
       anatomy: ['Popover.Root', 'Popover.Trigger', 'Popover.Content', 'Popover.Title', 'Popover.Description', 'Popover.Close'],
       parts: [
-        { name: 'Popover.Root', description: isPt ? 'Controla estado aberto/fechado (controlado ou nao controlado).' : 'Controls open/closed state (controlled or uncontrolled).' },
+        { name: 'Popover.Root', description: isPt ? 'Controla estado aberto/fechado (controlado ou não controlado).' : 'Controls open/closed state (controlled or uncontrolled).' },
         { name: 'Popover.Trigger', description: isPt ? 'Gatilho que abre e fecha o painel ancorado.' : 'Trigger that opens and closes the anchored panel.' },
-        { name: 'Popover.Content', description: isPt ? 'Painel flutuante com alinhamento e lado configuravel.' : 'Floating panel with configurable alignment and side.' },
+        { name: 'Popover.Content', description: isPt ? 'Painel flutuante com alinhamento e lado configurável.' : 'Floating panel with configurable alignment and side.' },
       ],
       notes: isPt
-        ? ['Use para microfluxos contextuais sem bloquear a tela inteira.', 'Pode conter conteudo rico (texto, campos, acoes) e permanecer aberto durante interacao.', 'Nao e o mesmo que `DropdownMenu`: popover nao e necessariamente uma lista de acoes.']
+        ? ['Use para microfluxos contextuais sem bloquear a tela inteira.', 'Pode conter conteúdo rico (texto, campos, ações) e permanecer aberto durante interação.', 'Não é o mesmo que `DropdownMenu`: popover não é necessariamente uma lista de ações.']
         : ['Use for contextual micro-flows without blocking the whole screen.', 'It can hold richer content (text, fields, actions) and stay open during interaction.', 'This is not the same as `DropdownMenu`: a popover is not necessarily an action list.'],
     },
     sheet: {
@@ -253,10 +253,10 @@ function getStructuredMeta(id: string, isPt: boolean) {
       parts: [
         { name: 'Sheet.Root', description: isPt ? 'Controla estado do painel lateral.' : 'Controls side panel state.' },
         { name: 'Sheet.Content', description: isPt ? 'Renderiza painel em portal com suporte a `side`.' : 'Renders portal panel with `side` support.' },
-        { name: 'Sheet.Footer', description: isPt ? 'Area de acoes para confirmar ou cancelar fluxo.' : 'Action area to confirm or cancel the flow.' },
+        { name: 'Sheet.Footer', description: isPt ? 'Área de ações para confirmar ou cancelar fluxo.' : 'Action area to confirm or cancel the flow.' },
       ],
       notes: isPt
-        ? ['Ideal para filtros, configuracoes e ediçao rapida no mobile.', 'Use `side="bottom"` para comportamento tipo drawer inferior.']
+        ? ['Ideal para filtros, configurações e edição rápida no mobile.', 'Use `side="bottom"` para comportamento tipo drawer inferior.']
         : ['Ideal for filters, settings, and quick edits on mobile.', 'Use `side="bottom"` for bottom-drawer behavior.'],
     },
     'dropdown-menu': {
@@ -264,106 +264,106 @@ function getStructuredMeta(id: string, isPt: boolean) {
       parts: [
         { name: 'DropdownMenu.Root', description: isPt ? 'Controla o estado aberto/fechado.' : 'Controls the open/closed state.' },
         { name: 'DropdownMenu.Trigger', description: isPt ? 'Aciona a abertura do menu.' : 'Triggers the menu opening.' },
-        { name: 'DropdownMenu.Item', description: isPt ? 'Acao individual da lista.' : 'Individual list action.' },
+        { name: 'DropdownMenu.Item', description: isPt ? 'Ação individual da lista.' : 'Individual list action.' },
       ],
-      notes: isPt ? ['Prefira esse componente para lista curta de acoes contextuais (menu de comandos).', 'Diferente de `Popover`, aqui o foco e selecionar uma acao e fechar o menu.'] : ['Prefer this component for short contextual action lists (command menu).', 'Different from `Popover`, the focus here is choosing an action and closing the menu.'],
+      notes: isPt ? ['Prefira esse componente para lista curta de ações contextuais (menu de comandos).', 'Diferente de `Popover`, aqui o foco é selecionar uma ação e fechar o menu.'] : ['Prefer this component for short contextual action lists (command menu).', 'Different from `Popover`, the focus here is choosing an action and closing the menu.'],
     },
     tooltip: {
       anatomy: ['Tooltip.Root', 'Tooltip.Trigger', 'Tooltip.Content'],
       parts: [
         { name: 'Tooltip.Root', description: isPt ? 'Controla o estado do tooltip.' : 'Controls tooltip state.' },
         { name: 'Tooltip.Trigger', description: isPt ? 'Elemento alvo do hover/focus.' : 'Hover/focus target element.' },
-        { name: 'Tooltip.Content', description: isPt ? 'Conteudo contextual exibido.' : 'Displayed contextual content.' },
+        { name: 'Tooltip.Content', description: isPt ? 'Conteúdo contextual exibido.' : 'Displayed contextual content.' },
       ],
-      notes: isPt ? ['Use para ajuda curta e contexto adicional, nao para conteudo longo.'] : ['Use for short help and extra context, not for long content.'],
+      notes: isPt ? ['Use para ajuda curta e contexto adicional, não para conteúdo longo.'] : ['Use for short help and extra context, not for long content.'],
     },
     'side-rail': {
       anatomy: ['SideRail'],
       parts: [
-        { name: 'items', description: isPt ? 'Estrutura principal de navegacao com suporte a niveis.' : 'Main navigation structure with nested levels.' },
-        { name: 'bottomSlot', description: isPt ? 'Area opcional para conta, acoes e atalhos.' : 'Optional area for account, actions, and shortcuts.' },
+        { name: 'items', description: isPt ? 'Estrutura principal de navegação com suporte a níveis.' : 'Main navigation structure with nested levels.' },
+        { name: 'bottomSlot', description: isPt ? 'Área opcional para conta, ações e atalhos.' : 'Optional area for account, actions, and shortcuts.' },
         { name: 'onLayoutOffsetChange', description: isPt ? 'Callback para ajustar o padding do layout principal.' : 'Callback to adjust the main layout padding.' },
       ],
-      notes: isPt ? ['Componente de layout raiz: prefira usar no app shell, nao dentro de cards locais.'] : ['Root layout component: prefer using it in the app shell, not inside local cards.'],
+      notes: isPt ? ['Componente de layout raiz: prefira usar no app shell, não dentro de cards locais.'] : ['Root layout component: prefer using it in the app shell, not inside local cards.'],
     },
     avatar: {
       anatomy: ['Avatar', 'AvatarGroup'],
       parts: [
         { name: 'Avatar', description: isPt ? 'Componente visual para representar perfil.' : 'Visual component to represent profile.' },
-        { name: 'AvatarGroup', description: isPt ? 'Empilha multiplos avatares.' : 'Stacks multiple avatars.' },
+        { name: 'AvatarGroup', description: isPt ? 'Empilha múltiplos avatares.' : 'Stacks multiple avatars.' },
       ],
       notes: isPt ? ['Inclui suporte nativo a fallback usando as primeiras letras do nome.'] : ['Includes native fallback support using first name letters.'],
     },
     switch: {
       anatomy: ['Switch'],
-      parts: [{ name: 'Switch', description: isPt ? 'Interruptor animado de selecao.' : 'Animated selection switch.' }],
-      notes: isPt ? ['Utilize para alternar preferencias e configuracoes imediatas.'] : ['Use to toggle preferences and immediate settings.'],
+      parts: [{ name: 'Switch', description: isPt ? 'Interruptor animado de seleção.' : 'Animated selection switch.' }],
+      notes: isPt ? ['Utilize para alternar preferências e configurações imediatas.'] : ['Use to toggle preferences and immediate settings.'],
     },
     accordion: {
       anatomy: ['Accordion', 'AccordionItem'],
       parts: [
         { name: 'Accordion', description: isPt ? 'Container do grupo sanfona.' : 'Accordion group container.' },
-        { name: 'AccordionItem', description: isPt ? 'Item individual com titulo e subtitulo.' : 'Individual item with title and subtitle.' },
-        { name: 'AccordionItem.actions', description: isPt ? 'Slot opcional para botoes de acao ao lado da seta.' : 'Optional slot for action buttons next to the chevron.' },
+        { name: 'AccordionItem', description: isPt ? 'Item individual com título e subtítulo.' : 'Individual item with title and subtitle.' },
+        { name: 'AccordionItem.actions', description: isPt ? 'Slot opcional para botões de ação ao lado da seta.' : 'Optional slot for action buttons next to the chevron.' },
       ],
-      notes: isPt ? ['Suporta multipla expansao (type="multiple") ou unica (type="single").', 'Use `actions` para atalhos como adicionar item, abrir configuracoes ou menu contextual.', 'As acoes ficam alinhadas verticalmente ao lado da seta por padrao.'] : ['Supports multiple expansion (type="multiple") or single (type="single").', 'Use `actions` for shortcuts like add item, settings, or contextual menus.', 'Actions are vertically centered next to the chevron by default.'],
+      notes: isPt ? ['Suporta múltipla expansão (type="multiple") ou única (type="single").', 'Use `actions` para atalhos como adicionar item, abrir configurações ou menu contextual.', 'As ações ficam alinhadas verticalmente ao lado da seta por padrão.'] : ['Supports multiple expansion (type="multiple") or single (type="single").', 'Use `actions` for shortcuts like add item, settings, or contextual menus.', 'Actions are vertically centered next to the chevron by default.'],
     },
     alert: {
       anatomy: ['Alert.Root', 'Alert.Title', 'Alert.Description'],
       parts: [
-        { name: 'Alert.Root', description: isPt ? 'Container principal com `variant` e opcao de esconder icone.' : 'Main container with `variant` and optional icon hiding.' },
-        { name: 'Alert.Title', description: isPt ? 'Titulo curto para destacar o contexto do aviso.' : 'Short title to highlight alert context.' },
-        { name: 'Alert.Description', description: isPt ? 'Descricao com instrucoes, causa ou proximo passo.' : 'Description with instructions, cause, or next step.' },
+        { name: 'Alert.Root', description: isPt ? 'Container principal com `variant` e opção de esconder ícone.' : 'Main container with `variant` and optional icon hiding.' },
+        { name: 'Alert.Title', description: isPt ? 'Título curto para destacar o contexto do aviso.' : 'Short title to highlight alert context.' },
+        { name: 'Alert.Description', description: isPt ? 'Descrição com instruções, causa ou próximo passo.' : 'Description with instructions, cause, or next step.' },
       ],
       notes: isPt
-        ? ['Use para feedback persistente em formularios, listas e telas de config.', 'Prefira `Toast` para eventos efemeros e `Alert` para estado visivel continuo.']
+        ? ['Use para feedback persistente em formulários, listas e telas de config.', 'Prefira `Toast` para eventos efêmeros e `Alert` para estado visível contínuo.']
         : ['Use for persistent feedback in forms, lists, and settings pages.', 'Prefer `Toast` for ephemeral events and `Alert` for continuously visible state.'],
     },
     skeleton: {
       anatomy: ['Skeleton'],
       parts: [{ name: 'Skeleton', description: isPt ? 'Bloco visual de carregamento com shimmer opcional.' : 'Visual loading block with optional shimmer.' }],
       notes: isPt
-        ? ['Monte layouts usando varios Skeletons para simular a estrutura final.', 'Use alturas e larguras proximas ao conteudo real para reduzir salto visual.']
+        ? ['Monte layouts usando vários Skeletons para simular a estrutura final.', 'Use alturas e larguras próximas ao conteúdo real para reduzir salto visual.']
         : ['Compose layouts with multiple Skeletons to mimic final structure.', 'Use heights and widths close to real content to reduce visual jumps.'],
     },
     'empty-state': {
       anatomy: ['EmptyState.Root', 'EmptyState.Title', 'EmptyState.Description'],
       parts: [
         { name: 'EmptyState.Root', description: isPt ? 'Container com `title`, `description`, `icon` e `action`.' : 'Container with `title`, `description`, `icon`, and `action`.' },
-        { name: 'EmptyState.Title', description: isPt ? 'Titulo principal do estado vazio.' : 'Main empty-state title.' },
+        { name: 'EmptyState.Title', description: isPt ? 'Título principal do estado vazio.' : 'Main empty-state title.' },
         { name: 'EmptyState.Description', description: isPt ? 'Texto de apoio explicando o estado atual.' : 'Supporting text explaining current state.' },
       ],
       notes: isPt
-        ? ['Use para listas sem dados e resultados de busca sem retorno.', 'Sempre inclua acao de recuperacao quando possivel.']
+        ? ['Use para listas sem dados e resultados de busca sem retorno.', 'Sempre inclua ação de recuperação quando possível.']
         : ['Use for empty data lists and no-result search states.', 'Always include a recovery action when possible.'],
     },
     toast: {
       anatomy: ['ToastProvider', 'useToast', 'Toast'],
       parts: [
-        { name: 'ToastProvider', description: isPt ? 'Obrigatorio no topo da aplicacao.' : 'Mandatory at the root of the app.' },
-        { name: 'useToast', description: isPt ? 'Hook para disparar notificacoes.' : 'Hook to trigger notifications.' },
+        { name: 'ToastProvider', description: isPt ? 'Obrigatório no topo da aplicação.' : 'Mandatory at the root of the app.' },
+        { name: 'useToast', description: isPt ? 'Hook para disparar notificações.' : 'Hook to trigger notifications.' },
       ],
       notes: isPt
-        ? ['As notificacoes suportam variantes (success, error, info).', 'Voce pode definir a posicao padrao no ToastProvider e sobrescrever por chamada no toast().']
+        ? ['As notificações suportam variantes (success, error, info).', 'Você pode definir a posição padrão no ToastProvider e sobrescrever por chamada no toast().']
         : ['Notifications support variants (success, error, info).', 'You can set a default position on ToastProvider and override it per toast() call.'],
     },
     breadcrumb: {
       anatomy: ['Breadcrumb.Root', 'Breadcrumb.List', 'Breadcrumb.Item', 'Breadcrumb.Separator', 'Breadcrumb.Link', 'Breadcrumb.Current'],
       parts: [
-        { name: 'Breadcrumb.Root', description: isPt ? 'Container semantico da trilha.' : 'Semantic breadcrumb container.' },
-        { name: 'Breadcrumb.Link', description: isPt ? 'Link navegavel para niveis anteriores.' : 'Navigable link for previous levels.' },
+        { name: 'Breadcrumb.Root', description: isPt ? 'Container semântico da trilha.' : 'Semantic breadcrumb container.' },
+        { name: 'Breadcrumb.Link', description: isPt ? 'Link navegável para níveis anteriores.' : 'Navigable link for previous levels.' },
         { name: 'Breadcrumb.Current', description: isPt ? 'Item atual com `aria-current="page"`.' : 'Current item with `aria-current="page"`.' },
       ],
       notes: isPt
-        ? ['Use para contexto de navegação em telas profundas.', 'Evite mais de 4-5 niveis para manter legibilidade.']
+        ? ['Use para contexto de navegação em telas profundas.', 'Evite mais de 4-5 níveis para manter legibilidade.']
         : ['Use for navigation context on deep screens.', 'Avoid more than 4-5 levels to keep readability.'],
     },
     pagination: {
       anatomy: ['Pagination'],
       parts: [
-        { name: 'currentPage', description: isPt ? 'Pagina ativa atual (controlado pelo estado externo).' : 'Current active page (externally controlled state).' },
-        { name: 'totalPages', description: isPt ? 'Total de paginas disponiveis.' : 'Total available pages.' },
-        { name: 'onPageChange', description: isPt ? 'Callback disparado em mudancas de pagina.' : 'Callback fired on page changes.' },
+        { name: 'currentPage', description: isPt ? 'Página ativa atual (controlado pelo estado externo).' : 'Current active page (externally controlled state).' },
+        { name: 'totalPages', description: isPt ? 'Total de páginas disponíveis.' : 'Total available pages.' },
+        { name: 'onPageChange', description: isPt ? 'Callback disparado em mudanças de página.' : 'Callback fired on page changes.' },
       ],
       notes: isPt
         ? ['Comprime listas longas usando ellipsis automaticamente.', 'Funciona melhor quando integrado com filtros e busca.']
@@ -376,7 +376,7 @@ function getStructuredMeta(id: string, isPt: boolean) {
         { name: 'Stepper.Item', description: isPt ? 'Etapa declarativa com `value`, `label` e `description`.' : 'Declarative step with `value`, `label`, and `description`.' },
       ],
       notes: isPt
-        ? ['Ideal para onboarding e fluxos de checkout/configuracao.', 'A etapa atual e as concluidas ficam visualmente destacadas.']
+        ? ['Ideal para onboarding e fluxos de checkout/configuração.', 'A etapa atual e as concluídas ficam visualmente destacadas.']
         : ['Ideal for onboarding and checkout/settings flows.', 'Current and completed steps are visually highlighted.'],
     },
     'table-toolbar': {
@@ -384,30 +384,30 @@ function getStructuredMeta(id: string, isPt: boolean) {
       parts: [
         { name: 'searchValue', description: isPt ? 'Valor controlado do campo de busca.' : 'Controlled value of the search field.' },
         { name: 'filtersSlot', description: isPt ? 'Slot para filtros (selects, tags, toggles).' : 'Slot for filters (selects, tags, toggles).' },
-        { name: 'primaryAction', description: isPt ? 'Acao principal alinhada a direita.' : 'Primary action aligned to the right.' },
+        { name: 'primaryAction', description: isPt ? 'Ação principal alinhada a direita.' : 'Primary action aligned to the right.' },
       ],
       notes: isPt
-        ? ['Use junto do DataTable para padronizar busca e filtros.', 'Em mobile, deixe filtros essenciais e simplifique os secundarios.']
+        ? ['Use junto do DataTable para padronizar busca e filtros.', 'Em mobile, deixe filtros essenciais e simplifique os secundários.']
         : ['Use with DataTable to standardize search and filters.', 'On mobile, keep essential filters and simplify secondary ones.'],
     },
     'data-table': {
       anatomy: ['DataTable'],
       parts: [
-        { name: 'columns', description: isPt ? 'Define cabecalhos, alinhamento e render customizada por coluna.' : 'Defines headers, alignment, and custom render per column.' },
+        { name: 'columns', description: isPt ? 'Define cabeçalhos, alinhamento e render customizada por coluna.' : 'Defines headers, alignment, and custom render per column.' },
         { name: 'data', description: isPt ? 'Lista de registros renderizados por linha.' : 'List of records rendered by row.' },
-        { name: 'empty', description: isPt ? 'Conteudo mostrado quando nao ha registros.' : 'Content shown when there are no records.' },
+        { name: 'empty', description: isPt ? 'Conteúdo mostrado quando não há registros.' : 'Content shown when there are no records.' },
       ],
       notes: isPt
-        ? ['Combine com Pagination para listas longas.', 'Use render customizado para status, badges e acoes por linha.']
+        ? ['Combine com Pagination para listas longas.', 'Use render customizado para status, badges e ações por linha.']
         : ['Combine with Pagination for long lists.', 'Use custom rendering for statuses, badges, and row actions.'],
     },
     tabs: {
       anatomy: ['Tabs', 'TabsList', 'TabsTrigger', 'TabsContent'],
       parts: [
-        { name: 'Tabs', description: isPt ? 'Controla o estado da selecao de abas.' : 'Controls tab selection state.' },
-        { name: 'TabsList', description: isPt ? 'Agrupa os botoes de gatilho.' : 'Groups trigger buttons.' },
+        { name: 'Tabs', description: isPt ? 'Controla o estado da seleção de abas.' : 'Controls tab selection state.' },
+        { name: 'TabsList', description: isPt ? 'Agrupa os botões de gatilho.' : 'Groups trigger buttons.' },
       ],
-      notes: isPt ? ['Transita perfeitamente as animacoes de entrada de conteudo.', 'Suporta variantes visuais com `variant="solid"` (padrao) e `variant="baseline"`.'] : ['Perfectly transitions content entry animations.', 'Supports visual variants with `variant="solid"` (default) and `variant="baseline"`.'],
+      notes: isPt ? ['Transita perfeitamente as animações de entrada de conteúdo.', 'Suporta variantes visuais com `variant="solid"` (padrão) e `variant="baseline"`.'] : ['Perfectly transitions content entry animations.', 'Supports visual variants with `variant="solid"` (default) and `variant="baseline"`.'],
     },
   } as const
 
@@ -423,7 +423,7 @@ export function createComponentDocs(language: Language): ComponentDoc[] {
     name: 'Button',
     category: 'primitive',
     icon: <MousePointerClick size={16} strokeWidth={1.8} />,
-    description: isPt ? 'CTA principal e secundario com pill radius, gradiente e elevacao leve.' : 'Primary and secondary CTA with pill radius, gradient and soft elevation.',
+    description: isPt ? 'CTA principal e secundário com pill radius, gradiente e elevação leve.' : 'Primary and secondary CTA with pill radius, gradient and soft elevation.',
     source: 'src/lib/components/button.tsx',
     importCode: "import { Button } from '@/lib'",
     snippet: isPt ? '<Button>Iniciar fluxo</Button>' : '<Button>Launch flow</Button>',
@@ -432,22 +432,22 @@ export function createComponentDocs(language: Language): ComponentDoc[] {
     preview: (
       <div className="flex flex-wrap gap-3">
         <Button>{isPt ? 'Iniciar fluxo' : 'Launch flow'}</Button>
-        <Button variant="secondary">{isPt ? 'Secundario' : 'Secondary'}</Button>
+        <Button variant="secondary">{isPt ? 'Secundário' : 'Secondary'}</Button>
         <Button disabled>{isPt ? 'Desabilitado' : 'Disabled'}</Button>
         <Button className="w-full sm:w-auto">{isPt ? 'CTA em largura total' : 'Full width CTA'}</Button>
       </div>
     ),
     examples: [
       {
-        title: isPt ? 'Botao primario' : 'Primary button',
+        title: isPt ? 'Botão primário' : 'Primary button',
         code: isPt ? '<Button>Iniciar fluxo</Button>' : '<Button>Launch flow</Button>',
       },
       {
-        title: isPt ? 'Botao secundario' : 'Secondary button',
-        code: isPt ? '<Button variant="secondary">Secundario</Button>' : '<Button variant="secondary">Secondary</Button>',
+        title: isPt ? 'Botão secundário' : 'Secondary button',
+        code: isPt ? '<Button variant="secondary">Secundário</Button>' : '<Button variant="secondary">Secondary</Button>',
       },
       {
-        title: isPt ? 'Botao desabilitado' : 'Disabled button',
+        title: isPt ? 'Botão desabilitado' : 'Disabled button',
         code: isPt ? '<Button disabled>Desabilitado</Button>' : '<Button disabled>Disabled</Button>',
       },
     ],
@@ -457,13 +457,13 @@ export function createComponentDocs(language: Language): ComponentDoc[] {
     name: 'GlassPanel',
     category: 'surface',
     icon: <PanelsTopLeft size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Painel base com glassmorphism e partes compostas para header, titulo e descricao.' : 'Base panel with glassmorphism and composable parts for header, title and description.',
+    description: isPt ? 'Painel base com glassmorphism e partes compostas para header, título e descrição.' : 'Base panel with glassmorphism and composable parts for header, title and description.',
     source: 'src/lib/components/glass-panel.tsx',
     importCode: "import { GlassPanel } from '@/lib'",
     snippet: isPt ? `<GlassPanel.Root className="p-2">
   <GlassPanel.Header>
-    <GlassPanel.Title>Titulo</GlassPanel.Title>
-    <GlassPanel.Description>Descricao</GlassPanel.Description>
+    <GlassPanel.Title>Título</GlassPanel.Title>
+    <GlassPanel.Description>Descrição</GlassPanel.Description>
   </GlassPanel.Header>
 </GlassPanel.Root>` : `<GlassPanel.Root className="p-2">
   <GlassPanel.Header>
@@ -480,14 +480,14 @@ export function createComponentDocs(language: Language): ComponentDoc[] {
             <SectionLabel>{isPt ? 'Preview Default' : 'Default Preview'}</SectionLabel>
             <GlassPanel.Title className="mt-4">{isPt ? 'Bloco premium' : 'Premium block'}</GlassPanel.Title>
             <GlassPanel.Description>
-              {isPt ? 'Superficie principal para auth containers e hero cards.' : 'Primary surface for auth containers and hero cards.'}
+              {isPt ? 'Superfície principal para auth containers e hero cards.' : 'Primary surface for auth containers and hero cards.'}
             </GlassPanel.Description>
           </GlassPanel.Header>
         </GlassPanel.Root>
         <GlassPanel.Root className="p-2 opacity-50">
           <GlassPanel.Header>
             <SectionLabel>{isPt ? 'Estado Inativo' : 'Inactive State'}</SectionLabel>
-            <GlassPanel.Title className="mt-4">{isPt ? 'Bloco secundario' : 'Secondary block'}</GlassPanel.Title>
+            <GlassPanel.Title className="mt-4">{isPt ? 'Bloco secundário' : 'Secondary block'}</GlassPanel.Title>
             <GlassPanel.Description>
               {isPt ? 'Pode ser usado com opacidade reduzida para hierarquia.' : 'Can be used with reduced opacity for hierarchy.'}
             </GlassPanel.Description>
@@ -501,7 +501,7 @@ export function createComponentDocs(language: Language): ComponentDoc[] {
     name: 'SiteBackground',
     category: 'surface',
     icon: <Layers size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Fundo global fixo com cores difusas e grade opcional para o showcase da aplicacao.' : 'Fixed global background with diffuse colors and optional grid for the showcase app.',
+    description: isPt ? 'Fundo global fixo com cores difusas e grade opcional para o showcase da aplicação.' : 'Fixed global background with diffuse colors and optional grid for the showcase app.',
     source: 'src/features/shared/site-background.tsx',
     importCode: "import { SiteBackground } from '@/features/shared/site-background'",
     snippet: isPt ? `<SiteBackground settings={{
@@ -550,7 +550,7 @@ updateSettings({
       {
         name: 'intensity',
         type: "'soft' | 'medium' | 'strong'",
-        description: isPt ? 'Define o peso visual da composicao do fundo.' : 'Defines the visual weight of the background composition.',
+        description: isPt ? 'Define o peso visual da composição do fundo.' : 'Defines the visual weight of the background composition.',
       },
       {
         name: 'gridStyle',
@@ -564,13 +564,13 @@ updateSettings({
     name: 'SectionHeader',
     category: 'typography',
     icon: <CaseSensitive size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Cabecalho de secao com eyebrow, heading e descricao em layout consistente.' : 'Section heading block with eyebrow, heading, and description in a consistent layout.',
+    description: isPt ? 'Cabeçalho de seção com eyebrow, heading e descrição em layout consistente.' : 'Section heading block with eyebrow, heading, and description in a consistent layout.',
     source: 'src/lib/components/section-header.tsx',
     importCode: "import { SectionHeader } from '@/lib'",
     snippet: isPt ? `<SectionHeader
   eyebrow="Plataforma"
-  heading="Equipe e governanca"
-  description="Gerencie membros, papeis e acessos em um unico lugar."
+  heading="Equipe e governança"
+  description="Gerencie membros, papéis e acessos em um único lugar."
 />` : `<SectionHeader
   eyebrow="Platform"
   heading="Team and governance"
@@ -581,8 +581,8 @@ updateSettings({
     preview: (
       <SectionHeader
         eyebrow={isPt ? 'Plataforma' : 'Platform'}
-        heading={isPt ? 'Equipe e governanca' : 'Team and governance'}
-        description={isPt ? 'Gerencie membros, papeis e acessos em um unico lugar.' : 'Manage members, roles, and access in one place.'}
+        heading={isPt ? 'Equipe e governança' : 'Team and governance'}
+        description={isPt ? 'Gerencie membros, papéis e acessos em um único lugar.' : 'Manage members, roles, and access in one place.'}
       />
     ),
   },
@@ -591,13 +591,13 @@ updateSettings({
     name: 'SectionLabel',
     category: 'typography',
     icon: <CaseSensitive size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Eyebrow tecnico com linha decorativa e tracking alto.' : 'Technical eyebrow with decorative line and high tracking.',
+    description: isPt ? 'Eyebrow técnico com linha decorativa e tracking alto.' : 'Technical eyebrow with decorative line and high tracking.',
     source: 'src/lib/components/section-label.tsx',
     importCode: "import { SectionLabel } from '@/lib'",
-    snippet: isPt ? '<SectionLabel>Direcao do sistema</SectionLabel>' : '<SectionLabel>System direction</SectionLabel>',
+    snippet: isPt ? '<SectionLabel>Direção do sistema</SectionLabel>' : '<SectionLabel>System direction</SectionLabel>',
     href: '#components/section-label',
     urlText: 'components/section-label',
-    preview: <SectionLabel>{isPt ? 'Direcao do sistema' : 'System direction'}</SectionLabel>,
+    preview: <SectionLabel>{isPt ? 'Direção do sistema' : 'System direction'}</SectionLabel>,
   },
   {
     id: 'separator',
@@ -631,7 +631,7 @@ updateSettings({
     name: 'Tag',
     category: 'feedback',
     icon: <Tags size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Chip tecnico para stacks, categorias e highlights.' : 'Technical chip for stacks, categories and highlights.',
+    description: isPt ? 'Chip técnico para stacks, categorias e highlights.' : 'Technical chip for stacks, categories and highlights.',
     source: 'src/lib/components/tag.tsx',
     importCode: "import { Tag } from '@/lib'",
     snippet: '<Tag>tailwind v4</Tag>',
@@ -652,7 +652,7 @@ updateSettings({
     name: 'CodeBlock',
     category: 'typography',
     icon: <Code2 size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Bloco de codigo responsivo com abas de linguagem e toggle entre modo colorido e cor unica.' : 'Responsive code block with language tabs and toggle between colorful and single-color mode.',
+    description: isPt ? 'Bloco de código responsivo com abas de linguagem e toggle entre modo colorido e cor única.' : 'Responsive code block with language tabs and toggle between colorful and single-color mode.',
     source: 'src/lib/components/code-block.tsx',
     importCode: "import { CodeBlock } from '@/lib'",
     snippet: isPt ? `<CodeBlock
@@ -700,13 +700,13 @@ updateSettings({
     name: 'Input',
     category: 'form',
     icon: <TextCursorInput size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Campo com anatomia composta para root, label, field e hint, mantendo suporte a icones e motion configuravel.' : 'Field with composable anatomy for root, label, field and hint, keeping icon and configurable motion support.',
+    description: isPt ? 'Campo com anatomia composta para root, label, field e hint, mantendo suporte a ícones e motion configurável.' : 'Field with composable anatomy for root, label, field and hint, keeping icon and configurable motion support.',
     source: 'src/lib/components/input.tsx',
     importCode: "import { Input } from '@/lib'",
     snippet: isPt ? `<Input.Root>
   <Input.Label>Email profissional</Input.Label>
   <Input.Field fieldMotion="glow" icon={<Mail />} placeholder="name@company.com" />
-  <Input.Hint>Campo principal do formulario.</Input.Hint>
+  <Input.Hint>Campo principal do formulário.</Input.Hint>
 </Input.Root>` : `<Input.Root>
   <Input.Label>Work email</Input.Label>
   <Input.Field fieldMotion="glow" icon={<Mail />} placeholder="name@company.com" />
@@ -733,9 +733,9 @@ updateSettings({
         </Input.Root>
 
         <Input.Root>
-          <Input.Label className="text-red-400">{isPt ? 'Erro de validacao' : 'Validation error'}</Input.Label>
+          <Input.Label className="text-red-400">{isPt ? 'Erro de validação' : 'Validation error'}</Input.Label>
           <Input.Field fieldMotion="subtle" icon={<Mail size={18} className="text-red-400" />} className="border-red-400/50 bg-red-400/5" placeholder="Erro..." />
-          <Input.Hint className="text-red-400">{isPt ? 'Obrigatorio.' : 'Required.'}</Input.Hint>
+          <Input.Hint className="text-red-400">{isPt ? 'Obrigatório.' : 'Required.'}</Input.Hint>
         </Input.Root>
       </div>
     ),
@@ -745,10 +745,10 @@ updateSettings({
     name: 'FormField',
     category: 'form',
     icon: <CaseSensitive size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Estrutura base para padronizar label, hint e mensagens de validacao em qualquer campo.' : 'Base structure to standardize labels, hints, and validation messages for any field.',
+    description: isPt ? 'Estrutura base para padronizar label, hint e mensagens de validação em qualquer campo.' : 'Base structure to standardize labels, hints, and validation messages for any field.',
     source: 'src/lib/components/form-field.tsx',
     importCode: "import { FormField, FormHint, FormMessage, Input } from '@/lib'",
-    snippet: isPt ? `<FormField label="Email" required message="Campo obrigatorio" htmlFor="work-email">
+    snippet: isPt ? `<FormField label="Email" required message="Campo obrigatório" htmlFor="work-email">
   <Input.Field id="work-email" placeholder="name@company.com" />
 </FormField>` : `<FormField label="Email" required message="Required field" htmlFor="work-email">
   <Input.Field id="work-email" placeholder="name@company.com" />
@@ -761,7 +761,7 @@ updateSettings({
           hint={isPt ? 'Use e-mail corporativo.' : 'Use your company email.'}
           htmlFor="docs-form-field-email"
           label={isPt ? 'Email profissional' : 'Work email'}
-          message={isPt ? 'Campo obrigatorio.' : 'This field is required.'}
+          message={isPt ? 'Campo obrigatório.' : 'This field is required.'}
           required
         >
           <Input.Field icon={<Mail size={18} />} id="docs-form-field-email" placeholder="name@company.com" type="email" />
@@ -769,8 +769,8 @@ updateSettings({
 
         <FormField className="rounded-[8px] border border-[color:var(--card-border)] bg-[color:var(--surface-base)] p-3" htmlFor="docs-form-field-slack" label={isPt ? 'Canal interno' : 'Internal channel'}>
           <Input.Field id="docs-form-field-slack" placeholder={isPt ? '#produto-design' : '#product-design'} />
-          <FormHint>{isPt ? 'Padrao de comunicacao da squad.' : 'Default communication channel for the squad.'}</FormHint>
-          <FormMessage tone="success">{isPt ? 'Configuracao valida.' : 'Configuration looks valid.'}</FormMessage>
+          <FormHint>{isPt ? 'Padrão de comunicação da squad.' : 'Default communication channel for the squad.'}</FormHint>
+          <FormMessage tone="success">{isPt ? 'Configuração valida.' : 'Configuration looks valid.'}</FormMessage>
         </FormField>
       </div>
     ),
@@ -780,12 +780,12 @@ updateSettings({
     name: 'Checkbox',
     category: 'form',
     icon: <CheckSquare size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Checkbox unico (booleano) para uma unica opcao de consentimento ou preferencia.' : 'Single boolean checkbox for one consent or preference option.',
+    description: isPt ? 'Checkbox único (booleano) para uma única opção de consentimento ou preferência.' : 'Single boolean checkbox for one consent or preference option.',
     source: 'src/lib/components/checkbox.tsx',
     importCode: "import { Checkbox } from '@/lib'",
     snippet: isPt ? `<Checkbox
   label="Aceito os termos"
-  hint="Voce pode remover esse aceite depois."
+  hint="Você pode remover esse aceite depois."
   framed={false}
 />` : `<Checkbox
   label="I accept the terms"
@@ -798,7 +798,7 @@ updateSettings({
       <div className="flex flex-col gap-4 w-full max-w-[400px]">
         <Checkbox 
           label={isPt ? 'Aceito os termos' : 'I accept the terms'} 
-          hint={isPt ? 'Consentimento obrigatorio para continuar.' : 'Required consent to continue.'} 
+          hint={isPt ? 'Consentimento obrigatório para continuar.' : 'Required consent to continue.'} 
           defaultChecked 
         />
         <Checkbox.Item 
@@ -807,8 +807,8 @@ updateSettings({
         />
         <div className="opacity-50 pointer-events-none">
           <Checkbox 
-            label={isPt ? 'Acao desabilitada' : 'Disabled action'} 
-            hint={isPt ? 'Opcao fora de acesso' : 'Option out of reach'}
+            label={isPt ? 'Ação desabilitada' : 'Disabled action'} 
+            hint={isPt ? 'Opção fora de acesso' : 'Option out of reach'}
           />
         </div>
       </div>
@@ -819,10 +819,10 @@ updateSettings({
     name: 'CheckboxGroup',
     category: 'form',
     icon: <CheckSquare size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Grupo de checkbox com selecao multipla (pode marcar varias opcoes).' : 'Checkbox group with multiple selection (users can mark multiple options).',
+    description: isPt ? 'Grupo de checkbox com seleção múltipla (pode marcar várias opções).' : 'Checkbox group with multiple selection (users can mark multiple options).',
     source: 'src/lib/components/checkbox-group.tsx',
     importCode: "import { CheckboxGroup } from '@/lib'",
-    snippet: isPt ? `<CheckboxGroup label="Notificacoes" defaultValue={["product"]}>
+    snippet: isPt ? `<CheckboxGroup label="Notificações" defaultValue={["product"]}>
   <CheckboxGroup.Item value="product" label="Produto" />
   <CheckboxGroup.Item value="billing" label="Faturamento" />
 </CheckboxGroup>` : `<CheckboxGroup label="Notifications" defaultValue={["product"]}>
@@ -835,11 +835,11 @@ updateSettings({
       <CheckboxGroup
         defaultValue={['product']}
         hint={isPt ? 'Selecione todos os temas que deseja receber.' : 'Select all topics you want to receive.'}
-        label={isPt ? 'Notificacoes por e-mail' : 'Email notifications'}
+        label={isPt ? 'Notificações por e-mail' : 'Email notifications'}
       >
         <CheckboxGroup.Item description={isPt ? 'Lançamentos e changelogs.' : 'Releases and changelogs.'} label={isPt ? 'Produto' : 'Product'} value="product" />
         <CheckboxGroup.Item description={isPt ? 'Pagamentos e vencimentos.' : 'Payments and due dates.'} label={isPt ? 'Faturamento' : 'Billing'} value="billing" />
-        <CheckboxGroup.Item description={isPt ? 'Incidentes e alertas.' : 'Incidents and alerts.'} label={isPt ? 'Operacoes' : 'Operations'} value="ops" />
+        <CheckboxGroup.Item description={isPt ? 'Incidentes e alertas.' : 'Incidents and alerts.'} label={isPt ? 'Operações' : 'Operations'} value="ops" />
       </CheckboxGroup>
     ),
   },
@@ -848,7 +848,7 @@ updateSettings({
     name: 'RadioGroup',
     category: 'form',
     icon: <ListFilter size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Grupo de radio com escolha exclusiva (somente uma opcao ativa).' : 'Radio group with exclusive selection (only one active option).',
+    description: isPt ? 'Grupo de radio com escolha exclusiva (somente uma opção ativa).' : 'Radio group with exclusive selection (only one active option).',
     source: 'src/lib/components/radio-group.tsx',
     importCode: "import { RadioGroup } from '@/lib'",
     snippet: isPt ? `<RadioGroup label="Plano" defaultValue="team">
@@ -863,12 +863,12 @@ updateSettings({
     preview: (
       <RadioGroup
         defaultValue="team"
-        hint={isPt ? 'Apenas uma opcao pode permanecer ativa.' : 'Only one option can stay active.'}
+        hint={isPt ? 'Apenas uma opção pode permanecer ativa.' : 'Only one option can stay active.'}
         label={isPt ? 'Plano da equipe' : 'Team plan'}
       >
-        <RadioGroup.Item description={isPt ? 'Para testes e prototipos.' : 'For tests and prototypes.'} label="Starter" value="starter" />
-        <RadioGroup.Item description={isPt ? 'Para squads em producao.' : 'For squads in production.'} label="Team" value="team" />
-        <RadioGroup.Item description={isPt ? 'Governanca corporativa e SSO.' : 'Enterprise governance and SSO.'} label="Scale" value="scale" />
+        <RadioGroup.Item description={isPt ? 'Para testes e protótipos.' : 'For tests and prototypes.'} label="Starter" value="starter" />
+        <RadioGroup.Item description={isPt ? 'Para squads em produção.' : 'For squads in production.'} label="Team" value="team" />
+        <RadioGroup.Item description={isPt ? 'Governança corporativa e SSO.' : 'Enterprise governance and SSO.'} label="Scale" value="scale" />
       </RadioGroup>
     ),
   },
@@ -877,7 +877,7 @@ updateSettings({
     name: 'Combobox',
     category: 'form',
     icon: <ListFilter size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Select com busca para listas maiores e selecao rapida.' : 'Searchable select for larger lists and quick selection.',
+    description: isPt ? 'Select com busca para listas maiores e seleção rápida.' : 'Searchable select for larger lists and quick selection.',
     source: 'src/lib/components/combobox.tsx',
     importCode: "import { Combobox } from '@/lib'",
     snippet: isPt ? `<Combobox label="Framework" defaultValue="react">
@@ -894,7 +894,7 @@ updateSettings({
         <Combobox
           defaultValue="react"
           emptyLabel={isPt ? 'Sem resultados para este termo.' : 'No results for this search.'}
-          hint={isPt ? 'Digite para filtrar por nome ou descricao.' : 'Type to filter by name or description.'}
+          hint={isPt ? 'Digite para filtrar por nome ou descrição.' : 'Type to filter by name or description.'}
           label={isPt ? 'Framework principal' : 'Primary framework'}
           searchPlaceholder={isPt ? 'Buscar framework...' : 'Search framework...'}
         >
@@ -921,12 +921,12 @@ updateSettings({
     name: 'Select',
     category: 'form',
     icon: <ListFilter size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Campo de selecao para opcoes fechadas com gatilho compacto.' : 'Selection field for closed options with a compact trigger.',
+    description: isPt ? 'Campo de seleção para opções fechadas com gatilho compacto.' : 'Selection field for closed options with a compact trigger.',
     source: 'src/lib/components/select.tsx',
     importCode: "import { Select } from '@/lib'",
     snippet: isPt ? `<Select label="Prioridade" hint="Use para listas curtas." defaultValue="medium">
     <Select.Option value="low" label="Baixa" />
-    <Select.Option value="medium" label="Media" />
+    <Select.Option value="medium" label="Média" />
     <Select.Option value="high" label="Alta" />
 </Select>` : `<Select label="Priority" hint="Use for short lists." defaultValue="medium">
     <Select.Option value="low" label="Low" />
@@ -943,7 +943,7 @@ updateSettings({
           label={isPt ? 'Prioridade Ativa' : 'Active Priority'}
         >
           <Select.Option label={isPt ? 'Baixa' : 'Low'} value="low" />
-          <Select.Option label={isPt ? 'Media' : 'Medium'} value="medium" />
+          <Select.Option label={isPt ? 'Média' : 'Medium'} value="medium" />
           <Select.Option label={isPt ? 'Alta' : 'High'} value="high" />
         </Select>
 
@@ -961,25 +961,25 @@ updateSettings({
     name: isPt ? 'Input Date' : 'Input Date',
     category: 'form',
     icon: <CalendarDays size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Campo de data customizado com digitacao manual, calendario, presets, modo range e motion configuravel.' : 'Custom date field with manual typing, calendar, presets, range mode and configurable motion.',
+    description: isPt ? 'Campo de data customizado com digitação manual, calendário, presets, modo range e motion configurável.' : 'Custom date field with manual typing, calendar, presets, range mode and configurable motion.',
     source: 'src/lib/components/date-input.tsx',
     importCode: "import { DateInput } from '@/lib'",
     snippet: isPt ? `<DateInput label="Data" fieldMotion="glow" />
-<DateInput label="Periodo" mode="range" fieldMotion="none" />` : `<DateInput label="Date" fieldMotion="glow" />
+<DateInput label="Período" mode="range" fieldMotion="none" />` : `<DateInput label="Date" fieldMotion="glow" />
 <DateInput label="Range" mode="range" fieldMotion="none" />`,
     href: '#components/input-date',
     urlText: 'components/input-date',
     preview: (
       <div className="grid gap-2">
         <DateInput
-          hint={isPt ? 'Inclui atalhos: hoje, amanha, ontem e em 7 dias.' : 'Includes shortcuts: today, tomorrow, yesterday and in 7 days.'}
+          hint={isPt ? 'Inclui atalhos: hoje, amanhã, ontem e em 7 dias.' : 'Includes shortcuts: today, tomorrow, yesterday and in 7 days.'}
           fieldMotion="glow"
           label={isPt ? 'Data de entrega' : 'Delivery date'}
         />
         <DateInput
-          hint={isPt ? 'Inclui atalhos para ultimos 7/30 dias, mes atual e mes anterior.' : 'Includes shortcuts for last 7/30 days, this month and previous month.'}
+          hint={isPt ? 'Inclui atalhos para últimos 7/30 dias, mês atual e mês anterior.' : 'Includes shortcuts for last 7/30 days, this month and previous month.'}
           fieldMotion="none"
-          label={isPt ? 'Periodo de analise' : 'Analysis range'}
+          label={isPt ? 'Período de análise' : 'Analysis range'}
           mode="range"
         />
       </div>
@@ -990,17 +990,17 @@ updateSettings({
     name: isPt ? 'Input Time' : 'Input Time',
     category: 'form',
     icon: <Clock3 size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Campo de hora customizado, sem seletor nativo do browser e com motion configuravel.' : 'Custom time field without the browser native picker and with configurable motion.',
+    description: isPt ? 'Campo de hora customizado, sem seletor nativo do browser e com motion configurável.' : 'Custom time field without the browser native picker and with configurable motion.',
     source: 'src/lib/components/time-input.tsx',
     importCode: "import { TimeInput } from '@/lib'",
-    snippet: isPt ? '<TimeInput label="Horario" fieldMotion="lift" />' : '<TimeInput label="Time" fieldMotion="lift" />',
+    snippet: isPt ? '<TimeInput label="Horário" fieldMotion="lift" />' : '<TimeInput label="Time" fieldMotion="lift" />',
     href: '#components/input-time',
     urlText: 'components/input-time',
     preview: (
       <TimeInput
         hint={isPt ? 'Ideal para agendas e janelas de atendimento.' : 'Ideal for schedules and support windows.'}
         fieldMotion="lift"
-        label={isPt ? 'Horario da reuniao' : 'Meeting time'}
+        label={isPt ? 'Horário da reunião' : 'Meeting time'}
       />
     ),
   },
@@ -1009,7 +1009,7 @@ updateSettings({
     name: isPt ? 'Input Number' : 'Input Number',
     category: 'form',
     icon: <Hash size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Campo numerico customizado com controles de + e - e motion configuravel.' : 'Custom numeric field with + and - controls and configurable motion.',
+    description: isPt ? 'Campo numérico customizado com controles de + e - e motion configurável.' : 'Custom numeric field with + and - controls and configurable motion.',
     source: 'src/lib/components/number-input.tsx',
     importCode: "import { NumberInput } from '@/lib'",
     snippet: isPt ? '<NumberInput label="Quantidade" min={1} step={1} fieldMotion="glow" />' : '<NumberInput label="Quantity" min={1} step={1} fieldMotion="glow" />',
@@ -1021,7 +1021,7 @@ updateSettings({
           defaultValue={1}
           fieldMotion="glow"
           hint={isPt ? 'Use min/max e step.' : 'Use min/max and step.'}
-          label={isPt ? 'Quantidade de licencas' : 'License quantity'}
+          label={isPt ? 'Quantidade de licenças' : 'License quantity'}
           min={1}
           step={1}
         />
@@ -1041,7 +1041,7 @@ updateSettings({
     name: 'Textarea',
     category: 'form',
     icon: <BetweenHorizontalStart size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Area de texto com estrutura composta para label, field, hint, footer e motion configuravel.' : 'Textarea with composable structure for label, field, hint, footer and configurable motion.',
+    description: isPt ? 'Área de texto com estrutura composta para label, field, hint, footer e motion configurável.' : 'Textarea with composable structure for label, field, hint, footer and configurable motion.',
     source: 'src/lib/components/textarea.tsx',
     importCode: "import { Textarea } from '@/lib'",
     snippet: isPt ? `<Textarea.Root>
@@ -1059,12 +1059,12 @@ updateSettings({
       <div className="grid gap-6 w-full max-w-[640px] sm:grid-cols-2">
         <Textarea.Root>
           <Textarea.Label>{isPt ? 'Resumo do projeto' : 'Project brief'}</Textarea.Label>
-          <Textarea.Field fieldMotion="lift" placeholder={isPt ? 'Descreva produto, prazo e direcao visual...' : 'Describe the product, timeline and visual direction...'} />
+          <Textarea.Field fieldMotion="lift" placeholder={isPt ? 'Descreva produto, prazo e direção visual...' : 'Describe the product, timeline and visual direction...'} />
           <Textarea.Hint>{isPt ? 'Mensagem inicial.' : 'Initial message.'}</Textarea.Hint>
         </Textarea.Root>
         <Textarea.Root className="opacity-60 pointer-events-none">
           <Textarea.Label>{isPt ? 'Mensagem Oculta (Disabled)' : 'Hidden Message (Disabled)'}</Textarea.Label>
-          <Textarea.Field fieldMotion="none" placeholder={isPt ? 'Nao pode ser editado...' : 'Cannot be edited...'} disabled />
+          <Textarea.Field fieldMotion="none" placeholder={isPt ? 'Não pode ser editado...' : 'Cannot be edited...'} disabled />
         </Textarea.Root>
       </div>
     ),
@@ -1079,8 +1079,8 @@ updateSettings({
     importCode: "import { Card } from '@/lib'",
     snippet: isPt ? `<Card.Root variant="subtle">
   <Card.Header>
-    <Card.Title>Titulo</Card.Title>
-    <Card.Description>Descricao</Card.Description>
+    <Card.Title>Título</Card.Title>
+    <Card.Description>Descrição</Card.Description>
   </Card.Header>
 </Card.Root>` : `<Card.Root variant="subtle">
   <Card.Header>
@@ -1107,7 +1107,7 @@ updateSettings({
         <Card.Root className="p-2 border-[color:var(--accent-line)] opacity-80" variant="subtle">
           <Card.Header>
             <Card.Title className="text-[color:var(--accent-line)]">{isPt ? 'Outline (Custom)' : 'Outline (Custom)'}</Card.Title>
-            <Card.Description>{isPt ? 'Exemplo com customizacao de borda ativa.' : 'Example with active border customization.'}</Card.Description>
+            <Card.Description>{isPt ? 'Exemplo com customização de borda ativa.' : 'Example with active border customization.'}</Card.Description>
           </Card.Header>
         </Card.Root>
       </div>
@@ -1118,7 +1118,7 @@ updateSettings({
     name: 'SideRail',
     category: 'navigation',
     icon: <BetweenHorizontalStart size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Navegacao lateral completa para app shell com estados de pin, colapso, mobile e area inferior customizavel.' : 'Complete side navigation for app shells with pin, collapse, mobile states, and custom bottom area.',
+    description: isPt ? 'Navegação lateral completa para app shell com estados de pin, colapso, mobile e área inferior customizável.' : 'Complete side navigation for app shells with pin, collapse, mobile states, and custom bottom area.',
     source: 'src/lib/components/side-rail.tsx',
     importCode: "import { SideRail } from '@/lib'",
     snippet: isPt ? `<SideRail
@@ -1141,7 +1141,7 @@ updateSettings({
         </p>
         <p className="mt-2 text-sm leading-6 text-[color:var(--text-soft)]">
           {isPt
-            ? 'O SideRail controla o shell principal da aplicacao e deve ser usado na raiz do layout. Nesta docs voce encontra API, snippet e source para implementacao.'
+            ? 'O SideRail controla o shell principal da aplicação e deve ser usado na raiz do layout. Nesta docs você encontra API, snippet e source para implementação.'
             : 'SideRail controls the main app shell and should be used at the layout root. In docs you get API, snippet, and source for implementation.'}
         </p>
         <div className="mt-3 rounded-[8px] border border-[color:var(--card-border)] bg-[color:var(--surface-base)] p-2">
@@ -1168,7 +1168,7 @@ updateSettings({
     name: 'Modal',
     category: 'overlay',
     icon: <Waypoints size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Dialog composicional para fluxos focados, confirmacoes e detalhes.' : 'Composable dialog for focused flows, confirmations and details.',
+    description: isPt ? 'Dialog composicional para fluxos focados, confirmações e detalhes.' : 'Composable dialog for focused flows, confirmations and details.',
     source: 'src/lib/components/modal.tsx',
     importCode: "import { Modal } from '@/lib'",
     snippet: isPt ? `<Modal.Root>
@@ -1176,9 +1176,9 @@ updateSettings({
   <Modal.Content>
     <Modal.Header>
       <Modal.Title>Detalhes</Modal.Title>
-      <Modal.Description>Descricao do dialog.</Modal.Description>
+      <Modal.Description>Descrição do dialog.</Modal.Description>
     </Modal.Header>
-    <Modal.Body>Conteudo</Modal.Body>
+    <Modal.Body>Conteúdo</Modal.Body>
   </Modal.Content>
 </Modal.Root>` : `<Modal.Root>
   <Modal.Trigger>Open modal</Modal.Trigger>
@@ -1203,9 +1203,9 @@ updateSettings({
   <Modal.Content>
     <Modal.Header>
       <Modal.Title>Detalhes</Modal.Title>
-      <Modal.Description>Descricao do dialog.</Modal.Description>
+      <Modal.Description>Descrição do dialog.</Modal.Description>
     </Modal.Header>
-    <Modal.Body>Conteudo</Modal.Body>
+    <Modal.Body>Conteúdo</Modal.Body>
     <Modal.Footer>
       <Modal.Close>Fechar</Modal.Close>
     </Modal.Footer>
@@ -1233,7 +1233,7 @@ updateSettings({
       <Modal.Title>Detalhes controlados</Modal.Title>
       <Modal.Description>Estado controlado por fora.</Modal.Description>
     </Modal.Header>
-    <Modal.Body>Conteudo</Modal.Body>
+    <Modal.Body>Conteúdo</Modal.Body>
   </Modal.Content>
 </Modal.Root>` : `<Modal.Root open={open} onOpenChange={setOpen}>
   <Modal.Trigger>Open</Modal.Trigger>
@@ -1247,13 +1247,13 @@ updateSettings({
 </Modal.Root>`,
       },
       {
-        title: isPt ? 'Confirmacao destrutiva' : 'Destructive confirmation',
+        title: isPt ? 'Confirmação destrutiva' : 'Destructive confirmation',
         code: isPt ? `<Modal.Root>
   <Modal.Trigger>Excluir item</Modal.Trigger>
   <Modal.Content>
     <Modal.Header>
       <Modal.Title>Excluir projeto?</Modal.Title>
-      <Modal.Description>Essa acao nao pode ser desfeita.</Modal.Description>
+      <Modal.Description>Essa ação não pode ser desfeita.</Modal.Description>
     </Modal.Header>
     <Modal.Footer>
       <Modal.Close>Cancelar</Modal.Close>
@@ -1279,7 +1279,7 @@ updateSettings({
       {
         name: 'Modal.Root',
         type: isPt ? 'container' : 'container',
-        description: isPt ? 'Aceita `defaultOpen`, `open` e `onOpenChange` para estado controlado ou nao controlado.' : 'Accepts `defaultOpen`, `open` and `onOpenChange` for controlled or uncontrolled state.',
+        description: isPt ? 'Aceita `defaultOpen`, `open` e `onOpenChange` para estado controlado ou não controlado.' : 'Accepts `defaultOpen`, `open` and `onOpenChange` for controlled or uncontrolled state.',
       },
       {
         name: 'Modal.Trigger',
@@ -1288,13 +1288,13 @@ updateSettings({
       },
       {
         name: 'Modal.Content',
-        type: isPt ? 'conteudo' : 'content',
+        type: isPt ? 'conteúdo' : 'content',
         description: isPt ? 'Renderiza a janela em portal, fecha no overlay click e no `Escape`.' : 'Renders the window in a portal, closes on overlay click and `Escape`.',
       },
       {
         name: 'Modal.Close',
-        type: isPt ? 'acao' : 'action',
-        description: isPt ? 'Fecha o modal dentro do footer ou em qualquer outra parte da composicao.' : 'Closes the modal inside the footer or anywhere else in the composition.',
+        type: isPt ? 'ação' : 'action',
+        description: isPt ? 'Fecha o modal dentro do footer ou em qualquer outra parte da composição.' : 'Closes the modal inside the footer or anywhere else in the composition.',
       },
     ],
   },
@@ -1303,11 +1303,11 @@ updateSettings({
     name: 'DropdownMenu',
     category: 'overlay',
     icon: <ChevronDownSquare size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Menu de acoes contextuais (lista de comandos) que normalmente fecha apos selecionar um item.' : 'Contextual action menu (command list) that usually closes after selecting an item.',
+    description: isPt ? 'Menu de ações contextuais (lista de comandos) que normalmente fecha após selecionar um item.' : 'Contextual action menu (command list) that usually closes after selecting an item.',
     source: 'src/lib/components/dropdown-menu.tsx',
     importCode: "import { DropdownMenu } from '@/lib'",
     snippet: isPt ? `<DropdownMenu.Root>
-  <DropdownMenu.Trigger>Acoes</DropdownMenu.Trigger>
+  <DropdownMenu.Trigger>Ações</DropdownMenu.Trigger>
   <DropdownMenu.Content>
     <DropdownMenu.Item>Duplicar</DropdownMenu.Item>
     <DropdownMenu.Item>Arquivar</DropdownMenu.Item>
@@ -1323,9 +1323,9 @@ updateSettings({
     urlText: 'components/dropdown-menu',
     preview: (
       <DropdownMenu.Root>
-        <DropdownMenu.Trigger>{isPt ? 'Acoes' : 'Actions'}</DropdownMenu.Trigger>
+        <DropdownMenu.Trigger>{isPt ? 'Ações' : 'Actions'}</DropdownMenu.Trigger>
         <DropdownMenu.Content>
-          <DropdownMenu.Item description={isPt ? 'Criar uma copia do item atual.' : 'Create a copy of the current item.'}>
+          <DropdownMenu.Item description={isPt ? 'Criar uma cópia do item atual.' : 'Create a copy of the current item.'}>
             {isPt ? 'Duplicar' : 'Duplicate'}
           </DropdownMenu.Item>
           <DropdownMenu.Separator />
@@ -1339,7 +1339,7 @@ updateSettings({
       {
         title: isPt ? 'Dropdown composicional' : 'Composable dropdown',
         code: isPt ? `<DropdownMenu.Root>
-  <DropdownMenu.Trigger>Acoes</DropdownMenu.Trigger>
+  <DropdownMenu.Trigger>Ações</DropdownMenu.Trigger>
   <DropdownMenu.Content>
     <DropdownMenu.Item>Duplicar</DropdownMenu.Item>
   </DropdownMenu.Content>
@@ -1357,7 +1357,7 @@ updateSettings({
     name: 'Popover',
     category: 'overlay',
     icon: <MessageSquareQuote size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Painel contextual ancorado para conteudo rico (texto, campo, acoes) sem semantica de menu.' : 'Anchored contextual panel for richer content (text, fields, actions) without menu semantics.',
+    description: isPt ? 'Painel contextual ancorado para conteúdo rico (texto, campo, ações) sem semântica de menu.' : 'Anchored contextual panel for richer content (text, fields, actions) without menu semantics.',
     source: 'src/lib/components/popover.tsx',
     importCode: "import { Popover, Button } from '@/lib'",
     snippet: isPt ? `<Popover.Root>
@@ -1365,8 +1365,8 @@ updateSettings({
     <Button variant="secondary">Abrir popover</Button>
   </Popover.Trigger>
   <Popover.Content>
-    <Popover.Title>Atalho rapido</Popover.Title>
-    <Popover.Description>Escolha uma acao sem sair da tela.</Popover.Description>
+    <Popover.Title>Atalho rápido</Popover.Title>
+    <Popover.Description>Escolha uma ação sem sair da tela.</Popover.Description>
   </Popover.Content>
 </Popover.Root>` : `<Popover.Root>
   <Popover.Trigger asChild>
@@ -1386,8 +1386,8 @@ updateSettings({
             <Button variant="secondary">{isPt ? 'Abrir popover' : 'Open popover'}</Button>
           </Popover.Trigger>
           <Popover.Content>
-            <Popover.Title>{isPt ? 'Atalho rapido' : 'Quick shortcut'}</Popover.Title>
-            <Popover.Description>{isPt ? 'Escolha uma acao sem sair da tela atual.' : 'Pick an action without leaving the current screen.'}</Popover.Description>
+            <Popover.Title>{isPt ? 'Atalho rápido' : 'Quick shortcut'}</Popover.Title>
+            <Popover.Description>{isPt ? 'Escolha uma ação sem sair da tela atual.' : 'Pick an action without leaving the current screen.'}</Popover.Description>
             <div className="mt-3 flex justify-end">
               <Popover.Close asChild>
                 <Button>{isPt ? 'Entendi' : 'Got it'}</Button>
@@ -1403,7 +1403,7 @@ updateSettings({
     name: 'AlertDialog',
     category: 'overlay',
     icon: <Bell size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Dialog de confirmacao para acoes criticas e destrutivas com CTA de cancelamento e confirmacao.' : 'Confirmation dialog for critical/destructive actions with cancel and confirm CTAs.',
+    description: isPt ? 'Dialog de confirmação para ações críticas e destrutivas com CTA de cancelamento e confirmação.' : 'Confirmation dialog for critical/destructive actions with cancel and confirm CTAs.',
     source: 'src/lib/components/alert-dialog.tsx',
     importCode: "import { AlertDialog, Button } from '@/lib'",
     snippet: isPt ? `<AlertDialog.Root>
@@ -1413,7 +1413,7 @@ updateSettings({
   <AlertDialog.Content>
     <AlertDialog.Header>
       <AlertDialog.Title>Excluir projeto?</AlertDialog.Title>
-      <AlertDialog.Description>Essa acao nao pode ser desfeita.</AlertDialog.Description>
+      <AlertDialog.Description>Essa ação não pode ser desfeita.</AlertDialog.Description>
     </AlertDialog.Header>
     <AlertDialog.Footer>
       <AlertDialog.Cancel>Cancelar</AlertDialog.Cancel>
@@ -1446,7 +1446,7 @@ updateSettings({
           <AlertDialog.Header>
             <AlertDialog.Title>{isPt ? 'Excluir projeto?' : 'Delete project?'}</AlertDialog.Title>
             <AlertDialog.Description>
-              {isPt ? 'Essa acao remove definitivamente os dados deste projeto.' : 'This action permanently removes this project data.'}
+              {isPt ? 'Essa ação remove definitivamente os dados deste projeto.' : 'This action permanently removes this project data.'}
             </AlertDialog.Description>
           </AlertDialog.Header>
           <AlertDialog.Footer>
@@ -1458,7 +1458,7 @@ updateSettings({
     ),
     examples: [
       {
-        title: isPt ? 'Confirmacao destrutiva' : 'Destructive confirmation',
+        title: isPt ? 'Confirmação destrutiva' : 'Destructive confirmation',
         code: isPt ? `<AlertDialog.Root>
   <AlertDialog.Trigger asChild>
     <Button variant="secondary">Excluir item</Button>
@@ -1466,7 +1466,7 @@ updateSettings({
   <AlertDialog.Content>
     <AlertDialog.Header>
       <AlertDialog.Title>Excluir item?</AlertDialog.Title>
-      <AlertDialog.Description>Essa acao nao pode ser desfeita.</AlertDialog.Description>
+      <AlertDialog.Description>Essa ação não pode ser desfeita.</AlertDialog.Description>
     </AlertDialog.Header>
     <AlertDialog.Footer>
       <AlertDialog.Cancel>Cancelar</AlertDialog.Cancel>
@@ -1498,13 +1498,13 @@ updateSettings({
       },
       {
         name: 'AlertDialog.Action',
-        type: isPt ? 'acao principal' : 'primary action',
-        description: isPt ? 'Botao de confirmacao com suporte a `tone="danger"` para risco.' : 'Confirmation button with `tone="danger"` support for risky actions.',
+        type: isPt ? 'ação principal' : 'primary action',
+        description: isPt ? 'Botão de confirmação com suporte a `tone="danger"` para risco.' : 'Confirmation button with `tone="danger"` support for risky actions.',
       },
       {
         name: 'AlertDialog.Cancel',
-        type: isPt ? 'acao secundaria' : 'secondary action',
-        description: isPt ? 'Fecha o dialog e cancela a acao atual.' : 'Closes the dialog and cancels current action.',
+        type: isPt ? 'ação secundária' : 'secondary action',
+        description: isPt ? 'Fecha o dialog e cancela a ação atual.' : 'Closes the dialog and cancels current action.',
       },
     ],
   },
@@ -1513,7 +1513,7 @@ updateSettings({
     name: 'Sheet',
     category: 'overlay',
     icon: <PanelsTopLeft size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Painel lateral/drawer para filtros, ajustes e fluxos secundarios sem trocar de rota.' : 'Side panel/drawer for filters, settings, and secondary flows without route changes.',
+    description: isPt ? 'Painel lateral/drawer para filtros, ajustes e fluxos secundários sem trocar de rota.' : 'Side panel/drawer for filters, settings, and secondary flows without route changes.',
     source: 'src/lib/components/sheet.tsx',
     importCode: "import { Sheet, Button, Input } from '@/lib'",
     snippet: isPt ? `<Sheet.Root>
@@ -1523,7 +1523,7 @@ updateSettings({
   <Sheet.Content side="right">
     <Sheet.Header>
       <Sheet.Title>Filtros</Sheet.Title>
-      <Sheet.Description>Ajuste criterios da busca.</Sheet.Description>
+      <Sheet.Description>Ajuste critérios da busca.</Sheet.Description>
     </Sheet.Header>
   </Sheet.Content>
 </Sheet.Root>` : `<Sheet.Root>
@@ -1547,7 +1547,7 @@ updateSettings({
         <Sheet.Content side="right">
           <Sheet.Header>
             <Sheet.Title>{isPt ? 'Filtros de projeto' : 'Project filters'}</Sheet.Title>
-            <Sheet.Description>{isPt ? 'Atualize os criterios e aplique sem sair da tela.' : 'Update criteria and apply without leaving the current view.'}</Sheet.Description>
+            <Sheet.Description>{isPt ? 'Atualize os critérios e aplique sem sair da tela.' : 'Update criteria and apply without leaving the current view.'}</Sheet.Description>
           </Sheet.Header>
           <Sheet.Body>
             <div className="grid gap-4">
@@ -1575,7 +1575,7 @@ updateSettings({
     name: 'Tooltip',
     category: 'overlay',
     icon: <MessageSquareQuote size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Tooltip composicional para contexto rapido, labels tecnicas e ajuda inline.' : 'Composable tooltip for quick context, technical labels and inline help.',
+    description: isPt ? 'Tooltip composicional para contexto rápido, labels técnicas e ajuda inline.' : 'Composable tooltip for quick context, technical labels and inline help.',
     source: 'src/lib/components/tooltip.tsx',
     importCode: "import { Tooltip } from '@/lib'",
     snippet: isPt ? `<Tooltip.Root>
@@ -1595,7 +1595,7 @@ updateSettings({
               {isPt ? 'Passe o mouse' : 'Hover me'}
             </button>
           </Tooltip.Trigger>
-          <Tooltip.Content>{isPt ? 'Informacao contextual rapida.' : 'Quick contextual information.'}</Tooltip.Content>
+          <Tooltip.Content>{isPt ? 'Informação contextual rápida.' : 'Quick contextual information.'}</Tooltip.Content>
         </Tooltip.Root>
       </div>
     ),
@@ -1617,7 +1617,7 @@ updateSettings({
     name: 'Avatar',
     category: 'surface',
     icon: <Users size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Representacao de perfil de usuario com fallback automatico para iniciais e suporte para empilhamento.' : 'User profile representation with automatic initials fallback and stacking support.',
+    description: isPt ? 'Representação de perfil de usuário com fallback automático para iniciais e suporte para empilhamento.' : 'User profile representation with automatic initials fallback and stacking support.',
     source: 'src/lib/components/avatar.tsx',
     importCode: "import { Avatar, AvatarGroup } from '@/lib'",
     snippet: isPt ? `<Avatar src="/user.png" fallback="JG" size="md" />` : `<Avatar src="/user.png" fallback="JG" size="md" />`,
@@ -1640,10 +1640,10 @@ updateSettings({
     name: 'Switch',
     category: 'form',
     icon: <ToggleLeft size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Controle estilo interruptor para operacoes e estados on/off.' : 'Switch-style control for on/off operations and states.',
+    description: isPt ? 'Controle estilo interruptor para operações e estados on/off.' : 'Switch-style control for on/off operations and states.',
     source: 'src/lib/components/switch.tsx',
     importCode: "import { Switch } from '@/lib'",
-    snippet: isPt ? `<Switch label="Ativar notificacoes" description="Receber e-mails de atualizacao." />` : `<Switch label="Enable notifications" description="Receive update emails." />`,
+    snippet: isPt ? `<Switch label="Ativar notificações" description="Receber e-mails de atualização." />` : `<Switch label="Enable notifications" description="Receive update emails." />`,
     href: '#components/switch',
     urlText: 'components/switch',
     preview: (
@@ -1658,13 +1658,13 @@ updateSettings({
     name: 'ToggleGroup',
     category: 'form',
     icon: <ToggleLeft size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Grupo de botoes estilo toggle para selecao exclusiva entre opcoes.' : 'Toggle-style button group for exclusive selection between options.',
+    description: isPt ? 'Grupo de botões estilo toggle para seleção exclusiva entre opções.' : 'Toggle-style button group for exclusive selection between options.',
     source: 'src/lib/components/toggle-group.tsx',
     importCode: "import { ToggleGroup } from '@/lib'",
     snippet: isPt ? `<ToggleGroup defaultValue="1">
   <ToggleGroup.Item value="1" label="Dia" />
   <ToggleGroup.Item value="2" label="Semana" />
-  <ToggleGroup.Item value="3" label="Mes" />
+  <ToggleGroup.Item value="3" label="Mês" />
 </ToggleGroup>` : `<ToggleGroup defaultValue="1">
   <ToggleGroup.Item value="1" label="Day" />
   <ToggleGroup.Item value="2" label="Week" />
@@ -1718,7 +1718,7 @@ updateSettings({
     name: 'Slider',
     category: 'form',
     icon: <BetweenHorizontalStart size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Controle deslizante para selecao de valores numericos em um intervalo.' : 'Slider control for selecting numeric values within a range.',
+    description: isPt ? 'Controle deslizante para seleção de valores numéricos em um intervalo.' : 'Slider control for selecting numeric values within a range.',
     source: 'src/lib/components/slider.tsx',
     importCode: "import { Slider } from '@/lib'",
     snippet: isPt ? `<Slider defaultValue={50} label="Volume" showValue />` : `<Slider defaultValue={50} label="Volume" showValue />`,
@@ -1747,7 +1747,7 @@ updateSettings({
     name: 'FileUpload',
     category: 'form',
     icon: <Upload size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Area de upload com drag & drop, preview de imagens e validacao.' : 'Upload area with drag & drop, image preview and validation.',
+    description: isPt ? 'Área de upload com drag & drop, preview de imagens e validação.' : 'Upload area with drag & drop, image preview and validation.',
     source: 'src/lib/components/file-upload.tsx',
     importCode: "import { FileUpload } from '@/lib'",
     snippet: isPt ? `<FileUpload label="Arquivos" accept="image/*,.pdf" maxSize={5000000} />` : `<FileUpload label="Files" accept="image/*,.pdf" maxSize={5000000} />`,
@@ -1780,7 +1780,7 @@ updateSettings({
     name: 'SearchInput',
     category: 'form',
     icon: <Search size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Input de busca com debounce integrado, botao de limpar e motion configuravel.' : 'Search input with built-in debounce, clear button and configurable motion.',
+    description: isPt ? 'Input de busca com debounce integrado, botão de limpar e motion configurável.' : 'Search input with built-in debounce, clear button and configurable motion.',
     source: 'src/lib/components/search-input.tsx',
     importCode: "import { SearchInput } from '@/lib'",
     snippet: isPt ? `<SearchInput label="Buscar" placeholder="Digite para buscar..." debounceMs={300} fieldMotion="glow" />` : `<SearchInput label="Search" placeholder="Type to search..." debounceMs={300} fieldMotion="glow" />`,
@@ -1849,7 +1849,7 @@ updateSettings({
     name: 'Badge',
     category: 'feedback',
     icon: <Circle size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Indicador de status com variants de cor e opçao de ponto.' : 'Status indicator with color variants and optional dot.',
+    description: isPt ? 'Indicador de status com variants de cor e opção de ponto.' : 'Status indicator with color variants and optional dot.',
     source: 'src/lib/components/badge.tsx',
     importCode: "import { Badge } from '@/lib'",
     snippet: isPt ? `<Badge variant="success">Online</Badge>` : `<Badge variant="success">Online</Badge>`,
@@ -1884,7 +1884,7 @@ updateSettings({
     name: 'Navbar',
     category: 'navigation',
     icon: <Menu size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Header responsivo com brand, navegacao, dropdowns e acoes.' : 'Responsive header with brand, navigation, dropdowns and actions.',
+    description: isPt ? 'Header responsivo com brand, navegação, dropdowns e ações.' : 'Responsive header with brand, navigation, dropdowns and actions.',
     source: 'src/lib/components/navbar.tsx',
     importCode: "import { Navbar } from '@/lib'",
     snippet: isPt ? `<Navbar
@@ -1933,7 +1933,7 @@ updateSettings({
     name: 'ContextMenu',
     category: 'overlay',
     icon: <Menu size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Menu de contexto ao clicar com botao direito do mouse.' : 'Context menu on right-click mouse button.',
+    description: isPt ? 'Menu de contexto ao clicar com botão direito do mouse.' : 'Context menu on right-click mouse button.',
     source: 'src/lib/components/context-menu.tsx',
     importCode: "import { ContextMenu } from '@/lib'\nimport { Copy, Edit, Trash } from 'lucide-react'",
     snippet: isPt ? `<ContextMenu
@@ -2018,7 +2018,7 @@ updateSettings({
     name: 'Accordion',
     category: 'surface',
     icon: <Layers size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Paineis colapsaveis para organizar grande volume de informacao tecnica ou FAQs.' : 'Collapsible panels to organize large volumes of technical information or FAQs.',
+    description: isPt ? 'Painéis colapsáveis para organizar grande volume de informação técnica ou FAQs.' : 'Collapsible panels to organize large volumes of technical information or FAQs.',
     source: 'src/lib/components/accordion.tsx',
     importCode: "import { Accordion, AccordionItem } from '@/lib'\nimport { Plus, Settings2 } from 'lucide-react'",
     snippet: isPt ? `<Accordion type="single">
@@ -2031,7 +2031,7 @@ updateSettings({
       </button>
     }
   >
-    Conteudo oculto ate o clique.
+    Conteúdo oculto até o clique.
   </AccordionItem>
 </Accordion>` : `<Accordion type="single">
   <AccordionItem
@@ -2065,7 +2065,7 @@ updateSettings({
               </button>
               <button
                 type="button"
-                aria-label={isPt ? 'Abrir configuracoes' : 'Open settings'}
+                aria-label={isPt ? 'Abrir configurações' : 'Open settings'}
                 className="inline-flex h-8 w-8 items-center justify-center rounded-[8px] border border-[color:var(--card-border)] bg-[rgba(255,255,255,0.02)] text-[color:var(--text-soft)] transition-colors hover:text-[color:var(--text-main)]"
               >
                 <Settings2 size={14} />
@@ -2073,22 +2073,22 @@ updateSettings({
             </>
           )}
         >
-          <p className="mb-2">{isPt ? 'As variaveis CSS em scopes diretos facilitam a atualizacao em massa.' : 'Direct scoped CSS variables make mass updates easy.'}</p>
+          <p className="mb-2">{isPt ? 'As variáveis CSS em scopes diretos facilitam a atualização em massa.' : 'Direct scoped CSS variables make mass updates easy.'}</p>
         </AccordionItem>
         <AccordionItem value="2" title={isPt ? 'Suporte a SSR?' : 'SSR Support?'} subtitle={isPt ? 'Next.js e Remix' : 'Next.js and Remix'}>
-          <p className="mb-2">{isPt ? 'Totalmente funcional pelo export nativo da pasta lib, sem dependencias externas poluidoras.' : 'Fully functional via native lib folder export, no polluting external dependencies.'}</p>
+          <p className="mb-2">{isPt ? 'Totalmente funcional pelo export nativo da pasta lib, sem dependências externas poluidoras.' : 'Fully functional via native lib folder export, no polluting external dependencies.'}</p>
         </AccordionItem>
       </Accordion>
     ),
     examples: [
       {
-        title: isPt ? 'Acoes ao lado da seta' : 'Actions next to chevron',
+        title: isPt ? 'Ações ao lado da seta' : 'Actions next to chevron',
         code: isPt ? `import { Plus, Settings2 } from 'lucide-react'
 
 <Accordion type="single">
   <AccordionItem
     value="general"
-    title="Configuracoes"
+    title="Configurações"
     actions={
       <>
         <button
@@ -2100,7 +2100,7 @@ updateSettings({
         </button>
         <button
           type="button"
-          aria-label="Configuracoes"
+          aria-label="Configurações"
           className="inline-flex h-8 w-8 items-center justify-center rounded-[8px] border border-[color:var(--card-border)]"
         >
           <Settings2 size={14} />
@@ -2108,7 +2108,7 @@ updateSettings({
       </>
     }
   >
-    Conteudo do painel.
+    Conteúdo do painel.
   </AccordionItem>
 </Accordion>` : `import { Plus, Settings2 } from 'lucide-react'
 
@@ -2144,7 +2144,7 @@ updateSettings({
       {
         name: 'AccordionItem.actions',
         type: 'ReactNode',
-        description: isPt ? 'Renderiza botoes de acao no lado direito, antes da seta de expansao, com alinhamento vertical centralizado.' : 'Renders action buttons on the right side, before the expand chevron, with vertical center alignment.',
+        description: isPt ? 'Renderiza botões de ação no lado direito, antes da seta de expansão, com alinhamento vertical centralizado.' : 'Renders action buttons on the right side, before the expand chevron, with vertical center alignment.',
       },
     ],
   },
@@ -2153,11 +2153,11 @@ updateSettings({
     name: 'Alert',
     category: 'feedback',
     icon: <Bell size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Feedback persistente inline para estados de sucesso, aviso, informacao e erro.' : 'Persistent inline feedback for success, warning, info, and error states.',
+    description: isPt ? 'Feedback persistente inline para estados de sucesso, aviso, informação e erro.' : 'Persistent inline feedback for success, warning, info, and error states.',
     source: 'src/lib/components/alert.tsx',
     importCode: "import { Alert } from '@/lib'",
     snippet: isPt ? `<Alert.Root variant="warning">
-  <Alert.Title>Revisao pendente</Alert.Title>
+  <Alert.Title>Revisão pendente</Alert.Title>
   <Alert.Description>Confira os campos antes de publicar.</Alert.Description>
 </Alert.Root>` : `<Alert.Root variant="warning">
   <Alert.Title>Pending review</Alert.Title>
@@ -2168,16 +2168,16 @@ updateSettings({
     preview: (
       <div className="grid gap-3 w-full max-w-[700px]">
         <Alert.Root variant="info">
-          <Alert.Title>{isPt ? 'Atualizacao de integracao' : 'Integration update'}</Alert.Title>
-          <Alert.Description>{isPt ? 'Conexao MCP validada com sucesso para ambiente local.' : 'MCP connection validated successfully for local environment.'}</Alert.Description>
+          <Alert.Title>{isPt ? 'Atualização de integração' : 'Integration update'}</Alert.Title>
+          <Alert.Description>{isPt ? 'Conexão MCP validada com sucesso para ambiente local.' : 'MCP connection validated successfully for local environment.'}</Alert.Description>
         </Alert.Root>
         <Alert.Root variant="warning">
           <Alert.Title>{isPt ? 'Atenção ao deploy' : 'Pay attention before deploy'}</Alert.Title>
-          <Alert.Description>{isPt ? 'Existem alteracoes sem commit no workspace.' : 'There are uncommitted changes in the workspace.'}</Alert.Description>
+          <Alert.Description>{isPt ? 'Existem alterações sem commit no workspace.' : 'There are uncommitted changes in the workspace.'}</Alert.Description>
         </Alert.Root>
         <Alert.Root variant="error">
-          <Alert.Title>{isPt ? 'Falha de validacao' : 'Validation failed'}</Alert.Title>
-          <Alert.Description>{isPt ? 'Revise os campos obrigatorios e tente novamente.' : 'Review required fields and try again.'}</Alert.Description>
+          <Alert.Title>{isPt ? 'Falha de validação' : 'Validation failed'}</Alert.Title>
+          <Alert.Description>{isPt ? 'Revise os campos obrigatórios e tente novamente.' : 'Review required fields and try again.'}</Alert.Description>
         </Alert.Root>
       </div>
     ),
@@ -2258,7 +2258,7 @@ updateSettings({
     name: 'Toast',
     category: 'feedback',
     icon: <Bell size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Notificacoes efemeras fluindo no canto da tela com animacoes liquidas e Blur background.' : 'Ephemeral notifications flowing on the screen corner with fluid animations and Blur background.',
+    description: isPt ? 'Notificações efêmeras fluindo no canto da tela com animações líquidas e Blur background.' : 'Ephemeral notifications flowing on the screen corner with fluid animations and Blur background.',
     source: 'src/lib/components/toast.tsx',
     importCode: "import { ToastProvider, useToast } from '@/lib'",
     snippet: isPt ? `<ToastProvider position="top-right">
@@ -2281,7 +2281,7 @@ toast({ title: 'Success!', variant: 'success', position: 'bottom-left' })`,
     ),
     examples: [
       {
-        title: isPt ? 'Posicao padrao no provider' : 'Default provider position',
+        title: isPt ? 'Posição padrão no provider' : 'Default provider position',
         code: isPt ? `<ToastProvider position="top-center">
   <App />
 </ToastProvider>` : `<ToastProvider position="top-center">
@@ -2289,11 +2289,11 @@ toast({ title: 'Success!', variant: 'success', position: 'bottom-left' })`,
 </ToastProvider>`,
       },
       {
-        title: isPt ? 'Sobrescrever posicao por toast' : 'Override position per toast',
+        title: isPt ? 'Sobrescrever posição por toast' : 'Override position per toast',
         code: isPt ? `const toast = useToast()
 
 toast({
-  title: 'Download concluido',
+  title: 'Download concluído',
   description: 'Arquivo pronto para abrir.',
   variant: 'success',
   position: 'bottom-left',
@@ -2311,17 +2311,17 @@ toast({
       {
         name: 'ToastProvider.position',
         type: 'ToastPosition',
-        description: isPt ? 'Define a posicao padrao da pilha de notificacoes.' : 'Defines the default notification stack position.',
+        description: isPt ? 'Define a posição padrão da pilha de notificações.' : 'Defines the default notification stack position.',
       },
       {
         name: 'toast({ position })',
         type: 'ToastPosition',
-        description: isPt ? 'Sobrescreve a posicao somente para o toast disparado.' : 'Overrides the position only for the triggered toast.',
+        description: isPt ? 'Sobrescreve a posição somente para o toast disparado.' : 'Overrides the position only for the triggered toast.',
       },
       {
         name: 'toast({ duration, variant })',
         type: 'number | ToastVariant',
-        description: isPt ? 'Controla tempo de exibicao e estilo visual da notificacao.' : 'Controls display duration and visual style of each notification.',
+        description: isPt ? 'Controla tempo de exibição e estilo visual da notificação.' : 'Controls display duration and visual style of each notification.',
       },
     ],
   },
@@ -2330,7 +2330,7 @@ toast({
     name: 'Breadcrumb',
     category: 'navigation',
     icon: <Columns size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Trilha de navegacao para dar contexto em rotas internas e estruturas hierarquicas.' : 'Navigation trail to provide context in nested routes and hierarchical structures.',
+    description: isPt ? 'Trilha de navegação para dar contexto em rotas internas e estruturas hierárquicas.' : 'Navigation trail to provide context in nested routes and hierarchical structures.',
     source: 'src/lib/components/breadcrumb.tsx',
     importCode: "import { Breadcrumb } from '@/lib'",
     snippet: isPt ? `<Breadcrumb.Root>
@@ -2352,7 +2352,7 @@ toast({
       <Breadcrumb.Root>
         <Breadcrumb.List>
           <Breadcrumb.Item>
-            <Breadcrumb.Link href="#landing">{isPt ? 'Inicio' : 'Home'}</Breadcrumb.Link>
+            <Breadcrumb.Link href="#landing">{isPt ? 'Início' : 'Home'}</Breadcrumb.Link>
           </Breadcrumb.Item>
           <Breadcrumb.Item>
             <Breadcrumb.Separator />
@@ -2364,7 +2364,7 @@ toast({
             <Breadcrumb.Separator />
           </Breadcrumb.Item>
           <Breadcrumb.Item>
-            <Breadcrumb.Current>{isPt ? 'Navegacao' : 'Navigation'}</Breadcrumb.Current>
+            <Breadcrumb.Current>{isPt ? 'Navegação' : 'Navigation'}</Breadcrumb.Current>
           </Breadcrumb.Item>
         </Breadcrumb.List>
       </Breadcrumb.Root>
@@ -2375,7 +2375,7 @@ toast({
     name: 'Pagination',
     category: 'navigation',
     icon: <BetweenHorizontalStart size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Controle de paginacao para listas longas com estados anterior/proximo e ellipsis.' : 'Pagination control for long lists with previous/next states and ellipsis.',
+    description: isPt ? 'Controle de paginação para listas longas com estados anterior/próximo e ellipsis.' : 'Pagination control for long lists with previous/next states and ellipsis.',
     source: 'src/lib/components/pagination.tsx',
     importCode: "import { Pagination } from '@/lib'",
     snippet: isPt ? `<Pagination currentPage={3} totalPages={12} onPageChange={setPage} />` : `<Pagination currentPage={3} totalPages={12} onPageChange={setPage} />`,
@@ -2385,7 +2385,7 @@ toast({
       <div className="flex flex-col gap-3">
         <Pagination currentPage={3} totalPages={12} onPageChange={() => {}} />
         <p className="text-[0.78rem] text-[color:var(--text-muted)]">
-          {isPt ? 'Exemplo estatico para visual da navegacao entre paginas.' : 'Static preview showing pagination navigation visuals.'}
+          {isPt ? 'Exemplo estático para visual da navegação entre páginas.' : 'Static preview showing pagination navigation visuals.'}
         </p>
       </div>
     ),
@@ -2395,13 +2395,13 @@ toast({
     name: 'Stepper',
     category: 'navigation',
     icon: <Waypoints size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Fluxo de etapas para onboarding, checkout e configuracoes guiadas.' : 'Step flow component for onboarding, checkout, and guided setup.',
+    description: isPt ? 'Fluxo de etapas para onboarding, checkout e configurações guiadas.' : 'Step flow component for onboarding, checkout, and guided setup.',
     source: 'src/lib/components/stepper.tsx',
     importCode: "import { Stepper } from '@/lib'",
     snippet: isPt ? `<Stepper currentStep="config" onStepChange={setStep}>
   <Stepper.Item value="conta" label="Conta" />
   <Stepper.Item value="config" label="Config" />
-  <Stepper.Item value="revisao" label="Revisao" />
+  <Stepper.Item value="revisao" label="Revisão" />
 </Stepper>` : `<Stepper currentStep="config" onStepChange={setStep}>
   <Stepper.Item value="account" label="Account" />
   <Stepper.Item value="config" label="Config" />
@@ -2417,13 +2417,13 @@ toast({
           value="account"
         />
         <Stepper.Item
-          description={isPt ? 'Preferencias visuais e notificacoes.' : 'Visual preferences and notifications.'}
+          description={isPt ? 'Preferências visuais e notificações.' : 'Visual preferences and notifications.'}
           label={isPt ? 'Config' : 'Config'}
           value="config"
         />
         <Stepper.Item
-          description={isPt ? 'Revisao final antes de concluir.' : 'Final review before completion.'}
-          label={isPt ? 'Revisao' : 'Review'}
+          description={isPt ? 'Revisão final antes de concluir.' : 'Final review before completion.'}
+          label={isPt ? 'Revisão' : 'Review'}
           value="review"
         />
       </Stepper>
@@ -2434,7 +2434,7 @@ toast({
     name: 'TableToolbar',
     category: 'data',
     icon: <ListFilter size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Barra utilitaria para busca, filtros e acao primaria em listagens.' : 'Utility bar for search, filters, and primary action in list views.',
+    description: isPt ? 'Barra utilitária para busca, filtros e ação primária em listagens.' : 'Utility bar for search, filters, and primary action in list views.',
     source: 'src/lib/components/table-toolbar.tsx',
     importCode: "import { TableToolbar, Button, Select } from '@/lib'",
     snippet: isPt ? `<TableToolbar
@@ -2495,10 +2495,10 @@ toast({
               </Tag>
             ),
           },
-          { key: 'owner', header: isPt ? 'Responsavel' : 'Owner' },
+          { key: 'owner', header: isPt ? 'Responsável' : 'Owner' },
           {
             key: 'action',
-            header: isPt ? 'Acao' : 'Action',
+            header: isPt ? 'Ação' : 'Action',
             align: 'right',
             render: () => <Button variant="secondary">{isPt ? 'Abrir' : 'Open'}</Button>,
           },
@@ -2506,7 +2506,7 @@ toast({
         data={[
           { action: 'open', name: 'Auralith UI', owner: 'Danilo', status: isPt ? 'Ativo' : 'Active' },
           { action: 'open', name: 'landing-pages-templates', owner: 'Danilo', status: isPt ? 'Ativo' : 'Active' },
-          { action: 'open', name: 'new_portfolio', owner: 'Danilo', status: isPt ? 'Em revisao' : 'In review' },
+          { action: 'open', name: 'new_portfolio', owner: 'Danilo', status: isPt ? 'Em revisão' : 'In review' },
         ]}
       />
     ),
@@ -2516,7 +2516,7 @@ toast({
     name: 'Tabs',
     category: 'navigation',
     icon: <Columns size={16} strokeWidth={1.8} />,
-    description: isPt ? 'Navegacao em janelas contextuais dentro da mesma rota, otimizadas para settings de dashboards.' : 'Navigation in contextual windows within the same route, optimized for dashboard settings.',
+    description: isPt ? 'Navegação em janelas contextuais dentro da mesma rota, otimizadas para settings de dashboards.' : 'Navigation in contextual windows within the same route, optimized for dashboard settings.',
     source: 'src/lib/components/tabs.tsx',
     importCode: "import { Tabs, TabsList, TabsTrigger, TabsContent } from '@/lib'",
     snippet: isPt ? `<Tabs defaultValue="geral" variant="baseline">
@@ -2586,12 +2586,12 @@ toast({
   <TabsList>
     <TabsTrigger value="geral">Geral</TabsTrigger>
     <TabsTrigger value="equipe">Equipe</TabsTrigger>
-    <TabsTrigger value="seguranca">Seguranca</TabsTrigger>
+    <TabsTrigger value="seguranca">Segurança</TabsTrigger>
   </TabsList>
 
-  <TabsContent value="geral">Visao geral da conta.</TabsContent>
-  <TabsContent value="equipe">Membros e permissoes.</TabsContent>
-  <TabsContent value="seguranca">Politicas de acesso.</TabsContent>
+  <TabsContent value="geral">Visão geral da conta.</TabsContent>
+  <TabsContent value="equipe">Membros e permissões.</TabsContent>
+  <TabsContent value="seguranca">Políticas de acesso.</TabsContent>
 </Tabs>` : `<Tabs defaultValue="general" variant="baseline">
   <TabsList>
     <TabsTrigger value="general">General</TabsTrigger>
@@ -2605,15 +2605,15 @@ toast({
 </Tabs>`,
       },
       {
-        title: isPt ? 'Tabs horizontal basica' : 'Basic horizontal tabs',
+        title: isPt ? 'Tabs horizontal básica' : 'Basic horizontal tabs',
         code: isPt ? `<Tabs defaultValue="geral">
   <TabsList>
     <TabsTrigger value="geral">Geral</TabsTrigger>
-    <TabsTrigger value="seguranca">Seguranca</TabsTrigger>
+    <TabsTrigger value="seguranca">Segurança</TabsTrigger>
   </TabsList>
 
-  <TabsContent value="geral">Configuracoes gerais.</TabsContent>
-  <TabsContent value="seguranca">Configuracoes de seguranca.</TabsContent>
+  <TabsContent value="geral">Configurações gerais.</TabsContent>
+  <TabsContent value="seguranca">Configurações de segurança.</TabsContent>
 </Tabs>` : `<Tabs defaultValue="general">
   <TabsList>
     <TabsTrigger value="general">General</TabsTrigger>
@@ -2635,7 +2635,7 @@ toast({
   </TabsList>
 
   <TabsContent value="geral">Painel geral.</TabsContent>
-  <TabsContent value="equipe">Permissoes da equipe.</TabsContent>
+  <TabsContent value="equipe">Permissões da equipe.</TabsContent>
 </Tabs>` : `const [tab, setTab] = useState('general')
 
 <Tabs value={tab} onValueChange={setTab}>
@@ -2656,7 +2656,7 @@ toast({
     <TabsTrigger value="analytics" disabled>Analytics</TabsTrigger>
   </TabsList>
 
-  <TabsContent value="geral">Conteudo disponivel.</TabsContent>
+  <TabsContent value="geral">Conteúdo disponível.</TabsContent>
   <TabsContent value="analytics">Em breve.</TabsContent>
 </Tabs>` : `<Tabs defaultValue="general">
   <TabsList>
@@ -2673,12 +2673,12 @@ toast({
       {
         name: 'Tabs',
         type: 'container',
-        description: isPt ? 'Aceita `defaultValue` (nao controlado) ou `value` + `onValueChange` (controlado).' : 'Accepts `defaultValue` (uncontrolled) or `value` + `onValueChange` (controlled).',
+        description: isPt ? 'Aceita `defaultValue` (não controlado) ou `value` + `onValueChange` (controlado).' : 'Accepts `defaultValue` (uncontrolled) or `value` + `onValueChange` (controlled).',
       },
       {
         name: 'Tabs.variant',
         type: 'solid | baseline',
-        description: isPt ? 'Escolhe o estilo visual da barra de abas. `solid` e o estilo atual; `baseline` usa linha inferior mais minimalista.' : 'Chooses the visual style for the tab bar. `solid` is the current style; `baseline` uses a more minimal bottom line.',
+        description: isPt ? 'Escolhe o estilo visual da barra de abas. `solid` é o estilo atual; `baseline` usa linha inferior mais minimalista.' : 'Chooses the visual style for the tab bar. `solid` is the current style; `baseline` uses a more minimal bottom line.',
       },
       {
         name: 'TabsTrigger.value',
@@ -2688,12 +2688,12 @@ toast({
       {
         name: 'TabsTrigger.disabled',
         type: 'boolean',
-        description: isPt ? 'Desabilita interacao da aba mantendo o item visivel na lista.' : 'Disables tab interaction while keeping the item visible in the list.',
+        description: isPt ? 'Desabilita interação da aba mantendo o item visível na lista.' : 'Disables tab interaction while keeping the item visible in the list.',
       },
       {
         name: 'TabsContent.value',
         type: 'string',
-        description: isPt ? 'Define qual painel sera exibido para cada aba selecionada.' : 'Defines which panel is rendered for each selected tab.',
+        description: isPt ? 'Define qual painel será exibido para cada aba selecionada.' : 'Defines which panel is rendered for each selected tab.',
       },
     ],
   },

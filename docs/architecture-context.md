@@ -11,7 +11,7 @@ Este documento registra as referencias principais usadas para orientar decisoes 
 ## Projeto Atual (resumo)
 
 - Pacote: `auralith-ui`
-- Versao atual no `package.json`: `0.1.2`
+- Versão atual no `package.json` e no npm: `1.9.0` (conferir com `npm view auralith-ui version`)
 - Stack principal: React + TypeScript + Vite + Tailwind CSS v4
 - Distribuicao da lib: ESM + CJS + types em `dist/`
 

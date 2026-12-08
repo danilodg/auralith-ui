@@ -16,7 +16,7 @@ export function createLandingContent(language: Language) {
         id: 'alert-dialog',
         title: isPt ? 'AlertDialog novo' : 'New AlertDialog',
         description: isPt
-          ? 'Confirmacoes criticas com acao de risco e hierarquia clara de decisao.'
+          ? 'Confirmações críticas com ação de risco e hierarquia clara de decisão.'
           : 'Critical confirmations with risk action and clear decision hierarchy.',
       },
       {
@@ -37,17 +37,17 @@ export function createLandingContent(language: Language) {
         id: 'components',
         title: isPt ? 'Docs mais objetivas' : 'Sharper docs flow',
         description: isPt
-          ? 'Documentacao reorganizada para acelerar descoberta e implementacao.'
+          ? 'Documentação reorganizada para acelerar descoberta e implementação.'
           : 'Reorganized docs to speed up discovery and implementation.',
       },
     ] as const,
     compositionSection: {
-      eyebrow: isPt ? 'Composicao orientada a produto' : 'Product-oriented composition',
+      eyebrow: isPt ? 'Composição orientada a produto' : 'Product-oriented composition',
       title: isPt
-        ? 'Combine blocos pequenos para montar fluxos complexos com consistencia'
+        ? 'Combine blocos pequenos para montar fluxos complexos com consistência'
         : 'Combine small blocks to build complex flows with consistency',
       description: isPt
-        ? 'A composicao reduz retrabalho: cada parte tem papel claro, contrato tipado e estilo previsivel.'
+        ? 'A composição reduz retrabalho: cada parte tem papel claro, contrato tipado e estilo previsível.'
         : 'Composition cuts rework: each part has a clear role, typed contract, and predictable styling.',
       examples: [
         {
@@ -124,24 +124,24 @@ export function createLandingContent(language: Language) {
       },
       {
         icon: Blocks,
-        title: isPt ? 'Primitives reutilizaveis' : 'Reusable primitives',
+        title: isPt ? 'Primitives reutilizáveis' : 'Reusable primitives',
         description: isPt
-          ? 'Botoes, surfaces, fields e labels preparados para varios contextos.'
+          ? 'Botões, surfaces, fields e labels preparados para vários contextos.'
           : 'Buttons, surfaces, fields and labels prepared for multiple contexts.',
       },
       {
         icon: Layers3,
         title: isPt ? 'Patterns prontos' : 'Ready patterns',
         description: isPt
-          ? 'Project cards, blocos editoriais e estruturas de docs aceleram a composicao.'
+          ? 'Project cards, blocos editoriais e estruturas de docs aceleram a composição.'
           : 'Project cards, editorial blocks, and docs-ready structures speed up composition.',
       },
     ] as const,
     recommendedSetup: {
       eyebrow: isPt ? 'Recomendado' : 'Recommended',
-      title: isPt ? 'Setup rapido para projetos SaaS' : 'Fast setup for SaaS projects',
+      title: isPt ? 'Setup rápido para projetos SaaS' : 'Fast setup for SaaS projects',
       description: isPt
-        ? 'Gere um projeto pronto para producao com React 19, Vite, Tailwind v4 e Auralith UI integrada desde o primeiro commit.'
+        ? 'Gere um projeto pronto para produção com React 19, Vite, Tailwind v4 e Auralith UI integrada desde o primeiro commit.'
         : 'Generate a production-ready project with React 19, Vite, Tailwind v4, and Auralith UI integrated from the first commit.',
       badges: ['auralith-stack'],
       featureCards: [
@@ -162,7 +162,7 @@ export function createLandingContent(language: Language) {
         landing: 'npx create-auralith-app my-app --template landing',
         dashboard: 'npx create-auralith-app my-app --template dashboard',
       },
-      repositoryLabel: isPt ? 'Repositorio:' : 'Repository:',
+      repositoryLabel: isPt ? 'Repositório:' : 'Repository:',
       repositoryUrl: 'https://github.com/danilodg/auralith-stack',
       repositoryText: 'github.com/danilodg/auralith-stack',
     } as const,

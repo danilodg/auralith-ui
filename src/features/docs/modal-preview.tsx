@@ -13,7 +13,7 @@ export function ModalPreview({ isPt }: { isPt: boolean }) {
         </p>
         <p className="mt-3 text-sm leading-6 text-[color:var(--text-soft)] px-4">
           {isPt
-            ? 'Um exemplo premium mostrando a flexibilidade de composicao com inputs, selects e listas customizadas dentro de um unico portal overlay.'
+            ? 'Um exemplo premium mostrando a flexibilidade de composição com inputs, selects e listas customizadas dentro de um único portal overlay.'
             : 'A premium example showing composition flexibility with inputs, selects and custom lists inside a single overlay portal.'}
         </p>
 
@@ -73,7 +73,7 @@ export function ModalPreview({ isPt }: { isPt: boolean }) {
                     </div>
                   </div>
                   <Tag className="bg-[rgba(255,255,255,0.06)] border-[rgba(255,255,255,0.05)] text-[color:var(--text-soft)]">
-                    {isPt ? 'Proprietario' : 'Owner'}
+                    {isPt ? 'Proprietário' : 'Owner'}
                   </Tag>
                 </div>
 
@@ -103,7 +103,7 @@ export function ModalPreview({ isPt }: { isPt: boolean }) {
                 {isPt ? 'Copiar link' : 'Copy link'}
               </Button>
               <Modal.Close asChild>
-                <Button>{isPt ? 'Concluido' : 'Done'}</Button>
+                <Button>{isPt ? 'Concluído' : 'Done'}</Button>
               </Modal.Close>
             </Modal.Footer>
           </Modal.Content>

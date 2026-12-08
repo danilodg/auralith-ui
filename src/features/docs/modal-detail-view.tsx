@@ -8,12 +8,12 @@ function getCategoryLabel(category: string, isPt: boolean) {
 
   return {
     primitive: 'primitivo',
-    surface: 'superficie',
+    surface: 'superfície',
     typography: 'tipografia',
     feedback: 'feedback',
-    form: 'formulario',
+    form: 'formulário',
     pattern: 'pattern',
-    navigation: 'navegacao',
+    navigation: 'navegação',
     overlay: 'overlay',
   }[category] ?? category
 }
@@ -68,7 +68,7 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
 
           {examples.length ? (
             <GlassPanel className="p-4 sm:p-6">
-              <p className={sectionLabelClass}>{isPt ? 'Exemplos de Composicao' : 'Composition Examples'}</p>
+              <p className={sectionLabelClass}>{isPt ? 'Exemplos de Composição' : 'Composition Examples'}</p>
               <div className="mt-4 flex flex-col gap-4 sm:mt-6 sm:gap-6">
                 {examples.map((example) => (
                   <div key={example.title} className="rounded-xl border border-[color:var(--card-border)] overflow-hidden bg-[color:var(--surface-soft)] shadow-sm">
@@ -141,7 +141,7 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
             <GlassPanel className="bg-[color:var(--surface-base)] p-4 sm:p-6">
               <div className="mb-4 flex items-center gap-2 sm:mb-5">
                 <Layers size={16} className="text-[color:var(--text-muted)] opacity-80" />
-                <p className={sectionLabelClass}>{isPt ? 'Anatomia da Arvore' : 'Tree Anatomy'}</p>
+                <p className={sectionLabelClass}>{isPt ? 'Anatomia da Árvore' : 'Tree Anatomy'}</p>
               </div>
               <div className="relative pl-3 border-l-[1.5px] border-[color:var(--card-border)] py-1">
                 {doc.anatomy.map((part) => (
@@ -168,11 +168,11 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
               </li>
               <li className="flex items-start gap-3">
                  <span className="mt-1.5 w-[5px] h-[5px] rounded-full bg-[color:var(--accent-line)] shrink-0 shadow-[0_0_8px_rgba(111,224,255,0.6)]" />
-                 {isPt ? 'Tecla Escape (Esc) fecha o painel ativando animacao de saida natural.' : 'Escape key closes the panel triggering natural exit animation.'}
+                 {isPt ? 'Tecla Escape (Esc) fecha o painel ativando animação de saída natural.' : 'Escape key closes the panel triggering natural exit animation.'}
               </li>
               <li className="flex items-start gap-3">
                  <span className="mt-1.5 w-[5px] h-[5px] rounded-full bg-[color:var(--accent-line)] shrink-0 shadow-[0_0_8px_rgba(111,224,255,0.6)]" />
-                 {isPt ? 'Anotacao `aria-modal="true"` configurada no Root por padrao.' : '`aria-modal="true"` properly set on the Root overlay by default.'}
+                 {isPt ? 'Anotação `aria-modal="true"` configurada no Root por padrão.' : '`aria-modal="true"` properly set on the Root overlay by default.'}
               </li>
             </ul>
           </GlassPanel>
@@ -181,7 +181,7 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
             <GlassPanel className="p-0 border overflow-hidden">
               <div className="flex items-center gap-2 border-b border-[color:var(--card-border)] bg-[rgba(255,255,255,0.015)] p-4 sm:p-5">
                 <Library size={16} className="text-[color:var(--text-muted)] opacity-80" />
-                <p className={sectionLabelClass}>{isPt ? 'Referencia da API' : 'API Reference'}</p>
+                <p className={sectionLabelClass}>{isPt ? 'Referência da API' : 'API Reference'}</p>
               </div>
               <div className="flex flex-col gap-4 p-4 sm:p-5">
                 {doc.api.map((item) => (

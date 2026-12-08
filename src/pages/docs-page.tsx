@@ -58,13 +58,13 @@ export function DocsPage({ docs, docPage, docPages, onBackHome, page, selectedCo
               {isPt ? 'Fundamentos e Guias' : 'Foundations & Guides'}
             </h1>
             <p className="mt-4 max-w-2xl text-[0.92rem] leading-6 text-[color:var(--text-soft)] sm:text-[1.1rem] sm:leading-7">
-              {isPt ? 'Guia completo de instalacao e os fundamentos base para aplicar os patterns no seu projeto.' : 'Complete installation guide and baseline foundations for applying patterns in your project.'}
+              {isPt ? 'Guia completo de instalação e os fundamentos base para aplicar os patterns no seu projeto.' : 'Complete installation guide and baseline foundations for applying patterns in your project.'}
             </p>
 
             <div className="mt-8 flex w-full flex-wrap justify-center gap-2 sm:mt-10 sm:gap-3">
               <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">{isPt ? 'Setup' : 'Setup'}</Tag>
               <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">{isPt ? 'Guias' : 'Guides'}</Tag>
-              <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">{docPages.length} {isPt ? 'Secoes' : 'Sections'}</Tag>
+              <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">{docPages.length} {isPt ? 'Seções' : 'Sections'}</Tag>
             </div>
           </div>
         </GlassPanel>

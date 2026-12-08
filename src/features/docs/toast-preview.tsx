@@ -18,7 +18,7 @@ const positionLabelMap: Record<ToastPosition, { pt: string; en: string }> = {
 }
 
 const variantLabelMap: Record<ToastVariant, { pt: string; en: string }> = {
-  default: { pt: 'Padrao', en: 'Default' },
+  default: { pt: 'Padrão', en: 'Default' },
   success: { pt: 'Sucesso', en: 'Success' },
   info: { pt: 'Info', en: 'Info' },
   error: { pt: 'Erro', en: 'Error' },
@@ -31,16 +31,16 @@ export function ToastPreview({ isPt }: { isPt: boolean }) {
 
   function triggerPreviewToast() {
     const titleByVariant: Record<ToastVariant, string> = {
-      default: isPt ? 'Atualizacao enviada' : 'Update sent',
-      success: isPt ? 'Alteracoes salvas' : 'Changes saved',
-      info: isPt ? 'Nova informacao disponivel' : 'New information available',
+      default: isPt ? 'Atualização enviada' : 'Update sent',
+      success: isPt ? 'Alterações salvas' : 'Changes saved',
+      info: isPt ? 'Nova informação disponível' : 'New information available',
       error: isPt ? 'Falha ao sincronizar' : 'Sync failed',
     }
 
     const descriptionByVariant: Record<ToastVariant, string> = {
       default: isPt ? 'Seu fluxo continua ativo no painel.' : 'Your workflow continues running in the dashboard.',
-      success: isPt ? 'Tudo pronto, o sistema confirmou a acao.' : 'All set, the system confirmed your action.',
-      info: isPt ? 'Confira a proxima etapa recomendada no menu.' : 'Check the next recommended step in the menu.',
+      success: isPt ? 'Tudo pronto, o sistema confirmou a ação.' : 'All set, the system confirmed your action.',
+      info: isPt ? 'Confira a próxima etapa recomendada no menu.' : 'Check the next recommended step in the menu.',
       error: isPt ? 'Tente novamente em alguns instantes.' : 'Please try again in a few moments.',
     }
 
@@ -66,7 +66,7 @@ export function ToastPreview({ isPt }: { isPt: boolean }) {
           </p>
           <p className="mt-2 text-sm text-[color:var(--text-soft)]">
             {isPt
-              ? 'Escolha posicao e variante, depois clique para disparar e validar o comportamento real.'
+              ? 'Escolha posição e variante, depois clique para disparar e validar o comportamento real.'
               : 'Pick position and variant, then click to trigger and validate the real behavior.'}
           </p>
         </div>
@@ -74,7 +74,7 @@ export function ToastPreview({ isPt }: { isPt: boolean }) {
         <div className="flex w-full flex-col gap-4 rounded-xl border border-[color:var(--card-border)] bg-[rgba(255,255,255,0.02)] p-4 sm:p-5">
           <div className="grid w-full gap-4 md:grid-cols-2">
             <Select
-              label={isPt ? 'Posicao' : 'Position'}
+              label={isPt ? 'Posição' : 'Position'}
               value={position}
               onValueChange={(value) => setPosition(value as ToastPosition)}
             >

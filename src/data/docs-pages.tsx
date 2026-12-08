@@ -12,7 +12,7 @@ export function createDocsPages(language: Language): DocPage[] {
   return [
     {
       id: 'installation',
-      title: isPt ? 'Instalacao' : 'Installation',
+      title: isPt ? 'Instalação' : 'Installation',
       description: isPt ? 'Como instalar a biblioteca e preparar o ambiente no seu projeto.' : 'How to install the library and prepare the environment in your project.',
       href: '#docs/installation',
       urlText: 'docs/installation',
@@ -22,9 +22,9 @@ export function createDocsPages(language: Language): DocPage[] {
           <RecommendedStackSection
             setup={{
               eyebrow: isPt ? 'Recomendado' : 'Recommended',
-              title: isPt ? 'Setup rapido para projetos SaaS' : 'Fast setup for SaaS projects',
+              title: isPt ? 'Setup rápido para projetos SaaS' : 'Fast setup for SaaS projects',
               description: isPt
-                ? 'Gere um projeto pronto para producao com React 19, Vite, Tailwind v4 e Auralith UI integrada desde o primeiro commit.'
+                ? 'Gere um projeto pronto para produção com React 19, Vite, Tailwind v4 e Auralith UI integrada desde o primeiro commit.'
                 : 'Generate a production-ready project with React 19, Vite, Tailwind v4, and Auralith UI integrated from the first commit.',
               badges: ['auralith-stack'],
               featureCards: [
@@ -45,7 +45,7 @@ export function createDocsPages(language: Language): DocPage[] {
                 landing: 'npx create-auralith-app my-app --template landing',
                 dashboard: 'npx create-auralith-app my-app --template dashboard',
               },
-              repositoryLabel: isPt ? 'Repositorio:' : 'Repository:',
+              repositoryLabel: isPt ? 'Repositório:' : 'Repository:',
               repositoryUrl: 'https://github.com/danilodg/auralith-stack',
               repositoryText: 'github.com/danilodg/auralith-stack',
             }}
@@ -55,14 +55,14 @@ export function createDocsPages(language: Language): DocPage[] {
             <GlassPanel className="min-w-0 flex flex-col justify-center border border-[color:var(--card-border)] bg-[color:var(--surface-base)] p-4 shadow-sm sm:p-8 lg:p-10">
               <div className="flex flex-wrap gap-2 sm:gap-3">
                 <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">docs</Tag>
-                <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">{isPt ? 'Instalacao' : 'Installation'}</Tag>
+                <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">{isPt ? 'Instalação' : 'Installation'}</Tag>
                 <Tag className="max-w-full break-all border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">docs/installation</Tag>
               </div>
 
               <SectionHeader
                 className="mt-6 sm:mt-8"
-                eyebrow={isPt ? 'Pagina de documentacao' : 'Documentation page'}
-                heading={isPt ? 'Instalacao' : 'Installation'}
+                eyebrow={isPt ? 'Página de documentação' : 'Documentation page'}
+                heading={isPt ? 'Instalação' : 'Installation'}
                 description={isPt ? 'Como instalar a biblioteca e preparar o ambiente no seu projeto.' : 'How to install the library and prepare the environment in your project.'}
               />
 
@@ -103,9 +103,9 @@ export function createDocsPages(language: Language): DocPage[] {
                 <div className="mt-6 grid gap-3 sm:mt-8 sm:gap-4">
                   {(isPt
                     ? [
-                        ['1. Instale a biblioteca', 'Adicione o pacote no projeto onde os componentes serao usados.'],
+                        ['1. Instale a biblioteca', 'Adicione o pacote no projeto onde os componentes serão usados.'],
                         ['2. Importe os estilos', 'Garanta que os tokens visuais e estilos base carreguem no app.'],
-                        ['3. Use os componentes', 'Importe `Button`, `Input`, `Card` e os outros blocos conforme necessario.'],
+                        ['3. Use os componentes', 'Importe `Button`, `Input`, `Card` e os outros blocos conforme necessário.'],
                         ['4. Para setup completo, use auralith-stack', 'Scaffold com CLI e templates landing/dashboard quando quiser iniciar um projeto novo do zero.'],
                         ['5. Suba o app localmente', 'Rode `npm run dev` para validar layout, tema e comportamento antes de publicar.'],
                       ]
@@ -148,7 +148,7 @@ export function createDocsPages(language: Language): DocPage[] {
 
               <SectionHeader
                 className="mt-6 sm:mt-8"
-                eyebrow={isPt ? 'Pagina de documentacao' : 'Documentation page'}
+                eyebrow={isPt ? 'Página de documentação' : 'Documentation page'}
                 heading={isPt ? 'Uso' : 'Usage'}
                 description={isPt ? 'Como importar, combinar e escalar os componentes no seu projeto.' : 'How to import, combine and scale the components in your project.'}
               />
@@ -184,12 +184,12 @@ export function createDocsPages(language: Language): DocPage[] {
                 <div className="mt-6 grid gap-3 sm:mt-8 sm:gap-4">
                 {(isPt
                   ? [
-                      ['Navegue por categorias', 'Explore os componentes por blocos como Formularios, Overlays, Feedback e Dados.'],
-                      ['Nao confunda selecao de campos', '`Checkbox` e booleano unico; `CheckboxGroup` e multiplo; `RadioGroup` e exclusivo.'],
-                      ['Nao confunda overlays', '`DropdownMenu` e lista de acoes; `Popover` e painel contextual de conteudo rico.'],
+                      ['Navegue por categorias', 'Explore os componentes por blocos como Formulários, Overlays, Feedback e Dados.'],
+                      ['Não confunda seleção de campos', '`Checkbox` é booleano único; `CheckboxGroup` é múltiplo; `RadioGroup` é exclusivo.'],
+                      ['Não confunda overlays', '`DropdownMenu` é lista de ações; `Popover` é painel contextual de conteúdo rico.'],
                       ['Use primitives primeiro', 'Comece por `Button`, `Input`, `Tag` e `Card` antes de subir para patterns.'],
-                      ['Escalone com patterns', 'Use `Modal`, `DropdownMenu` e `Tooltip` para acelerar interacoes e overlays.'],
-                      ['Mantenha consistencia visual', 'Preserve os tokens de cor, sombra e tipografia da biblioteca.'],
+                      ['Escalone com patterns', 'Use `Modal`, `DropdownMenu` e `Tooltip` para acelerar interações e overlays.'],
+                      ['Mantenha consistência visual', 'Preserve os tokens de cor, sombra e tipografia da biblioteca.'],
                     ]
                   : [
                       ['Navigate by categories', 'Browse components by blocks like Forms, Overlays, Feedback, and Data.'],
@@ -214,7 +214,7 @@ export function createDocsPages(language: Language): DocPage[] {
     {
       id: 'roadmap',
       title: isPt ? 'Roadmap de Componentes' : 'Component Roadmap',
-      description: isPt ? 'Planejamento por etapas para evoluir a biblioteca sempre com implementacao + documentacao.' : 'Step-by-step plan to evolve the library with implementation + documentation every cycle.',
+      description: isPt ? 'Planejamento por etapas para evoluir a biblioteca sempre com implementação + documentação.' : 'Step-by-step plan to evolve the library with implementation + documentation every cycle.',
       href: '#docs/roadmap',
       urlText: 'docs/roadmap',
       icon: <Layers size={16} strokeWidth={1.8} />,
@@ -230,8 +230,8 @@ export function createDocsPages(language: Language): DocPage[] {
             <SectionHeader
               className="mt-6 sm:mt-8"
               eyebrow={isPt ? 'Planejamento vivo' : 'Living plan'}
-              heading={isPt ? 'Evolucao por etapas' : 'Stage-based evolution'}
-              description={isPt ? 'Cada etapa adiciona novos componentes e atualiza a documentacao no mesmo ciclo de entrega.' : 'Each stage adds new components and updates documentation in the same delivery cycle.'}
+              heading={isPt ? 'Evolução por etapas' : 'Stage-based evolution'}
+              description={isPt ? 'Cada etapa adiciona novos componentes e atualiza a documentação no mesmo ciclo de entrega.' : 'Each stage adds new components and updates documentation in the same delivery cycle.'}
             />
           </GlassPanel>
 
@@ -239,11 +239,11 @@ export function createDocsPages(language: Language): DocPage[] {
             {(isPt
               ? [
                   ['Etapa 1: Form Foundation', 'FormField, RadioGroup e CheckboxGroup com docs e exemplos reais.'],
-                  ['Etapa 2: Overlays e Mobile UX', 'Popover, Sheet e Combobox para fluxos de filtro e selecao.'],
+                  ['Etapa 2: Overlays e Mobile UX', 'Popover, Sheet e Combobox para fluxos de filtro e seleção.'],
                   ['Etapa 3: Feedback e Estados', 'Alert, Skeleton e EmptyState para estados de tela completos.'],
-                  ['Etapa 4: Navegacao e Produtividade', 'Breadcrumb, Pagination e Stepper para fluxos maiores.'],
+                  ['Etapa 4: Navegação e Produtividade', 'Breadcrumb, Pagination e Stepper para fluxos maiores.'],
                   ['Etapa 5: Data UI', 'DataTable leve com toolbar, filtros e paginação.'],
-                  ['Etapa 6: Release + Adocao', 'Publicacao npm, changelog e aplicacao nos projetos consumidores.'],
+                  ['Etapa 6: Release + Adoção', 'Publicação npm, changelog e aplicação nos projetos consumidores.'],
                 ]
               : [
                   ['Stage 1: Form Foundation', 'FormField, RadioGroup, and CheckboxGroup with docs and real examples.'],

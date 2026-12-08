@@ -3,31 +3,31 @@ export const DOC_CATEGORY_ORDER = ['primitive', 'surface', 'form', 'overlay', 'f
 const DOC_CATEGORY_META = {
   primitive: {
     en: { label: 'primitive', title: 'Primitives', description: 'Core interactive building blocks and low-level controls.' },
-    pt: { label: 'primitivo', title: 'Primitivos', description: 'Blocos essenciais de interacao e controles de base.' },
+    pt: { label: 'primitivo', title: 'Primitivos', description: 'Blocos essenciais de interação e controles de base.' },
   },
   surface: {
     en: { label: 'surface', title: 'Layout & Surfaces', description: 'Containers, layout shells, and structural presentation components.' },
-    pt: { label: 'superficie', title: 'Layout e Superficies', description: 'Containers, shells de layout e componentes estruturais de apresentacao.' },
+    pt: { label: 'superfície', title: 'Layout e Superfícies', description: 'Containers, shells de layout e componentes estruturais de apresentação.' },
   },
   form: {
     en: { label: 'form', title: 'Forms', description: 'Input controls, field structures, and selection patterns.' },
-    pt: { label: 'formulario', title: 'Formularios', description: 'Controles de entrada, estrutura de campos e padroes de selecao.' },
+    pt: { label: 'formulário', title: 'Formulários', description: 'Controles de entrada, estrutura de campos e padrões de seleção.' },
   },
   overlay: {
     en: { label: 'overlay', title: 'Overlays & Context', description: 'Contextual layers, dialogs, drawers, and anchored actions.' },
-    pt: { label: 'overlay', title: 'Overlays e Contexto', description: 'Camadas contextuais, dialogs, drawers e acoes ancoradas.' },
+    pt: { label: 'overlay', title: 'Overlays e Contexto', description: 'Camadas contextuais, dialogs, drawers e ações ancoradas.' },
   },
   feedback: {
     en: { label: 'feedback', title: 'Feedback', description: 'Status communication, loading placeholders, and empty states.' },
-    pt: { label: 'feedback', title: 'Feedback', description: 'Comunicacao de estado, placeholders de carregamento e estados vazios.' },
+    pt: { label: 'feedback', title: 'Feedback', description: 'Comunicação de estado, placeholders de carregamento e estados vazios.' },
   },
   navigation: {
     en: { label: 'navigation', title: 'Navigation & Flow', description: 'Wayfinding, hierarchy, and route-level flow controls.' },
-    pt: { label: 'navegacao', title: 'Navegacao e Fluxo', description: 'Wayfinding, hierarquia e controles de fluxo em nivel de rota.' },
+    pt: { label: 'navegação', title: 'Navegação e Fluxo', description: 'Wayfinding, hierarquia e controles de fluxo em nível de rota.' },
   },
   data: {
     en: { label: 'data', title: 'Data & Tables', description: 'Tabular visualization, search, and data browsing controls.' },
-    pt: { label: 'dados', title: 'Dados e Tabelas', description: 'Visualizacao tabular, busca e controles para exploracao de dados.' },
+    pt: { label: 'dados', title: 'Dados e Tabelas', description: 'Visualização tabular, busca e controles para exploração de dados.' },
   },
   typography: {
     en: { label: 'typography', title: 'Typography', description: 'Editorial labels and textual support elements.' },
@@ -35,7 +35,7 @@ const DOC_CATEGORY_META = {
   },
   pattern: {
     en: { label: 'pattern', title: 'Patterns', description: 'Opinionated higher-level composition patterns.' },
-    pt: { label: 'pattern', title: 'Padroes', description: 'Padroes composicionais de nivel mais alto.' },
+    pt: { label: 'pattern', title: 'Padrões', description: 'Padrões composicionais de nível mais alto.' },
   },
 } as const
 

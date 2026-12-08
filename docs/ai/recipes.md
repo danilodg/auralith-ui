@@ -35,7 +35,7 @@ export function SettingsMenu() {
   return (
     <DropdownMenu.Root>
       <DropdownMenu.Trigger asChild>
-        <Button variant="secondary">Configuracoes</Button>
+        <Button variant="secondary">Configurações</Button>
       </DropdownMenu.Trigger>
       <DropdownMenu.Content>
         <DropdownMenu.Item>Editar</DropdownMenu.Item>
@@ -98,7 +98,7 @@ export function DeleteAction() {
       <AlertDialog.Content>
         <AlertDialog.Header>
           <AlertDialog.Title>Excluir item?</AlertDialog.Title>
-          <AlertDialog.Description>Essa acao nao pode ser desfeita.</AlertDialog.Description>
+          <AlertDialog.Description>Essa ação não pode ser desfeita.</AlertDialog.Description>
         </AlertDialog.Header>
         <AlertDialog.Footer>
           <AlertDialog.Cancel>Cancelar</AlertDialog.Cancel>
@@ -121,7 +121,7 @@ export function UsersTable() {
   return (
     <Card className="grid gap-4 p-4">
       <TableToolbar>
-        <SearchInput placeholder="Buscar usuarios" />
+        <SearchInput placeholder="Buscar usuários" />
       </TableToolbar>
       <DataTable columns={[]} data={[]} />
       <Pagination page={1} totalPages={10} onPageChange={() => {}} />
