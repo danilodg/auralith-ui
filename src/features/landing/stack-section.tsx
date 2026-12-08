@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import { ArrowUpRight, CheckCircle2 } from 'lucide-react'
 
 import { GlassPanel, SectionLabel, Tag } from '../../lib'
@@ -35,8 +36,8 @@ export function StackSection({ technicalSection, onOpenComponents }: StackSectio
         </p>
 
         <div className="mt-3 grid gap-2">
-          {technicalSection.technologies.map((item) => (
-            <div key={item.name} className="rounded-[8px] border border-[color:var(--card-border)] bg-[rgba(255,255,255,0.015)] p-3">
+          {technicalSection.technologies.map((item, index) => (
+            <div key={item.name} style={{ '--i': index } as CSSProperties} className="reveal-item spotlight-card rounded-[8px] border border-[color:var(--card-border)] bg-[rgba(255,255,255,0.015)] p-3">
               <div className="flex items-center justify-between gap-2">
                 <Tag className="border-[rgba(111,224,255,0.2)] bg-[rgba(111,224,255,0.05)] text-[color:var(--accent-line)]">
                   {item.name}
@@ -50,7 +51,7 @@ export function StackSection({ technicalSection, onOpenComponents }: StackSectio
         </div>
       </GlassPanel>
 
-      <GlassPanel className="group relative overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-3">
+      <GlassPanel className="group relative overflow-hidden lg:self-start border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-3">
         <div className="absolute top-0 right-0 w-64 h-64 bg-[color:var(--accent-line)] opacity-[0.02] blur-[50px] group-hover:opacity-[0.04] transition-opacity duration-700" />
         <div className="flex items-center justify-between gap-3 relative z-10">
           <SectionLabel>{technicalSection.scopeEyebrow}</SectionLabel>

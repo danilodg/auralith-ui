@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import { ArrowRight } from 'lucide-react'
 
 import { Card, SectionLabel, Separator, Tag } from '../../lib'
@@ -27,8 +28,8 @@ export function CompositionSection({ section }: CompositionSectionProps) {
       </Card>
 
       <div className="grid gap-2 lg:grid-cols-3">
-        {section.examples.map((example) => (
-          <Card key={example.title} className="p-3" variant="subtle">
+        {section.examples.map((example, index) => (
+          <Card key={example.title} className="reveal-item spotlight-card p-3" style={{ '--i': index } as CSSProperties} variant="subtle">
             <h3 className="font-[Space_Grotesk,Trebuchet_MS,sans-serif] text-[1rem] font-semibold tracking-[-0.02em] text-[color:var(--text-main)]">
               {example.title}
             </h3>

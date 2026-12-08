@@ -24,6 +24,18 @@ type AppRoute = {
 type ThemeMode = 'dark' | 'light'
 
 const THEME_STORAGE_KEY = 'auralith-ui:theme'
+const PAGE_META = {
+  pt: {
+    title: 'Auralith UI | Biblioteca de componentes React',
+    description:
+      'Auralith UI: biblioteca de componentes React + TypeScript com tokens, temas claro e escuro, glass panels, formulários, overlays e docs vivas com preview e código.',
+  },
+  en: {
+    title: 'Auralith UI | React component library',
+    description:
+      'Auralith UI: React + TypeScript component library with tokens, light and dark themes, glass panels, forms, overlays and live docs with preview and code.',
+  },
+} as const
 const gaMeasurementId = (import.meta.env.VITE_GA_MEASUREMENT_ID as string | undefined) || 'G-4D1S2T4M31'
 
 function trackPageView() {
@@ -110,6 +122,8 @@ function App() {
 
   useEffect(() => {
     document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en'
+    document.title = PAGE_META[language].title
+    document.querySelector('meta[name="description"]')?.setAttribute('content', PAGE_META[language].description)
     const nextUrl = buildLanguageUrl(language)
     if (`${window.location.pathname}${window.location.search}${window.location.hash}` !== nextUrl) {
       window.history.replaceState(null, '', nextUrl)
@@ -180,7 +194,7 @@ function App() {
 
         <SideRail
           brandHref="#landing"
-          brandIconSrc={`${import.meta.env.BASE_URL}auralith-neon-a.png`}
+          brandIconSrc={`${import.meta.env.BASE_URL}auralith-icon-128.png`}
           brandSubtitle="premium component library"
           brandTitle="Auralith UI"
           items={sideRailItems}
@@ -205,7 +219,7 @@ function App() {
                   <button
                     className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[8px] border border-[color:var(--card-border)] bg-[color:var(--surface-soft)] text-[color:var(--text-soft)] transition hover:bg-[color:var(--surface-hover-strong)] hover:text-[color:var(--text-main)]"
                     onClick={() => setAccountMenuOpen((current) => !current)}
-                    title={language === 'pt' ? 'Configuracoes' : 'Settings'}
+                    title={language === 'pt' ? 'Configurações' : 'Settings'}
                     type="button"
                   >
                     <Settings2 size={14} />
@@ -215,7 +229,7 @@ function App() {
                 {accountMenuOpen ? (
                   <div className="absolute bottom-[calc(100%+0.45rem)] right-0 z-[140] w-[220px] rounded-[8px] border border-[color:var(--card-border)] bg-[var(--nav-bg)] p-2 shadow-[0_18px_46px_rgba(0,0,0,0.24)] backdrop-blur-[18px]">
                     <p className="px-1 pb-1 text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--text-muted)]">
-                      {language === 'pt' ? 'Preferencias' : 'Preferences'}
+                      {language === 'pt' ? 'Preferências' : 'Preferences'}
                     </p>
 
                     <div className="space-y-2">
