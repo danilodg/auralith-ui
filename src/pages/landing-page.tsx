@@ -7,7 +7,6 @@ import { PrimitivesShowcase } from '../features/landing/primitives-showcase'
 import { RecommendedStackSection } from '../features/landing/recommended-stack-section'
 import { ReleaseHighlightsSection } from '../features/landing/release-highlights-section'
 import { StackSection } from '../features/landing/stack-section'
-import { useLandingMotion } from '../features/shared/use-landing-motion'
 import { useLocale } from '../locale-context'
 
 interface LandingPageProps {
@@ -19,7 +18,6 @@ interface LandingPageProps {
 export function LandingPage({ onNavigateToHash, onOpenComponents, onOpenDocs }: LandingPageProps) {
   const { language } = useLocale()
   const content = createLandingContent(language)
-  useLandingMotion(language)
 
   return (
     <div className="flex min-h-full flex-1 flex-col gap-10 pb-24 w-full">

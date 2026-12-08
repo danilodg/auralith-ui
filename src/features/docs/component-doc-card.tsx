@@ -13,7 +13,7 @@ export function ComponentDocCard({ doc }: ComponentDocCardProps) {
   const sectionLabelClass = 'font-[IBM_Plex_Mono,Trebuchet_MS,monospace] text-[0.68rem] uppercase tracking-[0.18em] text-[color:var(--text-muted)]'
 
   return (
-    <GlassPanel className="group relative flex w-full flex-col overflow-hidden p-0 shadow-[0_8px_30px_rgba(0,0,0,0.12)]">
+    <GlassPanel className="spotlight-card group relative flex w-full flex-col overflow-hidden p-0 shadow-[0_8px_30px_rgba(0,0,0,0.12)]">
       {/* Mini-Hero Showcase Area */}
       <div className="relative z-10 flex min-h-[200px] w-full items-center justify-center overflow-hidden border-b border-[color:var(--card-border)] p-4 sm:min-h-[300px] sm:px-6 sm:py-12">
         <div className="relative z-10 flex w-full min-w-0 justify-center">

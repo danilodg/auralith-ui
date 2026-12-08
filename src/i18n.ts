@@ -71,7 +71,7 @@ export const localeStrings: Record<Language, LocaleStrings> = {
     nav: {
       landing: { title: 'Landing', description: 'Visão geral da biblioteca, showcases e proposta visual.' },
       docs: { title: 'Fundamentos', description: 'Instalação, uso e fundamentos para aplicar a biblioteca no seu projeto.' },
-      components: { title: 'Components', description: 'Catálogo completo dos componentes com preview, exemplos e código.' },
+      components: { title: 'Componentes', description: 'Catálogo completo dos componentes com preview, exemplos e código.' },
     },
     landing: {
       heroEyebrow: 'Design system em evolução',

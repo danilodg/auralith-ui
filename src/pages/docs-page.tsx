@@ -1,3 +1,5 @@
+import type { CSSProperties } from 'react'
+
 import { ComponentDocCard } from '../features/docs/component-doc-card'
 import { getDocCategoryDescription, getDocCategoryLabel, getDocCategoryTitle, sortComponentDocsByCategory, sortDocCategories } from '../features/docs/docs-categories'
 import { ComponentDetailView } from '../features/docs/component-detail-view'
@@ -5,6 +7,7 @@ import { DocDetailView } from '../features/docs/doc-detail-view'
 import { DocsHero } from '../features/docs/docs-hero'
 import { DocsOverview } from '../features/docs/docs-overview'
 import { GlassPanel, Tag } from '../lib'
+import { RiseWords } from '../features/shared/rise-words'
 import { useLocale } from '../locale-context'
 import type { ComponentDoc, DocPage } from '../types/docs'
 
@@ -46,22 +49,22 @@ export function DocsPage({ docs, docPage, docPages, onBackHome, page, selectedCo
 
     return (
       <div className="mx-auto flex min-h-full w-full max-w-[1000px] flex-1 flex-col gap-4 overflow-x-hidden sm:gap-6">
-        <GlassPanel className="relative overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 text-center shadow-[0_8px_40px_rgba(0,0,0,0.12)] sm:p-10 lg:p-16">
+        <GlassPanel className="aura-border relative overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 text-center shadow-[0_8px_40px_rgba(0,0,0,0.12)] sm:p-10 lg:p-16">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(111,224,255,0.06)_0%,transparent_60%)] pointer-events-none" />
-          <div className="absolute inset-0 max-w-4xl mx-auto rounded-[100%] bg-[color:var(--accent-line)] opacity-[0.03] blur-[80px] pointer-events-none" />
+          <div className="glow-breathe absolute inset-0 max-w-4xl mx-auto rounded-[100%] bg-[color:var(--accent-line)] opacity-[0.05] blur-[80px] pointer-events-none" />
 
           <div className="relative z-10 max-w-4xl mx-auto flex flex-col items-center w-full">
-            <Tag className="mb-5 whitespace-nowrap border-[rgba(111,224,255,0.2)] bg-[rgba(111,224,255,0.05)] text-[color:var(--accent-line)] sm:mb-6">
+            <Tag className="hero-stagger mb-5 whitespace-nowrap border-[rgba(111,224,255,0.2)] bg-[rgba(111,224,255,0.05)] text-[color:var(--accent-line)] sm:mb-6">
               {strings.docs.heroEyebrow}
             </Tag>
             <h1 className="max-w-3xl font-[Space_Grotesk,Trebuchet_MS,sans-serif] text-[clamp(1.75rem,7vw,3.5rem)] font-bold leading-[1.05] tracking-[-0.04em] text-[color:var(--text-main)] drop-shadow-sm">
-              {isPt ? 'Fundamentos e Guias' : 'Foundations & Guides'}
+              <RiseWords text={isPt ? 'Fundamentos e guias' : 'Foundations & guides'} />
             </h1>
-            <p className="mt-4 max-w-2xl text-[0.92rem] leading-6 text-[color:var(--text-soft)] sm:text-[1.1rem] sm:leading-7">
+            <p className="hero-stagger mt-4 max-w-2xl text-[0.92rem] leading-6 text-[color:var(--text-soft)] sm:text-[1.1rem] sm:leading-7" style={{ '--i': 3 } as CSSProperties}>
               {isPt ? 'Guia completo de instalação e os fundamentos base para aplicar os patterns no seu projeto.' : 'Complete installation guide and baseline foundations for applying patterns in your project.'}
             </p>
 
-            <div className="mt-8 flex w-full flex-wrap justify-center gap-2 sm:mt-10 sm:gap-3">
+            <div className="hero-stagger mt-8 flex w-full flex-wrap justify-center gap-2 sm:mt-10 sm:gap-3" style={{ '--i': 5 } as CSSProperties}>
               <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">{isPt ? 'Setup' : 'Setup'}</Tag>
               <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">{isPt ? 'Guias' : 'Guides'}</Tag>
               <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">{docPages.length} {isPt ? 'Seções' : 'Sections'}</Tag>
@@ -71,7 +74,9 @@ export function DocsPage({ docs, docPage, docPages, onBackHome, page, selectedCo
 
         <div className="grid gap-4 sm:gap-6">
           {docPages.map((entry) => (
-            <DocDetailView docPage={entry} key={entry.id} />
+            <div data-reveal key={entry.id}>
+              <DocDetailView docPage={entry} />
+            </div>
           ))}
         </div>
       </div>
@@ -92,7 +97,7 @@ export function DocsPage({ docs, docPage, docPages, onBackHome, page, selectedCo
       <section className="grid gap-5 sm:gap-8">
         {docsByCategory.map((categoryGroup) => (
           <div className="grid gap-3 sm:gap-4" key={categoryGroup.category}>
-            <GlassPanel className="border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-3.5 sm:p-5">
+            <GlassPanel data-reveal className="spotlight-card border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-3.5 sm:p-5">
               <div className="flex flex-wrap items-center gap-3">
                 <Tag className="border-[rgba(111,224,255,0.2)] bg-[rgba(111,224,255,0.05)] text-[color:var(--accent-line)]">
                   {getDocCategoryLabel(categoryGroup.category, isPt)}
@@ -111,7 +116,9 @@ export function DocsPage({ docs, docPage, docPages, onBackHome, page, selectedCo
 
             <div className="grid gap-4 sm:gap-6">
               {categoryGroup.items.map((doc) => (
-                <ComponentDocCard doc={doc} key={doc.id} />
+                <div data-reveal key={doc.id}>
+                  <ComponentDocCard doc={doc} />
+                </div>
               ))}
             </div>
           </div>

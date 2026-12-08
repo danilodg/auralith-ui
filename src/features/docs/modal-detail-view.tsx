@@ -1,5 +1,8 @@
+import type { CSSProperties } from 'react'
+
 import { CodeBlock, GlassPanel, Tag } from '../../lib'
 import { useLocale } from '../../locale-context'
+import { RiseWords } from '../shared/rise-words'
 import type { ComponentDoc } from '../../types/docs'
 import { Zap, Puzzle, Library, Layers, Asterisk, ShieldCheck } from 'lucide-react'
 
@@ -27,11 +30,11 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
   return (
     <div className="flex min-h-full w-full max-w-full flex-1 flex-col gap-4 sm:gap-6">
       {/* 1. HERO MASSIVE CANVAS */}
-      <GlassPanel className="w-full p-0 overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] relative shadow-[inset_0px_1px_1px_rgba(255,255,255,0.02)]">
+      <GlassPanel className="aura-border spotlight-card w-full p-0 overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] relative shadow-[inset_0px_1px_1px_rgba(255,255,255,0.02)]">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_70%_at_50%_-10%,rgba(111,224,255,0.06)_0%,transparent_60%),repeating-linear-gradient(0deg,transparent,transparent_24px,rgba(255,255,255,0.01)_24px,rgba(255,255,255,0.01)_25px),repeating-linear-gradient(90deg,transparent,transparent_24px,rgba(255,255,255,0.01)_24px,rgba(255,255,255,0.01)_25px)] pointer-events-none" />
         
         <div className="relative flex flex-col items-center p-4 sm:p-8 lg:p-10">
-           <div className="mb-5 flex w-full max-w-[1000px] flex-wrap gap-2 sm:mb-8 sm:gap-3">
+           <div className="hero-stagger mb-5 flex w-full max-w-[1000px] flex-wrap gap-2 sm:mb-8 sm:gap-3">
             <Tag>{getCategoryLabel(doc.category, isPt)}</Tag>
             <Tag>{doc.name}</Tag>
             <Tag className="bg-[rgba(111,224,255,0.07)] text-[color:var(--accent-soft)] border-[rgba(111,224,255,0.15)] select-none">
@@ -41,11 +44,11 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
           </div>
 
           <div className="mb-5 w-full max-w-[1000px] sm:mb-10">
-            <h1 className="font-[Space_Grotesk,Trebuchet_MS,sans-serif] text-[clamp(2rem,10vw,3rem)] font-bold tracking-[-0.04em] text-[color:var(--text-main)] drop-shadow-sm sm:text-5xl">{doc.name}</h1>
-            <p className="mt-3 max-w-[640px] text-[0.94rem] leading-6 text-[color:var(--text-soft)] sm:mt-5 sm:text-[1.05rem] sm:leading-7">{doc.description}</p>
+            <h1 className="font-[Space_Grotesk,Trebuchet_MS,sans-serif] text-[clamp(2rem,10vw,3rem)] font-bold tracking-[-0.04em] text-[color:var(--text-main)] drop-shadow-sm sm:text-5xl"><RiseWords text={doc.name} offset={2} /></h1>
+            <p style={{ '--i': 3 } as CSSProperties} className="hero-stagger mt-3 max-w-[640px] text-[0.94rem] leading-6 text-[color:var(--text-soft)] sm:mt-5 sm:text-[1.05rem] sm:leading-7">{doc.description}</p>
           </div>
 
-          <div className="relative flex w-full justify-center overflow-hidden py-3 sm:py-6">
+          <div style={{ '--i': 4 } as CSSProperties} className="hero-stagger relative flex w-full justify-center overflow-hidden py-3 sm:py-6">
             <div className="relative z-10 w-full min-w-0 max-w-3xl">
                {doc.preview}
             </div>
@@ -58,7 +61,7 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
         
         {/* LEFT COLUMN: Main Tech Information */}
         <div className="space-y-6 min-w-0">
-          <GlassPanel className="p-4 sm:p-6">
+          <GlassPanel data-reveal className="p-4 sm:p-6">
             <div className="mb-4 flex items-center gap-2 sm:mb-5">
               <Zap size={16} className="text-[color:var(--accent-line)]" />
               <p className={sectionLabelClass}>{strings.docs.basicUsageLabel}</p>
@@ -67,7 +70,7 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
           </GlassPanel>
 
           {examples.length ? (
-            <GlassPanel className="p-4 sm:p-6">
+            <GlassPanel data-reveal className="p-4 sm:p-6">
               <p className={sectionLabelClass}>{isPt ? 'Exemplos de Composição' : 'Composition Examples'}</p>
               <div className="mt-4 flex flex-col gap-4 sm:mt-6 sm:gap-6">
                 {examples.map((example) => (
@@ -85,7 +88,7 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
           ) : null}
 
           {doc.parts?.length ? (
-            <GlassPanel className="relative overflow-hidden bg-[radial-gradient(ellipse_120%_90%_at_0%_0%,rgba(111,224,255,0.06)_0%,transparent_60%)] p-4 sm:p-6">
+            <GlassPanel data-reveal className="relative overflow-hidden bg-[radial-gradient(ellipse_120%_90%_at_0%_0%,rgba(111,224,255,0.06)_0%,transparent_60%)] p-4 sm:p-6">
               <div className="mb-4 flex items-center gap-2 sm:mb-6">
                 <Puzzle size={16} className="text-[color:var(--accent-soft)]" />
                 <p className={sectionLabelClass}>{isPt ? 'Subcomponentes Opcionais' : 'Optional Sub-components'}</p>
@@ -106,7 +109,7 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
 
         {/* RIGHT COLUMN: Metadata & API Details */}
         <div className="space-y-6 min-w-0">
-          <GlassPanel className="group relative overflow-hidden p-4 sm:p-5">
+          <GlassPanel data-reveal className="group relative overflow-hidden p-4 sm:p-5">
             <div className="absolute -top-10 -right-10 w-40 h-40 bg-[color:var(--accent-line)] opacity-[0.02] blur-[40px] rounded-full group-hover:opacity-[0.06] transition-opacity duration-500" />
             
             <p className={sectionLabelClass}>{strings.docs.importLabel}</p>
@@ -125,7 +128,7 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
           </GlassPanel>
 
           {doc.notes?.length ? (
-            <GlassPanel className="border-l-2 border-l-[color:var(--accent-line)] bg-gradient-to-r from-[rgba(111,224,255,0.03)] to-transparent p-4 sm:p-6">
+            <GlassPanel data-reveal className="border-l-2 border-l-[color:var(--accent-line)] bg-gradient-to-r from-[rgba(111,224,255,0.03)] to-transparent p-4 sm:p-6">
                <p className={sectionLabelClass}>{isPt ? 'Dicas Profissionais' : 'Pro Tips'}</p>
                <div className="mt-5 flex flex-col gap-4">
                  {doc.notes.map((note) => (
@@ -138,7 +141,7 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
           ) : null}
 
           {doc.anatomy?.length ? (
-            <GlassPanel className="bg-[color:var(--surface-base)] p-4 sm:p-6">
+            <GlassPanel data-reveal className="bg-[color:var(--surface-base)] p-4 sm:p-6">
               <div className="mb-4 flex items-center gap-2 sm:mb-5">
                 <Layers size={16} className="text-[color:var(--text-muted)] opacity-80" />
                 <p className={sectionLabelClass}>{isPt ? 'Anatomia da Árvore' : 'Tree Anatomy'}</p>
@@ -156,7 +159,7 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
             </GlassPanel>
           ) : null}
 
-          <GlassPanel className="bg-[color:var(--surface-base)] p-4 sm:p-6">
+          <GlassPanel data-reveal className="bg-[color:var(--surface-base)] p-4 sm:p-6">
             <div className="mb-4 flex items-center gap-2 sm:mb-5">
               <ShieldCheck size={16} className="text-[color:var(--text-muted)] opacity-80" />
               <p className={sectionLabelClass}>{isPt ? 'Acessibilidade (A11Y)' : 'Accessibility (A11Y)'}</p>
@@ -178,7 +181,7 @@ export function ModalDetailView({ doc }: { doc: ComponentDoc }) {
           </GlassPanel>
 
           {doc.api?.length ? (
-            <GlassPanel className="p-0 border overflow-hidden">
+            <GlassPanel data-reveal className="p-0 border overflow-hidden">
               <div className="flex items-center gap-2 border-b border-[color:var(--card-border)] bg-[rgba(255,255,255,0.015)] p-4 sm:p-5">
                 <Library size={16} className="text-[color:var(--text-muted)] opacity-80" />
                 <p className={sectionLabelClass}>{isPt ? 'Referência da API' : 'API Reference'}</p>

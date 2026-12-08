@@ -4,7 +4,8 @@ import { Languages, MoonStar, Settings2, Sun, User2 } from 'lucide-react'
 import { createComponentDocs } from './data/component-docs'
 import { createDocsPages } from './data/docs-pages'
 import { createSideRailItems } from './data/side-rail-navigation'
-import { DOC_CATEGORY_ORDER } from './features/docs/docs-categories'
+import { DOC_CATEGORY_ORDER, getDocCategoryTitle } from './features/docs/docs-categories'
+import { useSiteMotion } from './features/shared/use-site-motion'
 import { SiteBackground, type SiteBackgroundSettings } from './features/shared/site-background'
 import { buildLanguageUrl, getInitialLanguage, localeStrings } from './i18n'
 import { SideRail } from './lib'
@@ -122,8 +123,6 @@ function App() {
 
   useEffect(() => {
     document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en'
-    document.title = PAGE_META[language].title
-    document.querySelector('meta[name="description"]')?.setAttribute('content', PAGE_META[language].description)
     const nextUrl = buildLanguageUrl(language)
     if (`${window.location.pathname}${window.location.search}${window.location.hash}` !== nextUrl) {
       window.history.replaceState(null, '', nextUrl)
@@ -181,6 +180,48 @@ function App() {
     ? route.componentId
     : null
 
+  useSiteMotion()
+
+  useEffect(() => {
+    const isPt = language === 'pt'
+    let title: string = PAGE_META[language].title
+    let description: string = PAGE_META[language].description
+
+    if (route.page === 'docs') {
+      if (selectedDocPage) {
+        title = `${selectedDocPage.title} | Auralith UI`
+        description = selectedDocPage.description
+      }
+      else {
+        title = isPt ? 'Fundamentos e guias | Auralith UI' : 'Foundations & guides | Auralith UI'
+        description = isPt
+          ? 'Instalação, uso e fundamentos para aplicar a Auralith UI no seu projeto React.'
+          : 'Installation, usage and foundations for applying Auralith UI in your React project.'
+      }
+    }
+    else if (route.page === 'components') {
+      if (selectedDoc) {
+        title = `${selectedDoc.name} | Auralith UI`
+        description = selectedDoc.description
+      }
+      else if (selectedComponentGroup) {
+        const groupTitle = selectedComponentGroup === 'inputs' ? 'Inputs' : getDocCategoryTitle(selectedComponentGroup, isPt)
+        title = `${groupTitle} | ${isPt ? 'Componentes' : 'Components'} | Auralith UI`
+      }
+      else {
+        title = isPt ? 'Componentes | Auralith UI' : 'Components | Auralith UI'
+        description = isPt
+          ? 'Catálogo completo dos componentes da Auralith UI com preview, exemplos e código.'
+          : 'Full Auralith UI component catalog with previews, examples and code.'
+      }
+    }
+
+    document.title = title
+    document.querySelector('meta[name="description"]')?.setAttribute('content', description)
+  }, [language, route.page, selectedDoc, selectedDocPage, selectedComponentGroup])
+
+  const routeKey = `${route.page}/${route.docPageId ?? ''}/${route.componentId ?? ''}`
+
   const sideRailItems = useMemo(
     () => createSideRailItems(language, route.page, route.docPageId, route.componentId, docsPages, componentDocs, navigateToHash),
     [componentDocs, docsPages, language, route.componentId, route.docPageId, route.page],
@@ -192,6 +233,7 @@ function App() {
         <main className="relative min-h-screen overflow-x-hidden bg-[var(--bg-base)] text-[color:var(--text-main)]">
           <SiteBackground settings={siteBackground} />
 
+        <div className="docs-rail contents">
         <SideRail
           brandHref="#landing"
           brandIconSrc={`${import.meta.env.BASE_URL}auralith-icon-128.png`}
@@ -317,10 +359,11 @@ function App() {
             </div>
           }
         />
+        </div>
 
         <div className="relative min-h-screen w-full transition-[padding] duration-200" style={{ paddingLeft: isSidebarPinned ? `${sidebarOffset}px` : undefined }}>
           <div className="mx-auto w-full max-w-[1000px] px-3 pb-6 pt-3 sm:p-2">
-            <div className="flex min-h-[calc(100vh-2rem)] flex-col">
+            <div className="route-enter flex min-h-[calc(100vh-2rem)] flex-col" key={routeKey}>
               {route.page === 'landing' ? (
                 <LandingPage
                   onNavigateToHash={navigateToHash}

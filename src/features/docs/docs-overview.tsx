@@ -8,7 +8,7 @@ export function DocsOverview() {
 
   return (
     <div className="grid gap-4 sm:grid-cols-2 sm:gap-6">
-      <GlassPanel className="group relative flex flex-col justify-center overflow-hidden border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 text-center transition-colors hover:border-[rgba(111,224,255,0.2)] sm:p-8 sm:text-left">
+      <GlassPanel data-reveal className="spotlight-card group relative flex flex-col justify-center overflow-hidden border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 text-center transition-colors hover:border-[rgba(111,224,255,0.2)] sm:p-8 sm:text-left">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_80%_at_50%_0%,rgba(111,224,255,0.04)_0%,transparent_70%)] pointer-events-none group-hover:opacity-100 opacity-0 transition-opacity duration-700" />
         <div className="relative z-10 flex flex-col h-full sm:items-start items-center">
           <Component className="text-[color:var(--accent-line)] drop-shadow-[0_0_8px_rgba(111,224,255,0.4)]" size={32} />
@@ -17,7 +17,7 @@ export function DocsOverview() {
         </div>
       </GlassPanel>
 
-      <GlassPanel className="group relative flex flex-col justify-center overflow-hidden border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 text-center transition-colors hover:border-[rgba(111,224,255,0.2)] sm:p-8 sm:text-left">
+      <GlassPanel data-reveal className="spotlight-card group relative flex flex-col justify-center overflow-hidden border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 text-center transition-colors hover:border-[rgba(111,224,255,0.2)] sm:p-8 sm:text-left">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_80%_at_50%_0%,rgba(111,224,255,0.04)_0%,transparent_70%)] pointer-events-none group-hover:opacity-100 opacity-0 transition-opacity duration-700" />
         <div className="relative z-10 flex flex-col h-full sm:items-start items-center">
           <Library className="text-[color:var(--accent-line)] drop-shadow-[0_0_8px_rgba(111,224,255,0.4)]" size={32} />

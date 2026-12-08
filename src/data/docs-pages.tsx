@@ -3,6 +3,7 @@ import { BookOpen, Layers, TerminalSquare } from 'lucide-react'
 import { Card, CodeBlock, GlassPanel, SectionLabel, Tag } from '../lib'
 import { SectionHeader } from '../lib/components/section-header'
 import { RecommendedStackSection } from '../features/landing/recommended-stack-section'
+import { RiseWords } from '../features/shared/rise-words'
 import type { Language } from '../i18n'
 import type { DocPage } from '../types/docs'
 
@@ -52,7 +53,7 @@ export function createDocsPages(language: Language): DocPage[] {
           />
 
           <section className="grid gap-5 sm:gap-6 lg:grid-cols-2 lg:gap-8">
-            <GlassPanel className="min-w-0 flex flex-col justify-center border border-[color:var(--card-border)] bg-[color:var(--surface-base)] p-4 shadow-sm sm:p-8 lg:p-10">
+            <GlassPanel data-reveal className="spotlight-card min-w-0 flex flex-col justify-center border border-[color:var(--card-border)] bg-[color:var(--surface-base)] p-4 shadow-sm sm:p-8 lg:p-10">
               <div className="flex flex-wrap gap-2 sm:gap-3">
                 <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">docs</Tag>
                 <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">{isPt ? 'Instalação' : 'Installation'}</Tag>
@@ -62,7 +63,7 @@ export function createDocsPages(language: Language): DocPage[] {
               <SectionHeader
                 className="mt-6 sm:mt-8"
                 eyebrow={isPt ? 'Página de documentação' : 'Documentation page'}
-                heading={isPt ? 'Instalação' : 'Installation'}
+                heading={<RiseWords text={isPt ? 'Instalação' : 'Installation'} />}
                 description={isPt ? 'Como instalar a biblioteca e preparar o ambiente no seu projeto.' : 'How to install the library and prepare the environment in your project.'}
               />
 
@@ -91,7 +92,7 @@ export function createDocsPages(language: Language): DocPage[] {
               </div>
             </GlassPanel>
 
-             <Card className="group relative min-w-0 overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 sm:p-8 lg:p-10" variant="elevated">
+             <Card data-reveal className="spotlight-card group relative min-w-0 overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 sm:p-8 lg:p-10" variant="elevated">
               <div className="absolute top-0 right-0 w-64 h-64 bg-[color:var(--accent-line)] opacity-[0.02] blur-[50px] group-hover:opacity-[0.04] transition-opacity duration-700" />
               <div className="relative z-10">
                 <SectionLabel>{isPt ? 'Checklist de setup' : 'Setup checklist'}</SectionLabel>
@@ -116,7 +117,7 @@ export function createDocsPages(language: Language): DocPage[] {
                         ['4. For full setup, use auralith-stack', 'Scaffold with CLI and landing/dashboard templates when you want a new project from scratch.'],
                         ['5. Run the app locally', 'Use `npm run dev` to validate layout, theme, and behavior before publishing.'],
                       ]).map((item) => (
-                    <Card className="bg-[rgba(255,255,255,0.015)] p-3 transition-colors hover:border-[rgba(111,224,255,0.2)] sm:p-4" key={item[0]} variant="subtle">
+                    <Card className="spotlight-card bg-[rgba(255,255,255,0.015)] p-3 transition-colors hover:border-[rgba(111,224,255,0.2)] sm:p-4" key={item[0]} variant="subtle">
                       <p className="font-medium text-[color:var(--text-main)]">{item[0]}</p>
                       <p className="mt-2 text-[0.9rem] leading-6 text-[color:var(--text-soft)] sm:text-[0.95rem]">{item[1]}</p>
                     </Card>
@@ -139,7 +140,7 @@ export function createDocsPages(language: Language): DocPage[] {
       content: (
         <div className="flex flex-col gap-4 sm:gap-6">
           <section className="grid gap-5 sm:gap-6 lg:grid-cols-2 lg:gap-8">
-            <GlassPanel className="min-w-0 flex flex-col justify-center border border-[color:var(--card-border)] bg-[color:var(--surface-base)] p-4 shadow-sm sm:p-8 lg:p-10">
+            <GlassPanel data-reveal className="spotlight-card min-w-0 flex flex-col justify-center border border-[color:var(--card-border)] bg-[color:var(--surface-base)] p-4 shadow-sm sm:p-8 lg:p-10">
               <div className="flex flex-wrap gap-2 sm:gap-3">
                 <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">docs</Tag>
                 <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">{isPt ? 'Uso' : 'Usage'}</Tag>
@@ -149,7 +150,7 @@ export function createDocsPages(language: Language): DocPage[] {
               <SectionHeader
                 className="mt-6 sm:mt-8"
                 eyebrow={isPt ? 'Página de documentação' : 'Documentation page'}
-                heading={isPt ? 'Uso' : 'Usage'}
+                heading={<RiseWords text={isPt ? 'Uso' : 'Usage'} />}
                 description={isPt ? 'Como importar, combinar e escalar os componentes no seu projeto.' : 'How to import, combine and scale the components in your project.'}
               />
 
@@ -177,7 +178,7 @@ export function createDocsPages(language: Language): DocPage[] {
               </div>
             </GlassPanel>
 
-            <Card className="group relative min-w-0 overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 sm:p-8 lg:p-10" variant="elevated">
+            <Card data-reveal className="spotlight-card group relative min-w-0 overflow-hidden border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 sm:p-8 lg:p-10" variant="elevated">
               <div className="absolute top-0 right-0 w-64 h-64 bg-[color:var(--accent-line)] opacity-[0.02] blur-[50px] group-hover:opacity-[0.04] transition-opacity duration-700" />
               <div className="relative z-10">
                 <SectionLabel>{isPt ? 'Diretrizes' : 'Guidelines'}</SectionLabel>
@@ -199,7 +200,7 @@ export function createDocsPages(language: Language): DocPage[] {
                       ['Scale with patterns', 'Use `Modal`, `DropdownMenu` and `Tooltip` to accelerate interactions and overlays.'],
                       ['Keep visual consistency', 'Preserve the color, shadow and typography tokens from the library.'],
                     ]).map((item) => (
-                  <Card className="bg-[rgba(255,255,255,0.015)] p-3 transition-colors hover:border-[rgba(111,224,255,0.2)] sm:p-4" key={item[0]} variant="subtle">
+                  <Card className="spotlight-card bg-[rgba(255,255,255,0.015)] p-3 transition-colors hover:border-[rgba(111,224,255,0.2)] sm:p-4" key={item[0]} variant="subtle">
                     <p className="font-medium text-[color:var(--text-main)]">{item[0]}</p>
                     <p className="mt-2 text-[0.9rem] leading-6 text-[color:var(--text-soft)] sm:text-[0.95rem]">{item[1]}</p>
                   </Card>
@@ -220,7 +221,7 @@ export function createDocsPages(language: Language): DocPage[] {
       icon: <Layers size={16} strokeWidth={1.8} />,
       content: (
         <div className="flex flex-col gap-4 sm:gap-6">
-          <GlassPanel className="min-w-0 border border-[color:var(--card-border)] bg-[color:var(--surface-base)] p-4 shadow-sm sm:p-8 lg:p-10">
+          <GlassPanel data-reveal className="spotlight-card min-w-0 border border-[color:var(--card-border)] bg-[color:var(--surface-base)] p-4 shadow-sm sm:p-8 lg:p-10">
             <div className="flex flex-wrap gap-2 sm:gap-3">
               <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">docs</Tag>
               <Tag className="border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[0.72rem] sm:px-3 sm:py-1.5 sm:text-[0.8rem]">roadmap</Tag>
@@ -230,7 +231,7 @@ export function createDocsPages(language: Language): DocPage[] {
             <SectionHeader
               className="mt-6 sm:mt-8"
               eyebrow={isPt ? 'Planejamento vivo' : 'Living plan'}
-              heading={isPt ? 'Evolução por etapas' : 'Stage-based evolution'}
+              heading={<RiseWords text={isPt ? 'Evolução por etapas' : 'Stage-based evolution'} />}
               description={isPt ? 'Cada etapa adiciona novos componentes e atualiza a documentação no mesmo ciclo de entrega.' : 'Each stage adds new components and updates documentation in the same delivery cycle.'}
             />
           </GlassPanel>
@@ -253,7 +254,7 @@ export function createDocsPages(language: Language): DocPage[] {
                   ['Stage 5: Data UI', 'Lightweight DataTable with toolbar, filters, and pagination.'],
                   ['Stage 6: Release and Adoption', 'npm publish, changelog, and rollout in consumer projects.'],
                 ]).map((item) => (
-              <Card className="border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 sm:p-5" key={item[0]} variant="subtle">
+              <Card data-reveal className="spotlight-card border border-[color:var(--card-border)] bg-[color:var(--surface-panel-1)] p-4 sm:p-5" key={item[0]} variant="subtle">
                 <p className="font-medium text-[color:var(--text-main)]">{item[0]}</p>
                 <p className="mt-2 text-[0.9rem] leading-6 text-[color:var(--text-soft)] sm:text-[0.95rem]">{item[1]}</p>
               </Card>

@@ -425,7 +425,7 @@ export function createComponentDocs(language: Language): ComponentDoc[] {
     icon: <MousePointerClick size={16} strokeWidth={1.8} />,
     description: isPt ? 'CTA principal e secundário com pill radius, gradiente e elevação leve.' : 'Primary and secondary CTA with pill radius, gradient and soft elevation.',
     source: 'src/lib/components/button.tsx',
-    importCode: "import { Button } from '@/lib'",
+    importCode: "import { Button } from 'auralith-ui'",
     snippet: isPt ? '<Button>Iniciar fluxo</Button>' : '<Button>Launch flow</Button>',
     href: '#components/button',
     urlText: 'components/button',
@@ -459,7 +459,7 @@ export function createComponentDocs(language: Language): ComponentDoc[] {
     icon: <PanelsTopLeft size={16} strokeWidth={1.8} />,
     description: isPt ? 'Painel base com glassmorphism e partes compostas para header, título e descrição.' : 'Base panel with glassmorphism and composable parts for header, title and description.',
     source: 'src/lib/components/glass-panel.tsx',
-    importCode: "import { GlassPanel } from '@/lib'",
+    importCode: "import { GlassPanel } from 'auralith-ui'",
     snippet: isPt ? `<GlassPanel.Root className="p-2">
   <GlassPanel.Header>
     <GlassPanel.Title>Título</GlassPanel.Title>
@@ -503,7 +503,7 @@ export function createComponentDocs(language: Language): ComponentDoc[] {
     icon: <Layers size={16} strokeWidth={1.8} />,
     description: isPt ? 'Fundo global fixo com cores difusas e grade opcional para o showcase da aplicação.' : 'Fixed global background with diffuse colors and optional grid for the showcase app.',
     source: 'src/features/shared/site-background.tsx',
-    importCode: "import { SiteBackground } from '@/features/shared/site-background'",
+    importCode: "import { SiteBackground } from 'auralith-ui'",
     snippet: isPt ? `<SiteBackground settings={{
   showDiffuse: true,
   showGrid: true,
@@ -566,7 +566,7 @@ updateSettings({
     icon: <CaseSensitive size={16} strokeWidth={1.8} />,
     description: isPt ? 'Cabeçalho de seção com eyebrow, heading e descrição em layout consistente.' : 'Section heading block with eyebrow, heading, and description in a consistent layout.',
     source: 'src/lib/components/section-header.tsx',
-    importCode: "import { SectionHeader } from '@/lib'",
+    importCode: "import { SectionHeader } from 'auralith-ui'",
     snippet: isPt ? `<SectionHeader
   eyebrow="Plataforma"
   heading="Equipe e governança"
@@ -593,7 +593,7 @@ updateSettings({
     icon: <CaseSensitive size={16} strokeWidth={1.8} />,
     description: isPt ? 'Eyebrow técnico com linha decorativa e tracking alto.' : 'Technical eyebrow with decorative line and high tracking.',
     source: 'src/lib/components/section-label.tsx',
-    importCode: "import { SectionLabel } from '@/lib'",
+    importCode: "import { SectionLabel } from 'auralith-ui'",
     snippet: isPt ? '<SectionLabel>Direção do sistema</SectionLabel>' : '<SectionLabel>System direction</SectionLabel>',
     href: '#components/section-label',
     urlText: 'components/section-label',
@@ -606,7 +606,7 @@ updateSettings({
     icon: <Minus size={16} strokeWidth={1.8} />,
     description: isPt ? 'Divisor visual com degradê horizontal ou vertical para separar blocos sem peso excessivo.' : 'Visual divider with horizontal/vertical gradient to separate blocks without heavy borders.',
     source: 'src/lib/components/separator.tsx',
-    importCode: "import { Separator } from '@/lib'",
+    importCode: "import { Separator } from 'auralith-ui'",
     snippet: isPt ? `<div className="space-y-4">
   <p>Grupo A</p>
   <Separator />
@@ -633,7 +633,7 @@ updateSettings({
     icon: <Tags size={16} strokeWidth={1.8} />,
     description: isPt ? 'Chip técnico para stacks, categorias e highlights.' : 'Technical chip for stacks, categories and highlights.',
     source: 'src/lib/components/tag.tsx',
-    importCode: "import { Tag } from '@/lib'",
+    importCode: "import { Tag } from 'auralith-ui'",
     snippet: '<Tag>tailwind v4</Tag>',
     href: '#components/tag',
     urlText: 'components/tag',
@@ -654,7 +654,7 @@ updateSettings({
     icon: <Code2 size={16} strokeWidth={1.8} />,
     description: isPt ? 'Bloco de código responsivo com abas de linguagem e toggle entre modo colorido e cor única.' : 'Responsive code block with language tabs and toggle between colorful and single-color mode.',
     source: 'src/lib/components/code-block.tsx',
-    importCode: "import { CodeBlock } from '@/lib'",
+    importCode: "import { CodeBlock } from 'auralith-ui'",
     snippet: isPt ? `<CodeBlock
   snippets={[
     { language: 'tsx', code: '<Button>Salvar</Button>' },
@@ -702,7 +702,7 @@ updateSettings({
     icon: <TextCursorInput size={16} strokeWidth={1.8} />,
     description: isPt ? 'Campo com anatomia composta para root, label, field e hint, mantendo suporte a ícones e motion configurável.' : 'Field with composable anatomy for root, label, field and hint, keeping icon and configurable motion support.',
     source: 'src/lib/components/input.tsx',
-    importCode: "import { Input } from '@/lib'",
+    importCode: "import { Input } from 'auralith-ui'",
     snippet: isPt ? `<Input.Root>
   <Input.Label>Email profissional</Input.Label>
   <Input.Field fieldMotion="glow" icon={<Mail />} placeholder="name@company.com" />
@@ -747,7 +747,7 @@ updateSettings({
     icon: <CaseSensitive size={16} strokeWidth={1.8} />,
     description: isPt ? 'Estrutura base para padronizar label, hint e mensagens de validação em qualquer campo.' : 'Base structure to standardize labels, hints, and validation messages for any field.',
     source: 'src/lib/components/form-field.tsx',
-    importCode: "import { FormField, FormHint, FormMessage, Input } from '@/lib'",
+    importCode: "import { FormField, FormHint, FormMessage, Input } from 'auralith-ui'",
     snippet: isPt ? `<FormField label="Email" required message="Campo obrigatório" htmlFor="work-email">
   <Input.Field id="work-email" placeholder="name@company.com" />
 </FormField>` : `<FormField label="Email" required message="Required field" htmlFor="work-email">
@@ -782,7 +782,7 @@ updateSettings({
     icon: <CheckSquare size={16} strokeWidth={1.8} />,
     description: isPt ? 'Checkbox único (booleano) para uma única opção de consentimento ou preferência.' : 'Single boolean checkbox for one consent or preference option.',
     source: 'src/lib/components/checkbox.tsx',
-    importCode: "import { Checkbox } from '@/lib'",
+    importCode: "import { Checkbox } from 'auralith-ui'",
     snippet: isPt ? `<Checkbox
   label="Aceito os termos"
   hint="Você pode remover esse aceite depois."
@@ -821,7 +821,7 @@ updateSettings({
     icon: <CheckSquare size={16} strokeWidth={1.8} />,
     description: isPt ? 'Grupo de checkbox com seleção múltipla (pode marcar várias opções).' : 'Checkbox group with multiple selection (users can mark multiple options).',
     source: 'src/lib/components/checkbox-group.tsx',
-    importCode: "import { CheckboxGroup } from '@/lib'",
+    importCode: "import { CheckboxGroup } from 'auralith-ui'",
     snippet: isPt ? `<CheckboxGroup label="Notificações" defaultValue={["product"]}>
   <CheckboxGroup.Item value="product" label="Produto" />
   <CheckboxGroup.Item value="billing" label="Faturamento" />
@@ -850,7 +850,7 @@ updateSettings({
     icon: <ListFilter size={16} strokeWidth={1.8} />,
     description: isPt ? 'Grupo de radio com escolha exclusiva (somente uma opção ativa).' : 'Radio group with exclusive selection (only one active option).',
     source: 'src/lib/components/radio-group.tsx',
-    importCode: "import { RadioGroup } from '@/lib'",
+    importCode: "import { RadioGroup } from 'auralith-ui'",
     snippet: isPt ? `<RadioGroup label="Plano" defaultValue="team">
   <RadioGroup.Item value="starter" label="Starter" />
   <RadioGroup.Item value="team" label="Team" />
@@ -879,7 +879,7 @@ updateSettings({
     icon: <ListFilter size={16} strokeWidth={1.8} />,
     description: isPt ? 'Select com busca para listas maiores e seleção rápida.' : 'Searchable select for larger lists and quick selection.',
     source: 'src/lib/components/combobox.tsx',
-    importCode: "import { Combobox } from '@/lib'",
+    importCode: "import { Combobox } from 'auralith-ui'",
     snippet: isPt ? `<Combobox label="Framework" defaultValue="react">
   <Combobox.Item value="react" label="React" />
   <Combobox.Item value="vue" label="Vue" />
@@ -923,7 +923,7 @@ updateSettings({
     icon: <ListFilter size={16} strokeWidth={1.8} />,
     description: isPt ? 'Campo de seleção para opções fechadas com gatilho compacto.' : 'Selection field for closed options with a compact trigger.',
     source: 'src/lib/components/select.tsx',
-    importCode: "import { Select } from '@/lib'",
+    importCode: "import { Select } from 'auralith-ui'",
     snippet: isPt ? `<Select label="Prioridade" hint="Use para listas curtas." defaultValue="medium">
     <Select.Option value="low" label="Baixa" />
     <Select.Option value="medium" label="Média" />
@@ -963,7 +963,7 @@ updateSettings({
     icon: <CalendarDays size={16} strokeWidth={1.8} />,
     description: isPt ? 'Campo de data customizado com digitação manual, calendário, presets, modo range e motion configurável.' : 'Custom date field with manual typing, calendar, presets, range mode and configurable motion.',
     source: 'src/lib/components/date-input.tsx',
-    importCode: "import { DateInput } from '@/lib'",
+    importCode: "import { DateInput } from 'auralith-ui'",
     snippet: isPt ? `<DateInput label="Data" fieldMotion="glow" />
 <DateInput label="Período" mode="range" fieldMotion="none" />` : `<DateInput label="Date" fieldMotion="glow" />
 <DateInput label="Range" mode="range" fieldMotion="none" />`,
@@ -992,7 +992,7 @@ updateSettings({
     icon: <Clock3 size={16} strokeWidth={1.8} />,
     description: isPt ? 'Campo de hora customizado, sem seletor nativo do browser e com motion configurável.' : 'Custom time field without the browser native picker and with configurable motion.',
     source: 'src/lib/components/time-input.tsx',
-    importCode: "import { TimeInput } from '@/lib'",
+    importCode: "import { TimeInput } from 'auralith-ui'",
     snippet: isPt ? '<TimeInput label="Horário" fieldMotion="lift" />' : '<TimeInput label="Time" fieldMotion="lift" />',
     href: '#components/input-time',
     urlText: 'components/input-time',
@@ -1011,7 +1011,7 @@ updateSettings({
     icon: <Hash size={16} strokeWidth={1.8} />,
     description: isPt ? 'Campo numérico customizado com controles de + e - e motion configurável.' : 'Custom numeric field with + and - controls and configurable motion.',
     source: 'src/lib/components/number-input.tsx',
-    importCode: "import { NumberInput } from '@/lib'",
+    importCode: "import { NumberInput } from 'auralith-ui'",
     snippet: isPt ? '<NumberInput label="Quantidade" min={1} step={1} fieldMotion="glow" />' : '<NumberInput label="Quantity" min={1} step={1} fieldMotion="glow" />',
     href: '#components/input-number',
     urlText: 'components/input-number',
@@ -1043,7 +1043,7 @@ updateSettings({
     icon: <BetweenHorizontalStart size={16} strokeWidth={1.8} />,
     description: isPt ? 'Área de texto com estrutura composta para label, field, hint, footer e motion configurável.' : 'Textarea with composable structure for label, field, hint, footer and configurable motion.',
     source: 'src/lib/components/textarea.tsx',
-    importCode: "import { Textarea } from '@/lib'",
+    importCode: "import { Textarea } from 'auralith-ui'",
     snippet: isPt ? `<Textarea.Root>
   <Textarea.Label>Resumo do projeto</Textarea.Label>
   <Textarea.Field fieldMotion="lift" placeholder="Descreva o contexto..." />
@@ -1076,7 +1076,7 @@ updateSettings({
     icon: <SquareStack size={16} strokeWidth={1.8} />,
     description: isPt ? 'Card com API composta para header, title, description, content e footer.' : 'Card with composable API for header, title, description, content and footer.',
     source: 'src/lib/components/card.tsx',
-    importCode: "import { Card } from '@/lib'",
+    importCode: "import { Card } from 'auralith-ui'",
     snippet: isPt ? `<Card.Root variant="subtle">
   <Card.Header>
     <Card.Title>Título</Card.Title>
@@ -1120,7 +1120,7 @@ updateSettings({
     icon: <BetweenHorizontalStart size={16} strokeWidth={1.8} />,
     description: isPt ? 'Navegação lateral completa para app shell com estados de pin, colapso, mobile e área inferior customizável.' : 'Complete side navigation for app shells with pin, collapse, mobile states, and custom bottom area.',
     source: 'src/lib/components/side-rail.tsx',
-    importCode: "import { SideRail } from '@/lib'",
+    importCode: "import { SideRail } from 'auralith-ui'",
     snippet: isPt ? `<SideRail
   brandTitle="Auralith UI"
   brandSubtitle="premium component library"
@@ -1170,7 +1170,7 @@ updateSettings({
     icon: <Waypoints size={16} strokeWidth={1.8} />,
     description: isPt ? 'Dialog composicional para fluxos focados, confirmações e detalhes.' : 'Composable dialog for focused flows, confirmations and details.',
     source: 'src/lib/components/modal.tsx',
-    importCode: "import { Modal } from '@/lib'",
+    importCode: "import { Modal } from 'auralith-ui'",
     snippet: isPt ? `<Modal.Root>
   <Modal.Trigger>Abrir modal</Modal.Trigger>
   <Modal.Content>
@@ -1305,7 +1305,7 @@ updateSettings({
     icon: <ChevronDownSquare size={16} strokeWidth={1.8} />,
     description: isPt ? 'Menu de ações contextuais (lista de comandos) que normalmente fecha após selecionar um item.' : 'Contextual action menu (command list) that usually closes after selecting an item.',
     source: 'src/lib/components/dropdown-menu.tsx',
-    importCode: "import { DropdownMenu } from '@/lib'",
+    importCode: "import { DropdownMenu } from 'auralith-ui'",
     snippet: isPt ? `<DropdownMenu.Root>
   <DropdownMenu.Trigger>Ações</DropdownMenu.Trigger>
   <DropdownMenu.Content>
@@ -1359,7 +1359,7 @@ updateSettings({
     icon: <MessageSquareQuote size={16} strokeWidth={1.8} />,
     description: isPt ? 'Painel contextual ancorado para conteúdo rico (texto, campo, ações) sem semântica de menu.' : 'Anchored contextual panel for richer content (text, fields, actions) without menu semantics.',
     source: 'src/lib/components/popover.tsx',
-    importCode: "import { Popover, Button } from '@/lib'",
+    importCode: "import { Popover, Button } from 'auralith-ui'",
     snippet: isPt ? `<Popover.Root>
   <Popover.Trigger asChild>
     <Button variant="secondary">Abrir popover</Button>
@@ -1405,7 +1405,7 @@ updateSettings({
     icon: <Bell size={16} strokeWidth={1.8} />,
     description: isPt ? 'Dialog de confirmação para ações críticas e destrutivas com CTA de cancelamento e confirmação.' : 'Confirmation dialog for critical/destructive actions with cancel and confirm CTAs.',
     source: 'src/lib/components/alert-dialog.tsx',
-    importCode: "import { AlertDialog, Button } from '@/lib'",
+    importCode: "import { AlertDialog, Button } from 'auralith-ui'",
     snippet: isPt ? `<AlertDialog.Root>
   <AlertDialog.Trigger asChild>
     <Button variant="secondary">Excluir projeto</Button>
@@ -1515,7 +1515,7 @@ updateSettings({
     icon: <PanelsTopLeft size={16} strokeWidth={1.8} />,
     description: isPt ? 'Painel lateral/drawer para filtros, ajustes e fluxos secundários sem trocar de rota.' : 'Side panel/drawer for filters, settings, and secondary flows without route changes.',
     source: 'src/lib/components/sheet.tsx',
-    importCode: "import { Sheet, Button, Input } from '@/lib'",
+    importCode: "import { Sheet, Button, Input } from 'auralith-ui'",
     snippet: isPt ? `<Sheet.Root>
   <Sheet.Trigger asChild>
     <Button>Abrir painel</Button>
@@ -1577,7 +1577,7 @@ updateSettings({
     icon: <MessageSquareQuote size={16} strokeWidth={1.8} />,
     description: isPt ? 'Tooltip composicional para contexto rápido, labels técnicas e ajuda inline.' : 'Composable tooltip for quick context, technical labels and inline help.',
     source: 'src/lib/components/tooltip.tsx',
-    importCode: "import { Tooltip } from '@/lib'",
+    importCode: "import { Tooltip } from 'auralith-ui'",
     snippet: isPt ? `<Tooltip.Root>
   <Tooltip.Trigger>Passe o mouse</Tooltip.Trigger>
   <Tooltip.Content>Ajuda</Tooltip.Content>
@@ -1619,7 +1619,7 @@ updateSettings({
     icon: <Users size={16} strokeWidth={1.8} />,
     description: isPt ? 'Representação de perfil de usuário com fallback automático para iniciais e suporte para empilhamento.' : 'User profile representation with automatic initials fallback and stacking support.',
     source: 'src/lib/components/avatar.tsx',
-    importCode: "import { Avatar, AvatarGroup } from '@/lib'",
+    importCode: "import { Avatar, AvatarGroup } from 'auralith-ui'",
     snippet: isPt ? `<Avatar src="/user.png" fallback="JG" size="md" />` : `<Avatar src="/user.png" fallback="JG" size="md" />`,
     href: '#components/avatar',
     urlText: 'components/avatar',
@@ -1642,7 +1642,7 @@ updateSettings({
     icon: <ToggleLeft size={16} strokeWidth={1.8} />,
     description: isPt ? 'Controle estilo interruptor para operações e estados on/off.' : 'Switch-style control for on/off operations and states.',
     source: 'src/lib/components/switch.tsx',
-    importCode: "import { Switch } from '@/lib'",
+    importCode: "import { Switch } from 'auralith-ui'",
     snippet: isPt ? `<Switch label="Ativar notificações" description="Receber e-mails de atualização." />` : `<Switch label="Enable notifications" description="Receive update emails." />`,
     href: '#components/switch',
     urlText: 'components/switch',
@@ -1660,7 +1660,7 @@ updateSettings({
     icon: <ToggleLeft size={16} strokeWidth={1.8} />,
     description: isPt ? 'Grupo de botões estilo toggle para seleção exclusiva entre opções.' : 'Toggle-style button group for exclusive selection between options.',
     source: 'src/lib/components/toggle-group.tsx',
-    importCode: "import { ToggleGroup } from '@/lib'",
+    importCode: "import { ToggleGroup } from 'auralith-ui'",
     snippet: isPt ? `<ToggleGroup defaultValue="1">
   <ToggleGroup.Item value="1" label="Dia" />
   <ToggleGroup.Item value="2" label="Semana" />
@@ -1720,7 +1720,7 @@ updateSettings({
     icon: <BetweenHorizontalStart size={16} strokeWidth={1.8} />,
     description: isPt ? 'Controle deslizante para seleção de valores numéricos em um intervalo.' : 'Slider control for selecting numeric values within a range.',
     source: 'src/lib/components/slider.tsx',
-    importCode: "import { Slider } from '@/lib'",
+    importCode: "import { Slider } from 'auralith-ui'",
     snippet: isPt ? `<Slider defaultValue={50} label="Volume" showValue />` : `<Slider defaultValue={50} label="Volume" showValue />`,
     href: '#components/slider',
     urlText: 'components/slider',
@@ -1749,7 +1749,7 @@ updateSettings({
     icon: <Upload size={16} strokeWidth={1.8} />,
     description: isPt ? 'Área de upload com drag & drop, preview de imagens e validação.' : 'Upload area with drag & drop, image preview and validation.',
     source: 'src/lib/components/file-upload.tsx',
-    importCode: "import { FileUpload } from '@/lib'",
+    importCode: "import { FileUpload } from 'auralith-ui'",
     snippet: isPt ? `<FileUpload label="Arquivos" accept="image/*,.pdf" maxSize={5000000} />` : `<FileUpload label="Files" accept="image/*,.pdf" maxSize={5000000} />`,
     href: '#components/file-upload',
     urlText: 'components/file-upload',
@@ -1782,7 +1782,7 @@ updateSettings({
     icon: <Search size={16} strokeWidth={1.8} />,
     description: isPt ? 'Input de busca com debounce integrado, botão de limpar e motion configurável.' : 'Search input with built-in debounce, clear button and configurable motion.',
     source: 'src/lib/components/search-input.tsx',
-    importCode: "import { SearchInput } from '@/lib'",
+    importCode: "import { SearchInput } from 'auralith-ui'",
     snippet: isPt ? `<SearchInput label="Buscar" placeholder="Digite para buscar..." debounceMs={300} fieldMotion="glow" />` : `<SearchInput label="Search" placeholder="Type to search..." debounceMs={300} fieldMotion="glow" />`,
     href: '#components/search-input',
     urlText: 'components/search-input',
@@ -1818,7 +1818,7 @@ updateSettings({
     icon: <Circle size={16} strokeWidth={1.8} />,
     description: isPt ? 'Barra ou circular de progresso com variants de cor e tamanho.' : 'Linear or circular progress bar with color variants and sizes.',
     source: 'src/lib/components/progress.tsx',
-    importCode: "import { Progress } from '@/lib'",
+    importCode: "import { Progress } from 'auralith-ui'",
     snippet: isPt ? `<Progress value={60} label="Carregando" />` : `<Progress value={60} label="Loading" />`,
     href: '#components/progress',
     urlText: 'components/progress',
@@ -1851,7 +1851,7 @@ updateSettings({
     icon: <Circle size={16} strokeWidth={1.8} />,
     description: isPt ? 'Indicador de status com variants de cor e opção de ponto.' : 'Status indicator with color variants and optional dot.',
     source: 'src/lib/components/badge.tsx',
-    importCode: "import { Badge } from '@/lib'",
+    importCode: "import { Badge } from 'auralith-ui'",
     snippet: isPt ? `<Badge variant="success">Online</Badge>` : `<Badge variant="success">Online</Badge>`,
     href: '#components/badge',
     urlText: 'components/badge',
@@ -1886,7 +1886,7 @@ updateSettings({
     icon: <Menu size={16} strokeWidth={1.8} />,
     description: isPt ? 'Header responsivo com brand, navegação, dropdowns e ações.' : 'Responsive header with brand, navigation, dropdowns and actions.',
     source: 'src/lib/components/navbar.tsx',
-    importCode: "import { Navbar } from '@/lib'",
+    importCode: "import { Navbar } from 'auralith-ui'",
     snippet: isPt ? `<Navbar
   brandTitle="MyApp"
   brandSubtitle="PRO"
@@ -1935,7 +1935,7 @@ updateSettings({
     icon: <Menu size={16} strokeWidth={1.8} />,
     description: isPt ? 'Menu de contexto ao clicar com botão direito do mouse.' : 'Context menu on right-click mouse button.',
     source: 'src/lib/components/context-menu.tsx',
-    importCode: "import { ContextMenu } from '@/lib'\nimport { Copy, Edit, Trash } from 'lucide-react'",
+    importCode: "import { ContextMenu } from 'auralith-ui'\nimport { Copy, Edit, Trash } from 'lucide-react'",
     snippet: isPt ? `<ContextMenu
   items={[
     { id: 'copy', label: 'Copiar', icon: <Copy size={14} /> },
@@ -1979,7 +1979,7 @@ updateSettings({
     icon: <Command size={16} strokeWidth={1.8} />,
     description: isPt ? 'Menu de busca estilo Cmd+K com atalho de teclado.' : 'Cmd+K style search menu with keyboard shortcut.',
     source: 'src/lib/components/command-palette.tsx',
-    importCode: "import { CommandPalette } from '@/lib'\nimport { Settings, User, Home } from 'lucide-react'",
+    importCode: "import { CommandPalette } from 'auralith-ui'\nimport { Settings, User, Home } from 'lucide-react'",
     snippet: isPt ? `<CommandPalette
   items={[
     { id: 'home', label: 'Home', icon: <Home /> },
@@ -2020,7 +2020,7 @@ updateSettings({
     icon: <Layers size={16} strokeWidth={1.8} />,
     description: isPt ? 'Painéis colapsáveis para organizar grande volume de informação técnica ou FAQs.' : 'Collapsible panels to organize large volumes of technical information or FAQs.',
     source: 'src/lib/components/accordion.tsx',
-    importCode: "import { Accordion, AccordionItem } from '@/lib'\nimport { Plus, Settings2 } from 'lucide-react'",
+    importCode: "import { Accordion, AccordionItem } from 'auralith-ui'\nimport { Plus, Settings2 } from 'lucide-react'",
     snippet: isPt ? `<Accordion type="single">
   <AccordionItem
     value="item-1"
@@ -2155,7 +2155,7 @@ updateSettings({
     icon: <Bell size={16} strokeWidth={1.8} />,
     description: isPt ? 'Feedback persistente inline para estados de sucesso, aviso, informação e erro.' : 'Persistent inline feedback for success, warning, info, and error states.',
     source: 'src/lib/components/alert.tsx',
-    importCode: "import { Alert } from '@/lib'",
+    importCode: "import { Alert } from 'auralith-ui'",
     snippet: isPt ? `<Alert.Root variant="warning">
   <Alert.Title>Revisão pendente</Alert.Title>
   <Alert.Description>Confira os campos antes de publicar.</Alert.Description>
@@ -2189,7 +2189,7 @@ updateSettings({
     icon: <SquareStack size={16} strokeWidth={1.8} />,
     description: isPt ? 'Placeholder de carregamento para evitar layout shift e melhorar UX percebida.' : 'Loading placeholder to avoid layout shift and improve perceived UX.',
     source: 'src/lib/components/skeleton.tsx',
-    importCode: "import { Skeleton } from '@/lib'",
+    importCode: "import { Skeleton } from 'auralith-ui'",
     snippet: isPt ? `<div className="grid gap-2">
   <Skeleton className="h-4 w-28" />
   <Skeleton className="h-20 w-full" />
@@ -2226,7 +2226,7 @@ updateSettings({
     icon: <Layers size={16} strokeWidth={1.8} />,
     description: isPt ? 'Estado vazio para listas, buscas e dashboards sem dados iniciais.' : 'Empty state for lists, searches, and dashboards with no initial data.',
     source: 'src/lib/components/empty-state.tsx',
-    importCode: "import { EmptyState, Button } from '@/lib'",
+    importCode: "import { EmptyState, Button } from 'auralith-ui'",
     snippet: isPt ? `<EmptyState.Root
   heading="Nenhum projeto ainda"
   description="Crie o primeiro projeto para iniciar o painel."
@@ -2260,7 +2260,7 @@ updateSettings({
     icon: <Bell size={16} strokeWidth={1.8} />,
     description: isPt ? 'Notificações efêmeras fluindo no canto da tela com animações líquidas e Blur background.' : 'Ephemeral notifications flowing on the screen corner with fluid animations and Blur background.',
     source: 'src/lib/components/toast.tsx',
-    importCode: "import { ToastProvider, useToast } from '@/lib'",
+    importCode: "import { ToastProvider, useToast } from 'auralith-ui'",
     snippet: isPt ? `<ToastProvider position="top-right">
   <MinhaPagina />
 </ToastProvider>
@@ -2332,7 +2332,7 @@ toast({
     icon: <Columns size={16} strokeWidth={1.8} />,
     description: isPt ? 'Trilha de navegação para dar contexto em rotas internas e estruturas hierárquicas.' : 'Navigation trail to provide context in nested routes and hierarchical structures.',
     source: 'src/lib/components/breadcrumb.tsx',
-    importCode: "import { Breadcrumb } from '@/lib'",
+    importCode: "import { Breadcrumb } from 'auralith-ui'",
     snippet: isPt ? `<Breadcrumb.Root>
   <Breadcrumb.List>
     <Breadcrumb.Item><Breadcrumb.Link href="#">Dashboard</Breadcrumb.Link></Breadcrumb.Item>
@@ -2377,7 +2377,7 @@ toast({
     icon: <BetweenHorizontalStart size={16} strokeWidth={1.8} />,
     description: isPt ? 'Controle de paginação para listas longas com estados anterior/próximo e ellipsis.' : 'Pagination control for long lists with previous/next states and ellipsis.',
     source: 'src/lib/components/pagination.tsx',
-    importCode: "import { Pagination } from '@/lib'",
+    importCode: "import { Pagination } from 'auralith-ui'",
     snippet: isPt ? `<Pagination currentPage={3} totalPages={12} onPageChange={setPage} />` : `<Pagination currentPage={3} totalPages={12} onPageChange={setPage} />`,
     href: '#components/pagination',
     urlText: 'components/pagination',
@@ -2397,7 +2397,7 @@ toast({
     icon: <Waypoints size={16} strokeWidth={1.8} />,
     description: isPt ? 'Fluxo de etapas para onboarding, checkout e configurações guiadas.' : 'Step flow component for onboarding, checkout, and guided setup.',
     source: 'src/lib/components/stepper.tsx',
-    importCode: "import { Stepper } from '@/lib'",
+    importCode: "import { Stepper } from 'auralith-ui'",
     snippet: isPt ? `<Stepper currentStep="config" onStepChange={setStep}>
   <Stepper.Item value="conta" label="Conta" />
   <Stepper.Item value="config" label="Config" />
@@ -2436,7 +2436,7 @@ toast({
     icon: <ListFilter size={16} strokeWidth={1.8} />,
     description: isPt ? 'Barra utilitária para busca, filtros e ação primária em listagens.' : 'Utility bar for search, filters, and primary action in list views.',
     source: 'src/lib/components/table-toolbar.tsx',
-    importCode: "import { TableToolbar, Button, Select } from '@/lib'",
+    importCode: "import { TableToolbar, Button, Select } from 'auralith-ui'",
     snippet: isPt ? `<TableToolbar
   searchValue={query}
   onSearchValueChange={setQuery}
@@ -2472,7 +2472,7 @@ toast({
     icon: <SquareStack size={16} strokeWidth={1.8} />,
     description: isPt ? 'Tabela leve para listagens com suporte a colunas customizadas e estado vazio.' : 'Lightweight table for list views with custom columns and empty state support.',
     source: 'src/lib/components/data-table.tsx',
-    importCode: "import { DataTable, Tag, Button } from '@/lib'",
+    importCode: "import { DataTable, Tag, Button } from 'auralith-ui'",
     snippet: isPt ? `<DataTable
   columns={[{ key: 'name', header: 'Nome' }]}
   data={[{ name: 'Aurora' }]}
@@ -2518,7 +2518,7 @@ toast({
     icon: <Columns size={16} strokeWidth={1.8} />,
     description: isPt ? 'Navegação em janelas contextuais dentro da mesma rota, otimizadas para settings de dashboards.' : 'Navigation in contextual windows within the same route, optimized for dashboard settings.',
     source: 'src/lib/components/tabs.tsx',
-    importCode: "import { Tabs, TabsList, TabsTrigger, TabsContent } from '@/lib'",
+    importCode: "import { Tabs, TabsList, TabsTrigger, TabsContent } from 'auralith-ui'",
     snippet: isPt ? `<Tabs defaultValue="geral" variant="baseline">
   <TabsList>
     <TabsTrigger value="geral">Geral</TabsTrigger>
