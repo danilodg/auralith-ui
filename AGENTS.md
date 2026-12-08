@@ -44,12 +44,17 @@
 - Exported types outside these globs will be missing from published declarations until include paths are updated.
 
 ## Lint reality (current)
-- `npm run lint` currently reports existing errors/warnings in some lib components (`select`, `side-rail`, `toast`, `date-input`).
+- `npm run lint` currently fails with pre-existing errors/warnings only in `src/lib/components/*` (badge, checkbox-group, combobox, date-input, donut-chart, pie-chart, progress, radio-group, select, sheet, side-rail, slider, stepper, toggle-group). Showcase files are lint-clean.
 - If your task is unrelated, avoid broad refactors just to clear pre-existing lint debt.
 
 ## Practical verification order
 - Library changes: `npm run build:lib` -> `npm run pack:check`.
-- Showcase changes: `VITE_BASE_PATH=/auralith-ui/ npm run build` (to mirror Pages behavior).
+- Showcase changes: `VITE_BASE_PATH=/auralith-ui/ npm run build` (to mirror Pages behavior). On Windows Git Bash prefix `MSYS_NO_PATHCONV=1`, otherwise the base becomes `C:/Program Files/Git/auralith-ui/`.
+- Library CSS gotcha: `src/lib/styles.css` uses `@import 'tailwindcss'` with automatic source detection, so `dist/auralith-ui.css` also picks up utility classes used by the showcase (and by `dist-showcase/`). Docs-only changes can therefore change the published CSS slightly; JS and types are unaffected.
+
+## Showcase motion
+- Landing motion lives in `src/index.css` (showcase only) + `src/features/shared/use-landing-motion.ts`.
+- Hidden "before reveal" states only apply under `html.motion-ready` (set by JS) and `prefers-reduced-motion: no-preference`; reduced motion or JS failure keeps everything visible.
 
 ## Documentation sync rule
 - Every change in `src/lib/components/*` or `src/lib/index.ts` must be reflected in docs/showcase before task completion.
